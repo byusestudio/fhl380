@@ -1,39 +1,84 @@
 # Solution Refinement
 
-SE Studio works by generating numerous candidate solutions for real-world humanitarian or societal problems. A candidate solution must be detailed enough to satisfy the constraints of an acceptable SE Studio project. These criteria include:
+SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project. To be considered viable, a project must meet the following criteria:
 
-1. **Addresses a significant need:** The solution addresses a real humanitarian or societal need experienced by a large population.
-2. **Fills a gap:** The need is not already sufficiently addressed by an existing, successful solution.
-3. **Non-commercial:** The problem is unlikely to be solved by a commercial entity.
-4. **Appropriate scope:** The project is large enough for the entire cohort to work on, yet small enough to be completed within the required timeframe.
+1.  **Address a significant need:** The solution addresses a genuine humanitarian or societal need experienced by a large population.
+2.  **Fill a gap:** The need is not already sufficiently addressed by an existing, successful solution.
+3.  **Non-commercial viability:** The problem is unlikely to be solved by a commercial entity.
+4.  **Appropriate scope:** The project is large enough for the entire cohort to contribute to, yet focused enough to be completed within the required timeframe.
 
 ## Iterative Refinement
 
 ![teamConsolidation.png](teamConsolidation.png)
 
-Initially, you will be assigned a partner for the first working block. Together, you will find, frame, research, and propose a possible solution for the cohort to consider. At the end of the block, you will present your solution to the cohort for feedback and celebration.
+During the first working block, you will be assigned a partner. Together, you will identify, frame, research, and propose a possible solution for the cohort to consider. At the end of the block, you will present your solution to the cohort for feedback.
 
-1. **Submit:** Each team pushes its deliverables to its GitHub team repository.
-2. **Review:** Assigned peer teams provide feedback using a "Strength / Question / Next Step" format. Mentors provide coaching comments on the pull request or in small-group conferences. Faculty review the artifacts against the rubric to provide written guidance.
-3. **Demo:** Each team pitches their solution to the class for feedback and celebration.
-4. **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise the artifact during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up.
-5. **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While class feedback informs the decision, it is not determined by a popularity vote.
+The refinement process follows these steps:
 
-Teams and solutions are then merged for additional rounds of framing, research, and proposal refinement. This process continues until only one proposal remains. This becomes the target solution for the cohort and undergoes a final round of refinement before active development begins.
+1.  **Submit:** Each team pushes its deliverables to its assigned GitHub team repository.
+2.  **Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences. Faculty review the artifacts against the rubric to provide formal written guidance.
+3.  **Demo:** Each team pitches their solution to the class for feedback and peer review.
+4.  **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up if needed.
+5.  **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While class feedback informs the decision, the final selection is not determined by a popularity vote.
+
+As the semester progresses, teams and solutions are merged for additional rounds of framing, research, and proposal refinement. This process continues until only one proposal remains. This becomes the target solution for the cohort and undergoes a final round of refinement before active development begins.
 
 ## Working Block Focus
 
-Each working block focuses on different aspects of the software engineering disciplinary pattern.
+Each working block focuses on specific aspects of the software engineering disciplinary pattern.
 
 ![refinementFocus.png](refinementFocus.png)
 
-Initially, solution proposals are broad and general as the framing begins to emerge. However, as research, design, and validation continue, the proposals become increasingly detailed and actionable.
+Initially, solution proposals are broad as the framing begins to emerge. However, as research, design, and validation continue, the proposals become increasingly detailed, technical, and actionable.
 
 ## Supporting Instruction
 
-During each working block instruction is provided that focus on the needs of that block.
+Throughout each working block, synchronized instruction is provided to deliver just-in-time support for the specific methodologies and technical requirements of that phase. These instructional modules act as scaffolding, bridging the gap between theoretical software engineering principles and the practical demands of the refinement process. By aligning curriculum with project progression, teams receive the conceptual tools and industry-standard frameworks necessary to transform a broad idea into a technically viable, well-documented project ready for active development.
 
-* Block 1 - frame - identify problem, define justification for and defensibility of solution, elevator pitch, find customers, gather evidence, identify actors, objects, and tasks
-* Block 2 - research - study the domain, explore previous solutions, find constraints, collect data, synthesize evidence, probe technology
-* Block 3 - design - mock ux, consider security, define architecture, select technology, estimate cost, create dirty demos, define slo/rpo/rto/..., define deployment, define observability
-* Block 4 - finalize - solidify architecture, create high level documents, organize teams, setup infrastructure for project, issues, repo, communication, reporting, customer interaction
+### Block 1: Frame
+The Framing phase focuses on defining the "why" and "who" of the project. It ensures that the problem is well-understood and that there is a compelling reason to solve it within the SE Studio context.
+
+| Activity | Description |
+| :--- | :--- |
+| **Problem Identification** | Clearly define the core humanitarian or societal challenge being addressed. |
+| **Justification & Defensibility** | Provide evidence for why this solution is necessary and why it is viable for this program. |
+| **Elevator Pitch** | Create a concise, persuasive summary of the solution to gain stakeholder buy-in. |
+| **Customer Identification** | Identify the specific populations, organizations, and stakeholders impacted by the solution. |
+| **Evidence Gathering** | Collect qualitative and quantitative data to support the framing of the problem. |
+| **Actor/Object/Task Definition** | Map out the primary entities, data objects, and workflows involved in the solution. |
+
+### Block 2: Research
+The Research phase shifts the focus toward existing knowledge and technical feasibility. Teams look backward at prior attempts and forward at potential technological paths to ensure the solution is grounded in reality.
+
+| Activity | Description |
+| :--- | :--- |
+| **Domain Study** | Conduct a deep dive into the specific field, industry, or social context of the problem. |
+| **Previous Solutions** | Analyze existing tools or past attempts to identify gaps, failures, and opportunities for improvement. |
+| **Constraint Identification** | Determine technical, legal, ethical, or social limitations that will impact the solution. |
+| **Data Synthesis** | Combine disparate research findings into a coherent set of actionable insights. |
+| **Technology Probing** | Evaluate and test potential technical stacks, third-party APIs, or frameworks via small spikes. |
+
+### Block 3: Design
+In the Design phase, the abstract solution begins to take concrete form. This includes both the user-facing interface and the underlying technical architecture required to meet performance and security standards.
+
+| Activity | Description |
+| :--- | :--- |
+| **UX Mockups** | Create visual representations and wireframes of the user interface and experience. |
+| **Security Requirements** | Define protocols for data protection, privacy, and access control. |
+| **Architecture Definition** | Map out the structural design of the software system, including components and interactions. |
+| **Tech Stack Selection** | Finalize the specific languages, frameworks, and databases to be used for development. |
+| **Cost Estimation** | Predict operational expenses, hosting costs, and resource requirements. |
+| **"Dirty Demos"** | Build quick, low-fidelity prototypes to prove core technical concepts or risky features. |
+| **Service Level Objectives** | Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time). |
+
+### Block 4: Finalize
+The Finalization phase prepares the project for active development. This involves setting up the professional environment and organizational structures required for the entire cohort to collaborate effectively.
+
+| Activity | Description |
+| :--- | :--- |
+| **Architecture Solidification** | Finalize and document the system design to ensure all teams have a "north star." |
+| **High-Level Documentation** | Produce the initial technical READMEs and user documentation for the project. |
+| **Team Organization** | Distribute responsibilities across development sub-teams and assign leadership roles. |
+| **Infrastructure Setup** | Configure GitHub repositories, issue tracking (Project Boards), and CI/CD pipelines. |
+| **Communication Protocols** | Define how the team interacts internally and establishes protocols for customer interaction. |
+| **Customer recruitment** | Contact customers and negotiate commitment. |
