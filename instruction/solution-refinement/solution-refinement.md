@@ -50,6 +50,8 @@ The Framing phase focuses on defining the "why" and "who" of the project. It ens
 ### Block 2: Research
 The Research phase shifts the focus toward existing knowledge and technical feasibility. Teams look backward at prior attempts and forward at potential technological paths to ensure the solution is grounded in reality.
 
+![research.png](research.png)
+
 | Activity | Description |
 | :--- | :--- |
 | **Domain Study** | Conduct a deep dive into the specific field, industry, or social context of the problem. |
