@@ -33,4 +33,3 @@ Your first task is to confirm your ability to access and contribute to the cohor
 
 **Example**: _https://github.com/byusestudio/cohort2027/tree/main/members/cosmocougar_
 ```
-![image-1.png](image-1.png)
