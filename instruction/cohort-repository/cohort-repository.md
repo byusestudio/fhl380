@@ -9,10 +9,12 @@ The primary artifact for defining, monitoring, and showcasing your progress is t
 │   ├── blue/
 │   │   ├── frame/
 │   │   ├── research/
+│   │   ├── design/
+│   │   ├── validate/
+│   │   ├── final/
 │   │   └── README.md
 │   └── <teamname>/
-│       ├── frame/
-│       ├── research/
+│       ├── <frame ... final>/
 │       └── README.md
 ├── members/
 │   ├── cosmocougar/
