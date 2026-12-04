@@ -4,6 +4,8 @@ SE Studio combines the software engineering disciplinary pattern of engagement w
 
 ![teamwork.png](teamwork.png)
 
+## Disciplinary Pattern
+
 The entire program follows the recurring disciplinary pattern used in Software Engineering:
 
 ![disciplinaryPattern.svg](disciplinaryPattern.svg)
