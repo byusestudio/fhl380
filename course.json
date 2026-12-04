@@ -32,6 +32,13 @@
             "e0bb0202-28d8-49ff-b60b-35337d2e6cd9"
           ],
           "description": ""
+        },
+        {
+          "title": "Solution refinement",
+          "type": "instruction",
+          "path": "instruction/solution-refinement/solution-refinement.md",
+          "id": "cb52a55c-b511-47ef-83c6-ffd87623b48b",
+          "description": ""
         }
       ]
     }
