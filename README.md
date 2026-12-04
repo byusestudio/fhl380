@@ -8,7 +8,7 @@ SE Studio combines the software engineering disciplinary pattern of engagement w
 
 The entire program follows the recurring disciplinary pattern used in Software Engineering:
 
-![disciplinaryPattern.svg](disciplinaryPattern.svg)
+![disciplinaryPattern.png](disciplinaryPattern.png)
 
 These activities are not only phases of a project. They are the program’s underlying way of thinking and working. Students should repeatedly practice the complete cycle at different scales: while selecting a project, designing a feature, implementing a component, preparing a release, and evaluating the social effect of the system.
 
