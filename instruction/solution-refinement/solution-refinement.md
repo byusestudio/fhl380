@@ -61,6 +61,8 @@ The Research phase shifts the focus toward existing knowledge and technical feas
 ### Block 3: Design
 In the Design phase, the abstract solution begins to take concrete form. This includes both the user-facing interface and the underlying technical architecture required to meet performance and security standards.
 
+![design.png](design.png)
+
 | Activity | Description |
 | :--- | :--- |
 | **UX Mockups** | Create visual representations and wireframes of the user interface and experience. |
@@ -73,6 +75,8 @@ In the Design phase, the abstract solution begins to take concrete form. This in
 
 ### Block 4: Validation
 The Validation phase is the final check before fully committing to the solution. It ensures that the remaining proposed solutions are effective, ethical, and feasible, providing the cohort with the confidence needed to move into active development.
+
+![validation.png](validation.png)
 
 | Activity | Description |
 | :--- | :--- |
