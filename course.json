@@ -1,15 +1,26 @@
 {
-  "schedule": "schedule/schedule.md",
-  "syllabus": "instruction/syllabus/syllabus.md",
+  "title": "FHL - SE Studio",
+  "links": {},
+  "schedule": {
+    "id": "14f2ace4-92b5-4bc3-ac35-4d77dd0dc647",
+    "files": []
+  },
   "modules": [
     {
-      "id": "2481ede4-8d7c-486e-96db-65babdc14701",
       "title": "Course info",
       "topics": [
         {
-          "id": "548a6ce0-e585-44ec-8775-753b370930cb",
           "title": "Home",
-          "path": "README.md"
+          "path": "README.md",
+          "id": "548a6ce0-e585-44ec-8775-753b370930cb",
+          "state": "published"
+        },
+        {
+          "title": "Checkpoints",
+          "type": "instruction",
+          "path": "instruction/checkpoints/checkpoints.md",
+          "id": "d815a4d4-d06d-4ec3-8d1d-ad78c8e7634a",
+          "description": ""
         }
       ]
     }
