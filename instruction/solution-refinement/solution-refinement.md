@@ -1,34 +1,30 @@
-# Solution refinement
+# Solution Refinement
 
-SE Studio works by generating lots of candidate solutions for real world humanitarian or societal problems. A candidate solution needs to be detailed enough that it stands a reasonable chance of satisfying the constraints of an acceptable SE Studio project. This includes:
+SE Studio works by generating numerous candidate solutions for real-world humanitarian or societal problems. A candidate solution must be detailed enough to satisfy the constraints of an acceptable SE Studio project. These criteria include:
 
-1. Addresses a real humanitarian or societal need experienced by a significant population.
-1. Not already sufficiently addressed by an existing successful solution.
-1. Not likely to be satisfied by a commercial entity.
-1. Large enough for the whole cohort to work on, but small enough that it can be completed in the required period.
+1. **Addresses a significant need:** The solution addresses a real humanitarian or societal need experienced by a large population.
+2. **Fills a gap:** The need is not already sufficiently addressed by an existing, successful solution.
+3. **Non-commercial:** The problem is unlikely to be solved by a commercial entity.
+4. **Appropriate scope:** The project is large enough for the entire cohort to work on, yet small enough to be completed within the required timeframe.
 
-## Iterative refinement
+## Iterative Refinement
 
 ![teamConsolidation.png](teamConsolidation.png)
 
-Initially you will be assigned a partner for the first working block. With your partner you will find, frame, research, and propose a possible solution that could be used by the cohort. At the end of the working block you will present your solution to the cohort for feedback and celebration.
+Initially, you will be assigned a partner for the first working block. Together, you will find, frame, research, and propose a possible solution for the cohort to consider. At the end of the block, you will present your solution to the cohort for feedback and celebration.
 
-1. Submit: Each team pushes its deliverables to its GitHub team repository.
+1. **Submit:** Each team pushes its deliverables to its GitHub team repository.
+2. **Review:** Assigned peer teams provide feedback using a "Strength / Question / Next Step" format. Mentors provide coaching comments on the pull request or in small-group conferences. Faculty review the artifacts against the rubric to provide written guidance.
+3. **Demo:** Each team pitches their solution to the class for feedback and celebration.
+4. **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise the artifact during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up.
+5. **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While class feedback informs the decision, it is not determined by a popularity vote.
 
-1. Review: Assigned peer teams use a short “strength / question / next step” form. Mentors give coaching comments on the pull request or in a small-group conference. Faculty review the artifact against the rubric and give written guidance.
+Teams and solutions are then merged for additional rounds of framing, research, and proposal refinement. This process continues until only one proposal remains. This becomes the target solution for the cohort and undergoes a final round of refinement before active development begins.
 
-1. Demo: Each team pitches their solution to the class for feedback and celebration.
+## Cycle Focus
 
-1. Respond and revise: Teams discuss the feedback, record decisions and owners in GitHub, and revise the artifact during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the rubric score is based on the revised submission. Students may request a private follow-up.
-
-1. Select: Faculty facilitate the narrowing decision after the review, using published criteria and the evidence submitted. Class feedback informs the decision; popularity votes do not determine it.
-
-Teams and solutions are then combined for additional rounds of framing, research, and proposal refinement. This continues until there is only one proposal left. This becomes the target solution for the cohort and will go through a final round of refinement before active development begins.
-
-## Cycle focus
-
-Each refinement cycle focuses on different parts of the software engineering disciplinary pattern.
+Each refinement cycle focuses on different aspects of the software engineering disciplinary pattern.
 
 ![refinementFocus.png](refinementFocus.png)
 
-Initially solution proposals will be vauge and general as the framing begins to emerge, but as research, design, and validation continues the proposals will become more detailed and actionable.
+Initially, solution proposals are broad and general as the framing begins to emerge. However, as research, design, and validation continue, the proposals become increasingly detailed and actionable.
