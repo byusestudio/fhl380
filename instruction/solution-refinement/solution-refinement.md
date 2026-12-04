@@ -21,10 +21,19 @@ Initially, you will be assigned a partner for the first working block. Together,
 
 Teams and solutions are then merged for additional rounds of framing, research, and proposal refinement. This process continues until only one proposal remains. This becomes the target solution for the cohort and undergoes a final round of refinement before active development begins.
 
-## Cycle Focus
+## Working Block Focus
 
-Each refinement cycle focuses on different aspects of the software engineering disciplinary pattern.
+Each working block focuses on different aspects of the software engineering disciplinary pattern.
 
 ![refinementFocus.png](refinementFocus.png)
 
 Initially, solution proposals are broad and general as the framing begins to emerge. However, as research, design, and validation continue, the proposals become increasingly detailed and actionable.
+
+## Supporting Instruction
+
+During each working block instruction is provided that focus on the needs of that block.
+
+* Block 1 - frame - identify problem, define justification for and defensibility of solution, elevator pitch, find customers, gather evidence, identify actors, objects, and tasks
+* Block 2 - research - study the domain, explore previous solutions, find constraints, collect data, synthesize evidence, probe technology
+* Block 3 - design - mock ux, consider security, define architecture, select technology, estimate cost, create dirty demos, define slo/rpo/rto/..., define deployment, define observability
+* Block 4 - finalize - solidify architecture, create high level documents, organize teams, setup infrastructure for project, issues, repo, communication, reporting, customer interaction
