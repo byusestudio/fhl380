@@ -71,7 +71,18 @@ In the Design phase, the abstract solution begins to take concrete form. This in
 | **"Dirty Demos"** | Build quick, low-fidelity prototypes to prove core technical concepts or risky features. |
 | **Service Level Objectives** | Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time). |
 
-### Block 4: Finalize
+### Block 4: Validation
+The Validation phase is the final check before fully committing to the solution. It ensures that the remaining proposed solutions are effective, ethical, and feasible, providing the cohort with the confidence needed to move into active development.
+
+| Activity | Description |
+| :--- | :--- |
+| **User Feedback Sessions** | Validate the design and workflows with target populations or representative stakeholders. |
+| **Risky Assumption Testing** | Identify and test the critical assumptions that must be true for the solution to succeed. |
+| **Feasibility Verification** | Confirm that the proposed technology stack and architecture are realistic within project constraints. |
+| **Ethical Review** | Evaluate the solution for potential bias, safety concerns, or unintended social consequences. |
+| **Stakeholder Consensus** | Achieve alignment among the cohort and mentors that the solution is ready for implementation. |
+
+### Block 5: Finalize
 The Finalization phase prepares the project for active development. This involves setting up the professional environment and organizational structures required for the entire cohort to collaborate effectively.
 
 | Activity | Description |
