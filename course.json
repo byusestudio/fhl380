@@ -20,6 +20,14 @@
           "type": "instruction",
           "path": "instruction/checkpoints/checkpoints.md",
           "id": "d815a4d4-d06d-4ec3-8d1d-ad78c8e7634a",
+          "state": "published",
+          "description": ""
+        },
+        {
+          "title": "Cohort repository",
+          "type": "instruction",
+          "path": "instruction/cohort-repository/cohort-repository.md",
+          "id": "d433113f-a812-4cf6-b1f8-dc15b86004e4",
           "description": ""
         }
       ]
