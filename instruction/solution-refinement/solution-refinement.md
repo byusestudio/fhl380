@@ -10,6 +10,12 @@ SE Studio works by generating lots of candidate solutions for real world humanit
 
 ## Iterative refinement
 
-Initially you will be assigned a partner for the first working block. With your partner you will find, frame, explore, and propose a possible solution that could be used by the cohort. At the end of the working block you will present your solution to the cohort for feedback and celebration.
+Initially you will be assigned a partner for the first working block. With your partner you will find, frame, research, and propose a possible solution that could be used by the cohort. At the end of the working block you will present your solution to the cohort for feedback and celebration.
 
-Teams and solutions are then combined for additional rounds of framing, exploration, and proposal refinement. This continues until there is only one proposal left. This becomes the target solution for the cohort and will go through a final round of refinement before active develpment begins.
+![teamConsolidation.png](teamConsolidation.png)
+
+Teams and solutions are then combined for additional rounds of framing, research, and proposal refinement. This continues until there is only one proposal left. This becomes the target solution for the cohort and will go through a final round of refinement before active development begins.
+
+Each refinement cycle focuses on different parts of the software engineering disciplinary pattern. 
+
+![refinementFocus.png](refinementFocus.png)
