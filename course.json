@@ -59,6 +59,9 @@
           "type": "instruction",
           "path": "instruction/justification-defensibility/justification-defensibility.md",
           "id": "fbc64449-a3f4-4c6e-93a7-216b15cbc58f",
+          "interactions": [
+            "3333a63f-fe7f-4f77-9f24-23254b5ed1c2"
+          ],
           "description": "Provide evidence for why this solution is necessary and why it is viable for this program.\n\nIdentifying a real problem doesn't necessarily mean it is a problem that we should solve. President Nelson taught that there is Good, Better, and Best.\n\nWe want to spend our resources solving the best problems.\n\nA basic equation that balances need, cost, and return along with likelihood that we are the only ones who will address the problem is critical to the justification and defensibility discussion.\n\nDiscussion of how to justify without bias. \n\nDiscussion of how this solution is defensibly better than existing solutions or solutions that others could easily copy or implement"
         },
         {
