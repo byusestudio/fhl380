@@ -52,6 +52,9 @@
           "type": "instruction",
           "path": "instruction/introduction-to-framing/introduction-to-framing.md",
           "id": "86f139a3-5ddd-4a82-a97c-5678d0e9ff02",
+          "interactions": [
+            "70e66e79-2ff0-44bd-b9ee-2aff048fb8ed"
+          ],
           "description": "What it means to frame a problem, why it is important, and why it must be done before any other activity. \n\nThe core concept is to describe the problem from a user's perspective and not from the perspective of  a technical solution."
         },
         {
