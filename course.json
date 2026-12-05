@@ -113,7 +113,15 @@
     },
     {
       "title": "Research",
-      "topics": []
+      "topics": [
+        {
+          "title": "Historical Appreciation",
+          "type": "instruction",
+          "path": "instruction/historical-appreciation/historical-appreciation.md",
+          "id": "89147fa8-f6f6-45f0-8079-8f54596652ab",
+          "description": "Conduct a deep dive into the history of the specific field, industry, or social context of the problem.\n\nYou can't create a true solution for a problem unless you understand the history that created the current context.\n\nWhat are the economic, societal, religious, governmental factors. Is there impact from war, famine, natural disaster, or man made disaster.\n\nWhat are the resources that are available or missing.\n\nWhat is the mental and physical state of the population."
+        }
+      ]
     }
   ]
 }
