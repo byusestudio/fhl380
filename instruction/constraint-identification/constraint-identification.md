@@ -4,6 +4,26 @@ In the previous topic, we explored the importance of building upon existing work
 
 Remember that our goal is to "fail fast." If a project is destined to be shut down by a regulatory body or rejected by its intended users, it is much better to discover that during the research phase than after spending six months and a significant budget on development.
 
+
+```mermaid
+%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
+flowchart TD
+    Start[Problem Statement] --> Tech[Technical Constraints]
+    Start --> Legal[Legal/Regulatory Constraints]
+    Start --> Ethic[Ethical/Moral Constraints]
+    Start --> Soc[Social/Cultural Constraints]
+    
+    Tech --> Sol[Solution Space]
+    Legal --> Sol
+    Ethic --> Sol
+    Soc --> Sol
+    
+    Sol --> Success{Feasible?}
+    Success -- Yes --> Prototype[Build/Test]
+    Success -- No --> Pivot[Pivot or Fail Fast]
+```
+
+
 ## The Danger of Technical Myopia
 
 Engineers often suffer from technical myopia: the tendency to view every problem exclusively through the lens of code, architecture, and algorithms. When you focus solely on the "how" of the technology, you risk being blindsided when you move into production.
@@ -37,24 +57,6 @@ Software is never deployed into a vacuum; it is deployed into a human culture.
 *   **Literacy and Language:** Is the solution designed for users who may have low digital literacy or who speak a dialect not supported by standard libraries?
 *   **Trust and Adoption:** In many communities, there is a deep-seated distrust of outside technology. If your solution requires users to input sensitive information, the social constraint of "trust" becomes a functional requirement for your UI/UX design.
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    Start[Problem Statement] --> Tech[Technical Constraints]
-    Start --> Legal[Legal/Regulatory Constraints]
-    Start --> Ethic[Ethical/Moral Constraints]
-    Start --> Soc[Social/Cultural Constraints]
-    
-    Tech --> Sol[Solution Space]
-    Legal --> Sol
-    Ethic --> Sol
-    Soc --> Sol
-    
-    Sol --> Success{Feasible?}
-    Success -- Yes --> Prototype[Build/Test]
-    Success -- No --> Pivot[Pivot or Fail Fast]
-```
-
 ## Strategies for Identification and Mitigation
 
 Identifying constraints is an active research task, not a passive one. You cannot find these constraints by looking at your code; you find them by looking at the world.
@@ -67,6 +69,13 @@ Standardize your research by performing a PESTLE analysis (Political, Economic, 
 
 **3. The "Pre-Mortem"**
 Gather your team and imagine that it is one year in the future and the project has completely failed. Now, work backward to determine what killed it. Was it a change in data privacy laws? Was it a lack of adoption due to a complicated interface? This exercise helps surface hidden constraints that the team might be subconsciously avoiding.
+
+
+```masteryls
+{"id":"306b3a0e-28c8-47ea-89e9-408c4edeb499", "title":"Identifying constraints", "type":"essay" }
+You are designing a solution for an social-economic environment that your team does not have experience with. What do you do?
+```
+
 
 ## Addressing Constraints Properly
 
