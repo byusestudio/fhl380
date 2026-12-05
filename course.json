@@ -52,6 +52,7 @@
           "type": "instruction",
           "path": "instruction/problem-identification/problem-identification.md",
           "id": "388147f2-a726-4c73-9cbc-92016502382b",
+          "state": "published",
           "description": "Clearly define the core humanitarian or societal challenge being addressed."
         },
         {
@@ -59,6 +60,7 @@
           "type": "instruction",
           "path": "instruction/justification-defensibility/justification-defensibility.md",
           "id": "fbc64449-a3f4-4c6e-93a7-216b15cbc58f",
+          "state": "published",
           "interactions": [
             "3333a63f-fe7f-4f77-9f24-23254b5ed1c2"
           ],
@@ -69,6 +71,7 @@
           "type": "instruction",
           "path": "instruction/elevator-pitch/elevator-pitch.md",
           "id": "bdb95e89-bfa2-43ac-8c3d-63b8ba439b93",
+          "state": "published",
           "interactions": [
             "b0396310-f5c0-4e16-940c-936e992941cd"
           ],
@@ -79,10 +82,18 @@
           "type": "instruction",
           "path": "instruction/customer-identification/customer-identification.md",
           "id": "c355a142-5942-4cb1-8bbb-d1a976d6b334",
+          "state": "published",
           "interactions": [
             "ff384018-ce48-4d31-af1e-dc8dfb45e52f"
           ],
           "description": "Identify the specific populations, organizations, and stakeholders impacted by the solution.\n\nOnce you have picked a justifiable and defensible problem to solve you must properly identify the customer. \n\nDiscuss how to properly identify the customer, avoid over generalizing to tangential users, create  customer personas.\n\nConsider referencing the principles taught in attest's customer profiling guide"
+        },
+        {
+          "title": "Evidence Gathering",
+          "type": "instruction",
+          "path": "instruction/evidence-gathering/evidence-gathering.md",
+          "id": "6ff15284-b108-4c16-8373-58e1dd787785",
+          "description": "Collect qualitative and quantitative data to support the framing of the problem, customer identification, and proposed solution.\n\nDiscuss specific methods for evidence gathering, organization, and correlation."
         }
       ]
     }
