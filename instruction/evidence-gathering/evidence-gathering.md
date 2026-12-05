@@ -32,7 +32,7 @@ Interviews are the gold standard for qualitative evidence. When engaging with hu
 
 ### Surveys and Questionnaires
 
-Surveys allow you to reach a broader audience quickly. They are excellent for gathering quantitative data to support the findings of your interviews. If three interviewees mention that data entry is a bottleneck, a survey can help you determine if `85%` of the total staff feels the same way.
+Surveys allow you to reach a broader audience quickly. They are excellent for gathering quantitative data to support the findings of your interviews. If three interviewees mention that data entry is a bottleneck, a survey can help you determine if 85% of the total staff feels the same way.
 *   **Best Practice:** Keep surveys short and focused. Ensure that Likert scales (e.g., 1-5) are clearly defined to minimize ambiguity in the results.
 
 ### Artifact Analysis and Observation
@@ -41,7 +41,7 @@ Often, evidence exists in the tools people already use. Analyzing existing sprea
 
 ### Secondary Research
 
-Not all evidence must be gathered firsthand. Existing literature, government reports, and case studies of similar humanitarian interventions provide a macro-level view of the problem. For instance, if you are tackling food insecurity, searching for `UN Food and Agriculture Organization` reports can provide context on the scale of the issue in your target region.
+Not all evidence must be gathered firsthand. Existing literature, government reports, and case studies of similar humanitarian interventions provide a macro-level view of the problem. For instance, if you are tackling food insecurity, searching for **UN Food and Agriculture Organization** reports can provide context on the scale of the issue in your target region.
 
 ## Organizing and Correlating Evidence
 
@@ -49,11 +49,11 @@ Once data is collected, it must be organized so that it can be synthesized into 
 
 ### Coding and Tagging Qualitative Data
 
-When you have hours of interview transcripts, you need a way to find patterns. "Coding" involves labeling segments of text with keywords. For example, every time a user mentions "security" or "privacy," you tag that quote. Over time, you might find that `security` is the most frequently mentioned concern, signaling it as a high priority for your solution's justification.
+When you have hours of interview transcripts, you need a way to find patterns. "Coding" involves labeling segments of text with keywords. For example, every time a user mentions "security" or "privacy," you tag that quote. Over time, you might find that _security_ is the most frequently mentioned concern, signaling it as a high priority for your solution's justification.
 
 ### Triangulation and Correlation
 
-Correlation in evidence gathering is the process of looking for "triangulation"—where multiple data sources point to the same conclusion. 
+Correlation in evidence gathering is the process of looking for "triangulation", where multiple data sources point to the same conclusion. 
 
 ![evidenceGathering.jpg](evidenceGathering.jpg)
 
@@ -65,30 +65,31 @@ If your interviews suggest users find the interface confusing, and your quantita
 Imagine you are building a tool to help humanitarian workers track literacy progress in refugee camps.
 
 1.  **Qualitative Evidence:** You interview three field workers who explain that they often lose track of student progress because they move between camps and don't always have the same paper folder.
-2.  **Quantitative Evidence:** You survey `25` field workers and find that `72%` report losing at least one student's progress report per month.
+2.  **Quantitative Evidence:** You survey 25 field workers and find that 72% report losing at least one student's progress report per month.
 3.  **Correlation:** The qualitative stories explain the "chaos" of the environment, while the quantitative data proves it is a recurring issue for nearly three-quarters of the staff.
-4.  **Justification:** You can now frame the problem: "The current paper-based tracking system results in a `72%` failure rate in data continuity, preventing long-term literacy gains for refugee students."
+4.  **Justification:** You can now frame the problem: "The current paper-based tracking system results in a 72% failure rate in data continuity, preventing long-term literacy gains for refugee students."
 
 ## Common Challenges and Solutions
 
 **Challenge: Confirmation Bias.**
 It is tempting to look for evidence that supports your favorite solution rather than evidence that truly defines the problem.
-*   **Solution:** Actively seek "disconfirming evidence." Ask stakeholders, "What is a reason why this software might fail?" or "What parts of the current process actually work well and shouldn't be changed?"
+>   **Solution:** Actively seek "disconfirming evidence." Ask stakeholders, "What is a reason why this software might fail?" or "What parts of the current process actually work well and shouldn't be changed?"
 
 **Challenge: Access to End-Users.**
 In humanitarian projects, end-users may be in different time zones or have limited internet access.
-*   **Solution:** Rely on "proxies" (people who work closely with the end-users) if necessary, but prioritize at least one or two direct interactions to ensure your data isn't filtered through too many layers.
+>   **Solution:** Rely on "proxies" (people who work closely with the end-users) if necessary, but prioritize at least one or two direct interactions to ensure your data isn't filtered through too many layers.
 
 **Challenge: Small Sample Sizes.**
 In niche humanitarian fields, you might only have `n < 10` potential users to talk to.
-*   **Solution:** Focus heavily on deep qualitative insights. While the data might not be statistically significant in a global sense, it is highly significant for the specific "customer" you are serving.
-
-## Further Engagement
-
-To deepen your understanding of evidence-based software design, consider exploring these resources:
-*   *The Mom Test* by Rob Fitzpatrick: A guide on how to talk to customers and gather evidence when everyone is lying to you (usually out of politeness).
-*   *Contextual Design* by Hugh Beyer and Karen Holtzblatt: A technical approach to gathering evidence through immersion in the user's environment.
+>   **Solution:** Focus heavily on deep qualitative insights. While the data might not be statistically significant in a global sense, it is highly significant for the specific "customer" you are serving.
 
 ## Summary
 
 Evidence gathering is the bridge between a vague humanitarian goal and a concrete software engineering project. By utilizing both qualitative and quantitative methods, organizing data through coding, and correlating insights via triangulation, you create a robust foundation for your project. This evidence doesn't just support your solution; it defines the problem and identifies the customer with a level of clarity that ensures the software you build in the SE Studio will provide real, defensible value to the world.
+
+
+### External Resources
+
+To deepen your understanding of evidence-based software design, consider exploring these resources:
+*   *The Mom Test* by Rob Fitzpatrick: A guide on how to talk to customers and gather evidence when everyone is lying to you (usually out of politeness).
+*   *Contextual Design* by Hugh Beyer and Karen Holtzblatt: A technical approach to gathering evidence through immersion in the user's environment.
