@@ -89,6 +89,16 @@
           "description": "Identify the specific populations, organizations, and stakeholders impacted by the solution.\n\nOnce you have picked a justifiable and defensible problem to solve you must properly identify the customer. \n\nDiscuss how to properly identify the customer, avoid over generalizing to tangential users, create  customer personas.\n\nConsider referencing the principles taught in attest's customer profiling guide"
         },
         {
+          "title": "Domain definition",
+          "type": "instruction",
+          "path": "instruction/domain-definition/domain-definition.md",
+          "id": "26125c82-1201-42de-824a-fe5fb58f4855",
+          "interactions": [
+            "9bfc283d-1d91-4803-b179-631b949f5611"
+          ],
+          "description": "Discuss the value of Mapping out the primary entities, data objects, and workflows involved in the solution.\n\nDescribe a formal process for collecting and representing the important entities. Discuss visualization and diagrams that can be used to abstract the domain to the essential details while still making the solution extensible to future enhancement"
+        },
+        {
           "title": "Evidence Gathering",
           "type": "instruction",
           "path": "instruction/evidence-gathering/evidence-gathering.md",
@@ -98,16 +108,6 @@
             "8529b18e-58c8-4752-908d-b28e9844ee04"
           ],
           "description": "Collect qualitative and quantitative data to support the framing of the problem, customer identification, and proposed solution.\n\nDiscuss specific methods for evidence gathering, organization, and correlation."
-        },
-        {
-          "title": "Domain definition",
-          "type": "instruction",
-          "path": "instruction/domain-definition/domain-definition.md",
-          "id": "26125c82-1201-42de-824a-fe5fb58f4855",
-          "interactions": [
-            "9bfc283d-1d91-4803-b179-631b949f5611"
-          ],
-          "description": "Discuss the value of Mapping out the primary entities, data objects, and workflows involved in the solution.\n\nDescribe a formal process for collecting and representing the important entities. Discuss visualization and diagrams that can be used to abstract the domain to the essential details while still making the solution extensible to future enhancement"
         }
       ]
     }
