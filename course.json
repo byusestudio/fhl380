@@ -179,6 +179,10 @@
           "type": "instruction",
           "path": "instruction/constraint-identification/constraint-identification.md",
           "id": "bbce5be8-0a99-4b10-b1c5-b03ca538889b",
+          "state": "published",
+          "interactions": [
+            "306b3a0e-28c8-47ea-89e9-408c4edeb499"
+          ],
           "description": "Determine technical, legal, ethical, or social limitations that will impact the solution so that you don't just focus on technology and get blindsided when you go into production.\n\nFor example, if you target market requires European users then you must understand the constraints of GDPR.\n\nDiscuss examples of each type of constraint and give suggestions on proper ways of addressing them"
         }
       ]
