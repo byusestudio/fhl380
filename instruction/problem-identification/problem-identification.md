@@ -38,15 +38,17 @@ flowchart TD
 
 ### Root Cause Analysis: The 5 Whys
 
-One of the most effective tools for problem identification is the `5 Whys` technique. By repeatedly asking "Why?" you can peel back the layers of an issue to find the source.
+One of the most effective tools for problem identification is the **5 Whys** technique. By repeatedly asking "Why?" you can peel back the layers of an issue to find the source.
 
-1.  **Observation:** The rural clinic is losing patient records.
+**Observation:** The rural clinic is losing patient records.
+
 2.  **Why?** Because the paper files are often misfiled or damaged by humidity.
 3.  **Why?** Because there is no standardized filing system or climate-controlled storage.
 4.  **Why?** Because the staff is overwhelmed and lacks administrative training.
-5.  **Why?** (Root Cause) Because the current workflow requires duplicate data entry across three different government forms, leading to administrative burnout and physical clutter.
+5.  **Why?** Because the current workflow requires duplicate data entry across three different government forms.
+6.  **Why? (Root Cause)** Because the reporting infrastructure was designed for central data aggregation without considering the operational constraints and storage realities of rural clinical environments.
 
-By the fifth "why," we realize the problem isn't just "paper is bad," but that "redundant reporting creates administrative overhead that leads to data loss."
+By the fifth "why," we realize the problem isn't just "paper is bad," but that "uncoordinated reporting requirements create administrative overhead that leads to systemic data loss."
 
 ## Crafting the Problem Statement
 
