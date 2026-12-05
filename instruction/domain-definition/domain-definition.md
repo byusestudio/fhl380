@@ -37,7 +37,7 @@ A domain model focuses on the conceptual entities and their relationships. Unlik
 
 In the diagram above, we see the essential flow of a generic humanitarian service. By keeping the diagram focused on these high-level connections, we ensure the solution remains extensible. If we later need to add a `Grant` entity, we can see exactly where it fits—likely connecting to `Agency` and `Resource`—without breaking the existing logic.
 
-For complex organizations it is essential that you create visualizations that can help you understand the complexity of the problems you are trying to address. For example, the United States Congress can take the appearance of a chaotic swarm of debating legislators. 
+For complex organizations, it is essential that you create visualizations that can help you understand the complexity of the problems you are trying to address. For example, the United States Congress can take the appearance of a chaotic swarm of debating legislators. 
 
 ![congress.png](congress.png)
 
