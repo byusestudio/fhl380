@@ -2,6 +2,8 @@
 
 Before a single line of code is written or a database schema is designed, the most critical task of a software engineer is to understand the "why." In the context of the SE Studio, where we aim to address humanitarian and societal challenges, this stage is not merely a formality—it is the foundation of ethical and impactful engineering. Problem identification is the process of stripping away assumptions to reveal the core friction in a system, ensuring that the software we build serves a genuine human need rather than just satisfying a technical curiosity.
 
+![problemSolving.jpg](problemSolving.jpg)
+
 In humanitarian work, the cost of solving the wrong problem is exceptionally high. It wastes precious resources, ignores the voices of the marginalized, and can even introduce new harms. By mastering problem identification, you transition from being a "coder" to being a "problem solver," a distinction that aligns with the BYU mission of serving a world in need through professional excellence.
 
 ## The Solution-First Fallacy
@@ -76,15 +78,15 @@ Instead of a "literacy app" for kids (a solution-first approach), your problem i
 
 **Challenge: The "Kitchen Sink" Problem**
 Sometimes, you identify so many problems that the scope becomes unmanageable. This is often called scope creep at the identification stage.
-*   **Solution:** Prioritize the "Critical Path." Ask, "Which problem, if solved, makes the other problems easier or irrelevant?"
+>   **Solution:** Prioritize the "Critical Path." Ask, "Which problem, if solved, makes the other problems easier or irrelevant?"
 
 **Challenge: Confirmation Bias**
 You might go into an interview looking for a reason to use a specific technology (e.g., "I really want to use blockchain").
-*   **Solution:** Practice active listening. Record interviews and have a peer review them to see if you led the witness toward your preferred solution.
+>   **Solution:** Practice active listening. Record interviews and have a peer review them to see if you led the witness toward your preferred solution.
 
 **Challenge: Access to End Users**
 In humanitarian software, your users might be on the other side of the world.
-*   **Solution:** Utilize proxies. Talk to field workers, NGO directors, or subject matter experts who have "boots on the ground" experience. Use existing research papers and case studies from organizations like `USAID` or `UNICEF`.
+>   **Solution:** Utilize proxies. Talk to field workers, NGO directors, or subject matter experts who have "boots on the ground" experience. Use existing research papers and case studies from organizations like `USAID` or `UNICEF`.
 
 ## Summary
 
