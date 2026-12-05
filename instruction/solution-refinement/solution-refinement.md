@@ -54,7 +54,7 @@ The Research phase shifts the focus toward existing knowledge and technical feas
 
 | Activity | Description |
 | :--- | :--- |
-| **Domain Study** | Conduct a deep dive into the specific field, industry, or social context of the problem. |
+| **Historical Appreciation** | Conduct a deep dive into the history of the specific field, industry, or social context of the problem. |
 | **Previous Solutions** | Analyze existing tools or past attempts to identify gaps, failures, and opportunities for improvement. |
 | **Constraint Identification** | Determine technical, legal, ethical, or social limitations that will impact the solution. |
 | **Data Synthesis** | Combine disparate research findings into a coherent set of actionable insights. |
