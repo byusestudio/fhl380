@@ -61,15 +61,6 @@ Throughout each working block, synchronized instruction is provided to deliver j
 ### Block 1: Frame
 The Framing phase focuses on defining the "why" and "who" of the project. It ensures that the problem is well-understood and that there is a compelling reason to solve it within the SE Studio context.
 
-| Activity | Description |
-| :--- | :--- |
-| **Problem Identification** | Clearly define the core humanitarian or societal challenge being addressed. |
-| **Justification & Defensibility** | Provide evidence for why this solution is necessary and why it is viable for this program. |
-| **Customer Identification** | Identify the specific populations, organizations, and stakeholders impacted by the solution. |
-| **Domain Definition** | Map out the primary entities, data objects, and workflows involved in the solution. |
-| **Evidence Gathering** | Collect qualitative and quantitative data to support the framing of the problem. |
-| **Elevator Pitch** | Create a concise, persuasive summary of the solution to gain stakeholder buy-in. |
-
 ### Block 2: Research
 The Research phase shifts the focus toward existing knowledge and technical feasibility. Teams look backward at prior attempts and forward at potential technological paths to ensure the solution is grounded in reality.
 
