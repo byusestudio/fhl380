@@ -46,16 +46,8 @@ When you have hours of interview transcripts, you need a way to find patterns. "
 
 Correlation in evidence gathering is the process of looking for "triangulation"—where multiple data sources point to the same conclusion. 
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    A[Interview Insights] --> D{Triangulated Evidence}
-    B[Survey Data] --> D
-    C[Observational Logs] --> D
-    D --> E[Problem Frame]
-    D --> F[Customer ID]
-    D --> G[Proposed Solution]
-```
+![evidenceGathering.jpg](evidenceGathering.jpg)
+
 
 If your interviews suggest users find the interface confusing, and your quantitative analytics show a high "drop-off" rate on a specific form (e.g., `45%` of users quit halfway through), and your observations show users frequently asking for help on that same form, you have a strongly correlated piece of evidence that the UI is a critical problem.
 
