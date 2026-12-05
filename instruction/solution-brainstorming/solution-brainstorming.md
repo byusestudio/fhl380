@@ -6,6 +6,7 @@ Finding a project that fits this niche requires a balance of passion and pragmat
 
 ## The Four Pillars of a Quality Project
 
+![solutionFit.jpg](solutionFit.jpg)
 When evaluating your initial ideas, use these four criteria as a filter. A project that fails to meet one of these may lead to a lack of motivation, a redundant product, or a technical failure due to lack of resources.
 
 1. **Addressing a Significant Societal Need**
