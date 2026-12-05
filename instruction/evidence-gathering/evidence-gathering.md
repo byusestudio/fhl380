@@ -2,6 +2,8 @@
 
 In the context of the Software Engineering Studio, building enterprise-quality software for humanitarian purposes requires more than technical proficiency; it requires a deep understanding of the problem space. Evidence gathering is the rigorous process of collecting qualitative and quantitative data to validate your assumptions about the problem, the people it affects (customers/users), and the viability of your proposed solution. Without a solid foundation of evidence, even the most elegantly written code may fail to address the actual needs of the community it serves.
 
+![evidenceGathering-1.jpg](evidenceGathering-1.jpg)
+
 Gathering evidence transforms a "hunch" into a "justified frame." This process moves the project from the realm of personal opinion into a space of defensibility, where every design decision can be traced back to a specific data point or stakeholder insight. In humanitarian work, where resources are often scarce and the stakes for the end-user are high, this phase is critical to ensure that the software produced is both ethical and impactful.
 
 ## Qualitative and Quantitative Data
@@ -10,7 +12,14 @@ Effective evidence gathering relies on two distinct but complementary types of d
 
 **Qualitative data** focuses on the "why" and the "how." it provides rich, descriptive insights into user experiences, motivations, and pain points. In the Frame module, qualitative data is often gathered through semi-structured interviews, focus groups, and direct observation of current workflows. For example, if you are building a system for a rural health clinic, qualitative data might include a nurse's description of the frustration they feel when a paper-based filing system leads to lost patient records.
 
-**Quantitative data** focuses on the "what" and the "how many." It provides numerical evidence that can be analyzed statistically to show the scale and frequency of a problem. This might include the number of records lost per month, the average time taken to process a patient, or survey results where `n = 50` users rate a current process on a scale of 1 to 10. Quantitative data provides the "weight" behind your argument, allowing you to say that a problem is not just anecdotal but systemic.
+**Quantitative data** focuses on the "what" and the "how many." It provides numerical evidence that can be analyzed statistically to show the scale and frequency of a problem. This might include the number of records lost per month, the average time taken to process a patient, or survey results where n = 50 users rate a current process on a scale of 1 to 10. Quantitative data provides the "weight" behind your argument, allowing you to say that a problem is not just anecdotal but systemic.
+
+
+```masteryls
+{"id":"8529b18e-58c8-4752-908d-b28e9844ee04", "title":"Types of data", "type":"teaching" }
+I don't understand the difference between quantitative and qualitative data
+```
+
 
 ## Methods for Gathering Evidence
 
