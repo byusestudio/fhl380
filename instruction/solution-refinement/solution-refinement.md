@@ -61,10 +61,28 @@ Throughout each working block, synchronized instruction is provided to deliver j
 ### Block 1: Frame
 The Framing phase focuses on defining the "why" and "who" of the project. It ensures that the problem is well-understood and that there is a compelling reason to solve it within the SE Studio context.
 
+| Activity | Description |
+| :--- | :--- |
+| **Problem Identification** | Clearly define the core humanitarian or societal challenge being addressed. |
+| **Justification & Defensibility** | Provide evidence for why this solution is necessary and why it is viable for this program. |
+| **Customer Identification** | Identify the specific populations, organizations, and stakeholders impacted by the solution. |
+| **Domain Definition** | Map out the primary entities, data objects, and workflows involved in the solution. |
+| **Evidence Gathering** | Collect qualitative and quantitative data to support the framing of the problem. |
+| **Elevator Pitch** | Create a concise, persuasive summary of the solution to gain stakeholder buy-in. |
+
 ### Block 2: Research
 The Research phase shifts the focus toward existing knowledge and technical feasibility. Teams look backward at prior attempts and forward at potential technological paths to ensure the solution is grounded in reality.
 
 ![research.png](research.png)
+
+| Activity | Description |
+| :--- | :--- |
+| **Historical Appreciation** | Conduct a deep dive into the history of the specific field, industry, or social context of the problem. |
+| **Previous Solutions** | Analyze existing tools or past attempts to identify gaps, failures, and opportunities for improvement. |
+| **Constraint Identification** | Determine technical, legal, ethical, or social limitations that will impact the solution. |
+| **Data Collection** | Find sample data sets that you can use to model, train, and validate the solution. |
+| **Technology Probing** | Evaluate and test potential technical stacks, third-party APIs, or frameworks via small spikes. |
+| **"Dirty Demos"** | Build quick, low-fidelity prototypes to prove core technical concepts or risky features. |
 
 ### Block 3: Design
 In the Design phase, the abstract solution begins to take concrete form. This includes both the user-facing interface and the underlying technical architecture required to meet performance and security standards.
