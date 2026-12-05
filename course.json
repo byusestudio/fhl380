@@ -20,6 +20,7 @@
           "type": "instruction",
           "path": "instruction/solution-brainstorming/solution-brainstorming.md",
           "id": "67eb3036-af54-47cd-8c3b-45486440cb88",
+          "state": "published",
           "description": "Coming up with ideas for a solution that would work for SE Studio is not difficult but it does require careful consideration and passion.\n\nGood solutions\n\n1. address a significant societal need, \n2. do not already have a successful solution,\n3. would be best solved by an open source non-profit or grass roots community,\n4. and have the appropriate scope for the available time, resources, and cohort size.\n\nSeveral examples of possible projects are provided. The target resources are a team of 12-50 university level software engineers extensively using AI, working 10 hours a week for 12 months. \n\nThe less dedicated centralized cloud services the better so that costs can be kept low. For example a peer to peer solution that used customers phones is preferred over an expensive high bandwidth, cpu, memory centralized database or compute infrastructure.\n\nSolutions that are easily deployed using an simple automated process that a non-technical person could execute are also preferred. For example, to deploy, you just need a free supabase account, a github account, and the ability to run a shell script that is provided with the appropriate access tokens.\n\nInclude tables that compare and contrast the pros and cons of the example solutions."
         },
         {
@@ -39,6 +40,10 @@
           "path": "instruction/checkpoints/checkpoints.md",
           "id": "d815a4d4-d06d-4ec3-8d1d-ad78c8e7634a",
           "state": "published",
+          "interactions": [
+            "8b7eef9c-a213-41b9-ae5b-f152485b1108",
+            "fa4372b3-e564-45d4-acee-77cb5201f6ac"
+          ],
           "description": ""
         },
         {
@@ -62,6 +67,7 @@
           "type": "instruction",
           "path": "instruction/introduction-to-framing/introduction-to-framing.md",
           "id": "86f139a3-5ddd-4a82-a97c-5678d0e9ff02",
+          "state": "published",
           "interactions": [
             "70e66e79-2ff0-44bd-b9ee-2aff048fb8ed"
           ],
@@ -102,6 +108,7 @@
           "type": "instruction",
           "path": "instruction/domain-definition/domain-definition.md",
           "id": "26125c82-1201-42de-824a-fe5fb58f4855",
+          "state": "published",
           "interactions": [
             "9bfc283d-1d91-4803-b179-631b949f5611"
           ],
@@ -139,6 +146,7 @@
           "type": "instruction",
           "path": "instruction/introduction-to-research/introduction-to-research.md",
           "id": "3021a361-5188-43dc-8b23-9deeb24bfea7",
+          "state": "published",
           "interactions": [
             "6fbe6b02-54f9-40a7-9680-016366548250"
           ],
@@ -149,6 +157,7 @@
           "type": "instruction",
           "path": "instruction/historical-appreciation/historical-appreciation.md",
           "id": "89147fa8-f6f6-45f0-8079-8f54596652ab",
+          "state": "published",
           "interactions": [
             "799082b1-6fca-4495-9b57-3cd5563ce17c"
           ],
