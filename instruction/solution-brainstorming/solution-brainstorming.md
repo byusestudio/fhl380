@@ -42,21 +42,8 @@ If the setup requires manual configuration of complex VPCs, database migrations,
 ## Project Selection Logic
 
 The following diagram illustrates the decision-making process for vetting a project idea within the SE Studio framework.
+![projectIdeationFlow.jpg](projectIdeationFlow.jpg)
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    A[Start: Idea Generation] --> B{Significant Societal Need?}
-    B -- No --> C[Reject or Pivot]
-    B -- Yes --> D{Successful Solution Exists?}
-    D -- Yes --> C
-    D -- No --> E{Fits Open Source/Non-Profit?}
-    E -- No --> C
-    E -- Yes --> F{Feasible for 12-50 People?}
-    F -- No --> G[Rescope Idea]
-    G --> F
-    F -- Yes --> H[Project Candidate Selected]
-```
 
 ## Comparative Examples of Potential Projects
 
