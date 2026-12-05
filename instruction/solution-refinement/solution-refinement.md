@@ -1,4 +1,4 @@
-# Solution Refinement
+# Refinement Process
 
 SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project. To be considered viable, the four pillars of a quality project must be kept in mind.
 
