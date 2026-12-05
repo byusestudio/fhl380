@@ -13,16 +13,7 @@ When evaluating these sources, you must ask several critical questions:
 *   What is the frequency of updates? (e.g., real-time, daily batches, or sporadic manual entries)
 *   How is the data transported? (e.g., via REST API, manual upload, or `SFTP` transfers)
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    A[Source Systems] --> B[Ingestion Layer]
-    B --> C{Data Cleaning}
-    C -->|Unstructured| D[Transformation & Normalization]
-    C -->|Structured| E[Load to Destination]
-    D --> E
-    E --> F[Reporting & Validation]
-```
+![dataProcessing.jpg](dataProcessing.jpg)
 
 ## Data Cleanliness and Normalization
 
@@ -74,7 +65,7 @@ One NGO uses a column `Date_Delivered`, while another uses `timestamp`. One reco
 
 Data collection is the foundational research task that informs the architecture of your entire software system. By mapping the flow from source to sink, identifying cleanliness requirements, and securing representative sample data, you ensure that the solution you build is grounded in reality. In the SE Studio environment, mastering this process is what separates a student project from an enterprise-grade humanitarian tool.
 
-**External Resources for Further Study:**
+### External Resources
 *   *The Data Warehouse Toolkit* by Ralph Kimball (for understanding dimensional modeling).
 *   *The Humanitarian Data Exchange (HDX)* (for exploring real-world humanitarian datasets).
 *   *W3C Data Quality Vocabulary* (for learning formal ways to describe data quality).
