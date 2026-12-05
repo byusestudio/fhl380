@@ -1,13 +1,6 @@
 # Solution Refinement
 
-SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project. To be considered viable, a project must meet the following criteria:
-
-1.  **Address a significant need:** The solution addresses a genuine humanitarian or societal need experienced by a large population.
-2.  **Fill a gap:** The need is not already sufficiently addressed by an existing, successful solution.
-3.  **Non-commercial viability:** The problem is unlikely to be solved by a commercial entity.
-4.  **Appropriate scope:** The project is large enough for the entire cohort to contribute to, yet focused enough to be completed within the required timeframe.
-
-## Iterative Refinement
+SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project.
 
 ![teamConsolidation.png](teamConsolidation.png)
 
