@@ -4,6 +4,7 @@ To build software that truly serves a humanitarian purpose, a developer must fir
 
 A well-defined domain serves as the "source of truth" for the project. It prevents the common pitfall of building features that no one needs or failing to account for critical real-world constraints. By abstracting the domain into its essential details, we create a blueprint that supports both the immediate solution and future enhancements.
 
+![goodDefinition.jpg](goodDefinition.jpg)
 ## The Value of Mapping the Domain
 
 Software engineering is often an exercise in translation. We translate human needs into digital logic. Mapping the domain is the bridge in this translation process. Without it, developers risk building "anemic" models—systems that store data but do not understand the rules or relationships governing that data.
@@ -32,19 +33,17 @@ Visual representations allow the team to see the "big picture" without getting b
 
 ### The Domain Model
 A domain model focuses on the conceptual entities and their relationships. Unlike a database schema, which includes technical artifacts like primary keys and indexes, a domain model focuses on logic and structure.
-
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    Recipient -->|requests| ServiceRequest
-    ServiceRequest -->|assigned to| Resource
-    Resource -->|managed by| Provider
-    Provider -->|reports to| Agency
-    Agency -->|funds| Resource
-    ServiceRequest -->|generates| OutcomeReport
-```
+![exampleVisualization.jpg](exampleVisualization.jpg)
 
 In the diagram above, we see the essential flow of a generic humanitarian service. By keeping the diagram focused on these high-level connections, we ensure the solution remains extensible. If we later need to add a `Grant` entity, we can see exactly where it fits—likely connecting to `Agency` and `Resource`—without breaking the existing logic.
+
+For complex organizations it is essential that you create visualizations that can help you understand the complexity of the problems you are trying to address. For example, the United States Congress can take the appearance of a chaotic swarm of debating legislators. 
+
+![congress.png](congress.png)
+
+However, when you map the domain model the details become clearer and you can discover paths to a viable solution.
+
+![congressMap.png](congressMap.png)
 
 ## Designing for Extensibility
 
@@ -58,15 +57,15 @@ A common mistake in domain definition is "over-modeling"—trying to account for
 
 **Challenge: The "Kitchen Sink" Problem**
 Teams often try to model the entire organization instead of the specific problem domain. This leads to overwhelming complexity.
-*   **Solution:** Use "Bounded Contexts." Explicitly define the boundaries of your system. If your software handles inventory, don't try to build a full human resources module unless it is strictly necessary for the core humanitarian mission.
+>   **Solution:** Use "Bounded Contexts." Explicitly define the boundaries of your system. If your software handles inventory, don't try to build a full human resources module unless it is strictly necessary for the core humanitarian mission.
 
 **Challenge: Conflicting Terminology**
 Different stakeholders might use the same word for different things. To one person, a `Case` might be a person; to another, it's a folder of documents.
-*   **Solution:** Create a Project Glossary. Standardize the terms used in your diagrams and code to match the most common usage among the primary users.
+>   **Solution:** Create a Project Glossary. Standardize the terms used in your diagrams and code to match the most common usage among the primary users.
 
 **Challenge: Modeling the "As-Is" instead of the "To-Be"**
 Students often model a broken manual process instead of the improved digital one.
-*   **Solution:** Map the current workflow to understand the pain points, then create a second "To-Be" domain map that reflects how the software will streamline those interactions.
+>   **Solution:** Map the current workflow to understand the pain points, then create a second "To-Be" domain map that reflects how the software will streamline those interactions.
 
 ## Summary
 
@@ -75,4 +74,8 @@ Domain definition is the foundational step of the "Frame" module. By identifying
 For further reading on how to structure these domains effectively, students are encouraged to explore **Domain-Driven Design (DDD)** principles, specifically the concepts of *Entities*, *Value Objects*, and *Aggregates*.
 
 ### Engagement Activity
+
+```masteryls
+{"id":"9bfc283d-1d91-4803-b179-631b949f5611", "title":"Essay", "type":"essay" }
 Look at your current project problem statement. Identify the three most important "Nouns" (Entities) and the three most important "Verbs" (Actions/Workflows). If you were to add a new feature six months from now, which of these entities would be most affected? Reflect on how your current domain map accommodates that change.
+```
