@@ -11,10 +11,11 @@ flowchart TD
     Repo[Cohort Repository]
     Repo --> Readme[README.md]
     Repo --> Teams[Teams]
-    Teams --> Frame
-    Teams --> Research
-    Teams --> Design
-    Teams --> Final
+    Teams --> TeamA[<team>]
+    TeamA --> Frame
+    TeamA --> Research
+    TeamA --> Design
+    TeamA --> Final
     Repo --> Members[Members]
     Repo --> Resources[Resources]
 ```
