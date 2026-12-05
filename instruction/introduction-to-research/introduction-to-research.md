@@ -4,6 +4,8 @@ In the context of the Software Engineering Studio, research is not merely an aca
 
 Effective research allows us to map the landscape before we begin building. It helps us identify what has already been done, what worked, what failed, and—most importantly—why. By investigating the "why," we avoid repeating the mistakes of our predecessors and can stand on the shoulders of those who have already explored this territory.
 
+![researchingCongress.jpeg](researchingCongress.jpeg)
+
 ## Understanding the Problem Space
 
 Before writing a single line of code, we must achieve a granular understanding of the problem space. This involves identifying the stakeholders, the current workflows (no matter how "broken" they seem), and the specific pain points. In humanitarian software, the problem space is often complicated by limited infrastructure, varying levels of digital literacy, or precarious social conditions.
@@ -21,15 +23,7 @@ In software engineering, the most expensive mistake you can make is building the
 
 Filing fast is a strategic victory. It allows the team to pivot or abandon a concept before significant resources, time, and emotional energy are invested. This "fail fast" mentality shifts the focus from "proving our idea is good" to "stress-testing our assumptions."
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    A[Initial Assumption] --> B[Rapid Research/Prototyping]
-    B --> C{Does it hold?}
-    C -- No --> D[Fail Fast & Pivot]
-    C -- Yes --> E[Deepen Development]
-    D --> A
-```
+![failFast.jpg](failFast.jpg)
 
 ## Technical Validation without Production Scale
 
@@ -57,22 +51,25 @@ In humanitarian software, non-technical issues might include:
 
 **Challenge: Information Overload**
 Research can feel like a rabbit hole. You may find hundreds of conflicting papers or tools.
-*Solution:* Set "Time Boxes" for research. Give yourself two days to find the best three alternatives, then move to the testing phase.
+> **Solution:** Set "Time Boxes" for research. Give yourself two days to find the best three alternatives, then move to the testing phase.
 
 **Challenge: Confirmation Bias**
 It is natural to look only for data that supports your favorite solution.
-*Solution:* Assign a "Devil’s Advocate" in your team whose job is to find reasons why the proposed solution will fail.
+> **Solution:** Assign a "Devil’s Advocate" in your team whose job is to find reasons why the proposed solution will fail.
 
 **Challenge: The "Not Invented Here" Syndrome**
 Teams often ignore existing solutions because they want to build something "better" from scratch.
-*Solution:* Evaluate the "Buy vs. Build" cost. Researching existing open-source projects can save months of work, even if the existing tool is only an `80%` match for your needs.
+> **Solution:** Evaluate the "Buy vs. Build" cost. Researching existing open-source projects can save months of work, even if the existing tool is only an `80%` match for your needs.
 
 ## Summary
 
-Research is the foundation of the Software Engineering Studio's engagement pattern. By deeply investigating the problem space, acknowledging the history of what has come before, and validating technical assumptions early, we minimize risk. We must remain vigilant not only of the technical complexity—such as the memory usage of an algorithm or the `m_1` throughput of a server—but also the non-technical hurdles that can sink a project. Remember: the goal of research is to gain the clarity required to build something that truly serves a humanitarian purpose, or to fail fast enough to find a path that does.
+Research is the foundation of the Software Engineering Studio's engagement pattern. By deeply investigating the problem space, acknowledging the history of what has come before, and validating technical assumptions early, we minimize risk. We must remain vigilant not only of the technical complexity, such as the memory usage of an algorithm or the `m_1` throughput of a server, but also the non-technical hurdles that can sink a project. Remember: the goal of research is to gain the clarity required to build something that truly serves a humanitarian purpose, or to fail fast enough to find a path that does.
 
-### Thought Engagement
+```masteryls
+{"id":"6fbe6b02-54f9-40a7-9680-016366548250", "title":"Thought engagement", "type":"essay" }
 As you begin your project research, ask yourself: *What is the one thing we are assuming to be true that, if proven false, would make this entire project impossible?* How can you test that assumption this week?
+```
+
 
 ### External Resources
 - **The Lean Startup by Eric Ries:** Excellent insights on the "Build-Measure-Learn" feedback loop and failing fast.
