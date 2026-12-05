@@ -87,5 +87,3 @@ By identifying Samuel specifically, the engineering team realizes they cannot bu
 ## Summary
 
 Identifying the customer is an exercise in empathy and exclusion. You must exclude the "general public" to focus on the specific individuals—like Samuel the farmer or a local health volunteer—who will actually use your software. By utilizing segmentation, mapping the stakeholder ecosystem, and developing detailed personas, you ensure that your software is designed for the constraints and realities of the humanitarian field. This focus prevents you from building "ivory tower" software and moves you toward creating tools that truly empower those on the front lines of social change.
-
-For further reading on how to structure these profiles, students are encouraged to review the **Attest Customer Profiling Guide**, which provides a framework for categorizing user motivations and behaviors.
