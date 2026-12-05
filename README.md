@@ -48,4 +48,10 @@ Upon completion of SE Studio, you will be able to:
 - **Work** with integrity, receive correction, keep commitments, and report limitations honestly.
 - **Continue learning** independently and use engineering skills in service of others.
 
-Assessment includes both the product and the process: decision records, research quality, design reasoning, code and tests, teamwork, communication, ethical judgment, reflection, mentoring, and the quality of the final handoff.
+Your mastery is assessed by both the resulting product and the process used to get there. This includes: decision records, research quality, design reasoning, code and tests, teamwork, communication, ethical judgment, reflection, mentoring, and the quality of the final handoff.
+
+## On a higher note
+
+At its core, SE Studio is about looking beyond yourself. While you will grow significantly as a professional, the ultimate focus remains on the individuals and communities your software serves. We believe that software engineering is a powerful medium for good; a way to put into practice the commandment to love our neighbors by solving their most pressing challenges.
+
+By building something that makes a tangible difference in the lives of real people, you transform technical proficiency into a meaningful act of service. This program is designed to help you gain the skills and experience necessary to lead with competence and serve with compassion, ensuring that your work leaves a lasting, positive impact and contributes to the eternal well-being of our brothers and sisters.
