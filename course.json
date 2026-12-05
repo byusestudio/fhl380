@@ -24,7 +24,7 @@
           "description": "Coming up with ideas for a solution that would work for SE Studio is not difficult but it does require careful consideration and passion.\n\nGood solutions\n\n1. address a significant societal need, \n2. do not already have a successful solution,\n3. would be best solved by an open source non-profit or grass roots community,\n4. and have the appropriate scope for the available time, resources, and cohort size.\n\nSeveral examples of possible projects are provided. The target resources are a team of 12-50 university level software engineers extensively using AI, working 10 hours a week for 12 months. \n\nThe less dedicated centralized cloud services the better so that costs can be kept low. For example a peer to peer solution that used customers phones is preferred over an expensive high bandwidth, cpu, memory centralized database or compute infrastructure.\n\nSolutions that are easily deployed using an simple automated process that a non-technical person could execute are also preferred. For example, to deploy, you just need a free supabase account, a github account, and the ability to run a shell script that is provided with the appropriate access tokens.\n\nInclude tables that compare and contrast the pros and cons of the example solutions."
         },
         {
-          "title": "Solution refinement",
+          "title": "Refinement process",
           "type": "instruction",
           "path": "instruction/solution-refinement/solution-refinement.md",
           "id": "cb52a55c-b511-47ef-83c6-ffd87623b48b",
@@ -170,6 +170,7 @@
           "type": "instruction",
           "path": "instruction/previous-solutions/previous-solutions.md",
           "id": "b7275c79-eb49-401c-aca0-d8f372f17971",
+          "state": "published",
           "description": "### Organizing the Repository\n\nTo maintain clarity, the file system of a Solution Repository should be intuitive. Below is an example of a standard directory structure designed for scalability and reproducibility:\n\nYou don't want to repeat work that has already been done.\n\nDiscover components, services, and algorithms that you can reuse.\n\nLearning from previous failures is sometimes more important than learning from previous successes.\n\nCare must be taken to avoid buying into marketing hype, unproven new technologies, or old technologies which are no longer relevant"
         }
       ]
