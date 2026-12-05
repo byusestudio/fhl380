@@ -1,8 +1,24 @@
 # SE Studio Repositories
 
-SE Studio has two primary repositories, the Cohort Repository, and the Application Repository. The Cohort repository tracks solution discovery, ideation, project deadlines and issues. The Application Repository is, or produces, the production artifact used by customers.
+SE Studio has two primary repositories, the **Cohort Repository**, and the **Solution Repository**. The Cohort repository tracks solution discovery, ideation, project deadlines and issues. The Solution Repository is, or produces, the production artifact used by customers.
 
 ## Cohort Repository
+
+
+```mermaid
+%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
+flowchart TD
+    Repo[Cohort Repository]
+    Repo --> Readme[README.md]
+    Repo --> Teams[Teams]
+    Teams --> Frame
+    Teams --> Research
+    Teams --> Design
+    Teams --> Final
+    Repo --> Members[Members]
+    Repo --> Resources[Resources]
+```
+
 
 The primary artifact for defining, monitoring, and showcasing your progress is the **Cohort GitHub Repository**. The repository is structured into distinct sections that follow the natural progression of solution development.
 
@@ -51,14 +67,14 @@ A well-structured Cohort Repository typically includes:
 *   **Installation & Deployment Automation:** Scripts or configuration files (like Helm charts, Terraform modules, or Ansible playbooks) used to provision the application layer.
 *   **Documentation & Marketing:** The README, architectural diagrams, and even high-fidelity assets (logos, screenshots) used for external promotion.
 
-### Repository Architecture
+### Solution Architecture
 
-The diagram below illustrates how the Cohort Repository acts as a central hub, feeding into various lifecycle stages:
+The diagram below illustrates how the Solution Repository acts as a central hub, feeding into various lifecycle stages:
 
 ```mermaid
 %%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
 flowchart TD
-    Repo[Cohort Repository]
+    Repo[Solution Repository]
     Repo --> Code[Source Code]
     Repo --> Automation[CI/CD & Automation]
     Repo --> Docs[Docs & Marketing]
@@ -73,7 +89,7 @@ flowchart TD
 
 ### Organizing the Repository
 
-To maintain clarity, the file system of a Cohort Repository should be intuitive. Below is an example of a standard directory structure designed for scalability and reproducibility:
+To maintain clarity, the file system of a Solution Repository should be intuitive. Below is an example of a standard directory structure designed for scalability and reproducibility:
 
 ```text
 /my-app-repo
