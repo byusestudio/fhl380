@@ -67,7 +67,11 @@ Research is the foundation of the Software Engineering Studio's engagement patte
 
 ```masteryls
 {"id":"6fbe6b02-54f9-40a7-9680-016366548250", "title":"Thought engagement", "type":"essay" }
-As you begin your project research, ask yourself: *What is the one thing we are assuming to be true that, if proven false, would make this entire project impossible?* How can you test that assumption this week?
+As you begin your project research, ask yourself:
+
+ **What is the one thing we are assuming to be true that, if proven false, would make this entire project impossible?**
+
+ How can you test that assumption this week?
 ```
 
 
