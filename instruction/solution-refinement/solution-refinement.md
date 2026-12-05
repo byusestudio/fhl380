@@ -45,7 +45,7 @@ The Framing phase focuses on defining the "why" and "who" of the project. It ens
 | **Elevator Pitch** | Create a concise, persuasive summary of the solution to gain stakeholder buy-in. |
 | **Customer Identification** | Identify the specific populations, organizations, and stakeholders impacted by the solution. |
 | **Evidence Gathering** | Collect qualitative and quantitative data to support the framing of the problem. |
-| **Actor/Object/Task Definition** | Map out the primary entities, data objects, and workflows involved in the solution. |
+| **Domain Definition** | Map out the primary entities, data objects, and workflows involved in the solution. |
 
 ### Block 2: Research
 The Research phase shifts the focus toward existing knowledge and technical feasibility. Teams look backward at prior attempts and forward at potential technological paths to ensure the solution is grounded in reality.
