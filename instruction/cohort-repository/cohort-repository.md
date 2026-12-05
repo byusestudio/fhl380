@@ -4,6 +4,9 @@ SE Studio has two primary repositories, the **Cohort Repository**, and the **Sol
 
 ## Cohort Repository
 
+The primary artifact for defining, monitoring, and showcasing your progress is the **Cohort GitHub Repository**. The repository is structured into distinct sections that follow the natural progression of solution development.
+
+The diagram below illustrates how the Cohort Repository acts as a central hub for exploring, developing, and finalizing an SE Studio solution.
 
 ```mermaid
 %%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
@@ -21,7 +24,9 @@ flowchart TD
 ```
 
 
-The primary artifact for defining, monitoring, and showcasing your progress is the **Cohort GitHub Repository**. The repository is structured into distinct sections that follow the natural progression of solution development.
+### Organizing the Repository
+
+All teams use the same repository organization in order to enable fluidity between teams. Below is an example of a standard directory structure designed for collaboration:
 
 ```text
 .
@@ -67,8 +72,6 @@ A well-structured Cohort Repository typically includes:
 *   **CI/CD Pipeline Workflows:** Definitions (such as GitHub Actions YAML files) that automate testing, linting, and building.
 *   **Installation & Deployment Automation:** Scripts or configuration files (like Helm charts, Terraform modules, or Ansible playbooks) used to provision the application layer.
 *   **Documentation & Marketing:** The README, architectural diagrams, and even high-fidelity assets (logos, screenshots) used for external promotion.
-
-### Solution Architecture
 
 The diagram below illustrates how the Solution Repository acts as a central hub, feeding into various lifecycle stages:
 
