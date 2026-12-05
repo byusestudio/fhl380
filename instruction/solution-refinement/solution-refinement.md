@@ -59,6 +59,7 @@ The Research phase shifts the focus toward existing knowledge and technical feas
 | **Constraint Identification** | Determine technical, legal, ethical, or social limitations that will impact the solution. |
 | **Data Collection** | Find sample data sets that you can use to model, train, and validate the solution. |
 | **Technology Probing** | Evaluate and test potential technical stacks, third-party APIs, or frameworks via small spikes. |
+| **"Dirty Demos"** | Build quick, low-fidelity prototypes to prove core technical concepts or risky features. |
 
 ### Block 3: Design
 In the Design phase, the abstract solution begins to take concrete form. This includes both the user-facing interface and the underlying technical architecture required to meet performance and security standards.
@@ -67,13 +68,12 @@ In the Design phase, the abstract solution begins to take concrete form. This in
 
 | Activity | Description |
 | :--- | :--- |
-| **UX Mockups** | Create visual representations and wireframes of the user interface and experience. |
-| **Security Requirements** | Define protocols for data protection, privacy, and access control. |
 | **Architecture Definition** | Map out the structural design of the software system, including components and interactions. |
+| **Security Requirements** | Define protocols for data protection, privacy, and access control. |
+| **Service Level Objectives** | Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time). |
+| **UX Mockups** | Create visual representations and wireframes of the user interface and experience. |
 | **Tech Stack Selection** | Finalize the specific languages, frameworks, and databases to be used for development. |
 | **Cost Estimation** | Predict operational expenses, hosting costs, and resource requirements. |
-| **"Dirty Demos"** | Build quick, low-fidelity prototypes to prove core technical concepts or risky features. |
-| **Service Level Objectives** | Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time). |
 
 ### Block 4: Validation
 The Validation phase is the final check before fully committing to the solution. It ensures that the remaining proposed solutions are effective, ethical, and feasible, providing the cohort with the confidence needed to move into active development.
@@ -86,6 +86,7 @@ The Validation phase is the final check before fully committing to the solution.
 | **Risky Assumption Testing** | Identify and test the critical assumptions that must be true for the solution to succeed. |
 | **Feasibility Verification** | Confirm that the proposed technology stack and architecture are realistic within project constraints. |
 | **Ethical Review** | Evaluate the solution for potential bias, safety concerns, or unintended social consequences. |
+| **Legal Review** | Determine the solution's standing from a legal perception, civil, and criminal viewpoint. |
 | **Stakeholder Consensus** | Achieve alignment among the cohort and mentors that the solution is ready for implementation. |
 
 ### Block 5: Finalize
@@ -96,6 +97,6 @@ The Finalization phase prepares the project for active development. This involve
 | **Architecture Solidification** | Finalize and document the system design to ensure all teams have a "north star." |
 | **High-Level Documentation** | Produce the initial technical READMEs and user documentation for the project. |
 | **Team Organization** | Distribute responsibilities across development sub-teams and assign leadership roles. |
-| **Infrastructure Setup** | Configure GitHub repositories, issue tracking (Project Boards), and CI/CD pipelines. |
+| **Infrastructure Setup** | Configure version repositories, issue tracking (Project Boards), and CI/CD pipelines. |
 | **Communication Protocols** | Define how the team interacts internally and establishes protocols for customer interaction. |
 | **Customer recruitment** | Contact customers and negotiate commitment. |
