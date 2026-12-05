@@ -26,17 +26,8 @@ When beginning your identification process, consider the following dimensions:
 
 Problem identification is an iterative cycle of observation, inquiry, and synthesis. It is rarely a linear path. The following diagram illustrates the workflow of moving from a broad observation to a validated problem definition.
 
-```mermaid
-%%{init: { 'theme': 'neutral', 'themeVariables': { 'mainBkg': '#ffffff', 'lineColor': '#000000', 'primaryTextColor': '#000000', 'actorBorder': '#000000', 'participantBorder': '#000000', 'noteBorderColor': '#000000' } }}%%
-flowchart TD
-    A[Broad Observation] --> B[Stakeholder Interviews]
-    B --> C[Root Cause Analysis]
-    C --> D{Is the problem clear?}
-    D -- No --> B
-    D -- Yes --> E[Draft Problem Statement]
-    E --> F[Validation with Partners]
-    F --> G[Final Problem Definition]
-```
+![definingProblemsjpg.jpg](definingProblemsjpg.jpg)
+
 
 ### Root Cause Analysis: The 5 Whys
 
