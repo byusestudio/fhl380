@@ -35,7 +35,7 @@ Never end a pitch without a next step. Do you want a meeting? Do you need access
 When refining your pitch, keep these three principles in mind:
 
 *   **Clarity over Complexity:** If a ten-year-old cannot understand what your software does, your pitch is too complex. Replace technical identifiers with functional descriptions.
-*   **Audience Centricity:** A pitch to a donor should focus on social return on investment (`SROI`), while a pitch to a developer partner might focus on the elegance and scalability of the solution.
+*   **Audience Centricity:** A pitch to a donor should focus on social return on investment (SROI), while a pitch to a developer partner might focus on the elegance and scalability of the solution.
 *   **The "Why" Before the "How":** Stakeholders buy into the mission before they buy into the technology. Ensure the humanitarian impact is front and center.
 
 ## Pitch Templates and Examples
@@ -81,7 +81,7 @@ To master the elevator pitch, you must move beyond the written word.
 
 ```masteryls
 {"id":"b0396310-f5c0-4e16-940c-936e992941cd", "title":"Elevator pitch", "type":"essay" }
-Follow the Moore template and draft an elevator pitch for a suite of tools providing legal aid to disadvantaged populations.
+Following the Moore template, draft an elevator pitch for a suite of tools providing legal aid to disadvantaged populations.
 ```
 
 
