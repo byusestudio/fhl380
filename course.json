@@ -66,6 +66,9 @@
           "type": "instruction",
           "path": "instruction/elevator-pitch/elevator-pitch.md",
           "id": "bdb95e89-bfa2-43ac-8c3d-63b8ba439b93",
+          "interactions": [
+            "b0396310-f5c0-4e16-940c-936e992941cd"
+          ],
           "description": "Create a concise, persuasive summary of the solution to gain stakeholder buy-in.\n\nexplain the origin of the term \"elevator pitch\".\n\nProvide templates, examples, and key principles to building a persuasive elevator pitch.\n\nBreak down the important components in the pitch"
         }
       ]
