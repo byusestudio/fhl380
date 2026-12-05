@@ -173,6 +173,13 @@
           "id": "b7275c79-eb49-401c-aca0-d8f372f17971",
           "state": "published",
           "description": "### Organizing the Repository\n\nTo maintain clarity, the file system of a Solution Repository should be intuitive. Below is an example of a standard directory structure designed for scalability and reproducibility:\n\nYou don't want to repeat work that has already been done.\n\nDiscover components, services, and algorithms that you can reuse.\n\nLearning from previous failures is sometimes more important than learning from previous successes.\n\nCare must be taken to avoid buying into marketing hype, unproven new technologies, or old technologies which are no longer relevant"
+        },
+        {
+          "title": "Constraint identification",
+          "type": "instruction",
+          "path": "instruction/constraint-identification/constraint-identification.md",
+          "id": "bbce5be8-0a99-4b10-b1c5-b03ca538889b",
+          "description": "Determine technical, legal, ethical, or social limitations that will impact the solution so that you don't just focus on technology and get blindsided when you go into production.\n\nFor example, if you target market requires European users then you must understand the constraints of GDPR.\n\nDiscuss examples of each type of constraint and give suggestions on proper ways of addressing them"
         }
       ]
     }
