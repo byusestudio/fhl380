@@ -185,6 +185,13 @@
             "306b3a0e-28c8-47ea-89e9-408c4edeb499"
           ],
           "description": "Building on the prior focus of learning from existing work, constraint identification requires students to map the boundaries of their solution space to avoid the technical myopia that often blinds engineers to legal, ethical, and social realities. By prioritizing a fail-fast mentality, learners use this research phase to detect project-killing obstacles—such as the regulatory and social backlash that ended Facebook’s Free Basics initiative in India—before significant resources are expended. The curriculum categorizes these boundaries into four domains: technical constraints like offline-first connectivity or O(n) processing limits, legal constraints including GDPR and data sovereignty, ethical dilemmas such as algorithmic bias, and social factors like user trust and digital literacy. Students learn to actively surface these limitations through stakeholder interviews, PESTLE analysis, and pre-mortem exercises where teams work backward from a hypothetical project failure. Once identified, constraints are addressed by designing around them, budgeting for necessary outreach, or carefully validating their existence. This process ensures enterprise-quality software is viable in real-world humanitarian contexts, setting the stage for the next topic, Historical Appreciation, where students will examine how the history of a problem space dictates the very constraints they have just identified."
+        },
+        {
+          "title": "Data collection",
+          "type": "instruction",
+          "path": "instruction/data-collection/data-collection.md",
+          "id": "da089780-87dc-4d56-8048-8eac3e843855",
+          "description": "Data is the lifeblood of applications. You need to know where the data comes from, where it goes, and what format it is in, how clean it is, how much normalization is required or possible.\n\nFind sample data sets that you can use to model, train, and validate the solution.\n\nUnderstanding the data and how it is stored in source and reporting systems is key to the next phase of designing the solution."
         }
       ]
     }
