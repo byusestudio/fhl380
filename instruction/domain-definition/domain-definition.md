@@ -76,6 +76,6 @@ For further reading on how to structure these domains effectively, students are 
 ### Engagement Activity
 
 ```masteryls
-{"id":"9bfc283d-1d91-4803-b179-631b949f5611", "title":"Essay", "type":"essay" }
+{"id":"9bfc283d-1d91-4803-b179-631b949f5611", "title":"Identifying entities", "type":"essay" }
 Look at your current project problem statement. Identify the three most important "Nouns" (Entities) and the three most important "Verbs" (Actions/Workflows). If you were to add a new feature six months from now, which of these entities would be most affected? Reflect on how your current domain map accommodates that change.
 ```
