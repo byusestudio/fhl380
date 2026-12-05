@@ -67,17 +67,6 @@
           "description": "Provide evidence for why this solution is necessary and why it is viable for this program.\n\nIdentifying a real problem doesn't necessarily mean it is a problem that we should solve. President Nelson taught that there is Good, Better, and Best.\n\nWe want to spend our resources solving the best problems.\n\nA basic equation that balances need, cost, and return along with likelihood that we are the only ones who will address the problem is critical to the justification and defensibility discussion.\n\nDiscussion of how to justify without bias. \n\nDiscussion of how this solution is defensibly better than existing solutions or solutions that others could easily copy or implement"
         },
         {
-          "title": "Elevator pitch",
-          "type": "instruction",
-          "path": "instruction/elevator-pitch/elevator-pitch.md",
-          "id": "bdb95e89-bfa2-43ac-8c3d-63b8ba439b93",
-          "state": "published",
-          "interactions": [
-            "b0396310-f5c0-4e16-940c-936e992941cd"
-          ],
-          "description": "Create a concise, persuasive summary of the solution to gain stakeholder buy-in.\n\nexplain the origin of the term \"elevator pitch\".\n\nProvide templates, examples, and key principles to building a persuasive elevator pitch.\n\nBreak down the important components in the pitch"
-        },
-        {
           "title": "Customer identification",
           "type": "instruction",
           "path": "instruction/customer-identification/customer-identification.md",
@@ -108,6 +97,17 @@
             "8529b18e-58c8-4752-908d-b28e9844ee04"
           ],
           "description": "Collect qualitative and quantitative data to support the framing of the problem, customer identification, and proposed solution.\n\nDiscuss specific methods for evidence gathering, organization, and correlation."
+        },
+        {
+          "title": "Elevator pitch",
+          "type": "instruction",
+          "path": "instruction/elevator-pitch/elevator-pitch.md",
+          "id": "bdb95e89-bfa2-43ac-8c3d-63b8ba439b93",
+          "state": "published",
+          "interactions": [
+            "b0396310-f5c0-4e16-940c-936e992941cd"
+          ],
+          "description": "Create a concise, persuasive summary of the solution to gain stakeholder buy-in.\n\nexplain the origin of the term \"elevator pitch\".\n\nProvide templates, examples, and key principles to building a persuasive elevator pitch.\n\nBreak down the important components in the pitch"
         }
       ]
     }
