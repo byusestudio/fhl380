@@ -35,19 +35,19 @@
           "description": ""
         },
         {
+          "title": "Solution brainstorming",
+          "type": "instruction",
+          "path": "instruction/solution-brainstorming/solution-brainstorming.md",
+          "id": "67eb3036-af54-47cd-8c3b-45486440cb88",
+          "description": "Coming up with ideas for a solution that would work for SE Studio is not difficult but it does require careful consideration and passion.\n\nGood solutions\n\n1. address a significant societal need, \n2. do not already have a successful solution,\n3. would be best solved by an open source non-profit or grass roots community,\n4. and have the appropriate scope for the available time, resources, and cohort size.\n\nSeveral examples of possible projects are provided. The target resources are a team of 12-50 university level software engineers extensively using AI, working 10 hours a week for 12 months. \n\nThe less dedicated centralized cloud services the better so that costs can be kept low. For example a peer to peer solution that used customers phones is preferred over an expensive high bandwidth, cpu, memory centralized database or compute infrastructure.\n\nSolutions that are easily deployed using an simple automated process that a non-technical person could execute are also preferred. For example, to deploy, you just need a free supabase account, a github account, and the ability to run a shell script that is provided with the appropriate access tokens.\n\nInclude tables that compare and contrast the pros and cons of the example solutions."
+        },
+        {
           "title": "Solution refinement",
           "type": "instruction",
           "path": "instruction/solution-refinement/solution-refinement.md",
           "id": "cb52a55c-b511-47ef-83c6-ffd87623b48b",
           "state": "published",
           "description": ""
-        },
-        {
-          "title": "Solution brainstorming",
-          "type": "instruction",
-          "path": "instruction/solution-brainstorming/solution-brainstorming.md",
-          "id": "67eb3036-af54-47cd-8c3b-45486440cb88",
-          "description": "Coming up with ideas for a solution that would work for SE Studio is not difficult but it does require careful consideration and passion.\n\nGood solutions\n\n1. address a significant societal need, \n2. do not already have a successful solution,\n3. would be best solved by an open source non-profit or grass roots community,\n4. and have the appropriate scope for the available time, resources, and cohort size.\n\nSeveral examples of possible projects are provided. The target resources are a team of 12-50 university level software engineers extensively using AI, working 10 hours a week for 12 months. \n\nThe less dedicated centralized cloud services the better so that costs can be kept low. For example a peer to peer solution that used customers phones is preferred over an expensive high bandwidth, cpu, memory centralized database or compute infrastructure.\n\nSolutions that are easily deployed using an simple automated process that a non-technical person could execute are also preferred. For example, to deploy, you just need a free supabase account, a github account, and the ability to run a shell script that is provided with the appropriate access tokens.\n\nInclude tables that compare and contrast the pros and cons of the example solutions."
         }
       ]
     },
