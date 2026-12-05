@@ -108,6 +108,13 @@
             "b0396310-f5c0-4e16-940c-936e992941cd"
           ],
           "description": "Create a concise, persuasive summary of the solution to gain stakeholder buy-in.\n\nexplain the origin of the term \"elevator pitch\".\n\nProvide templates, examples, and key principles to building a persuasive elevator pitch.\n\nBreak down the important components in the pitch"
+        },
+        {
+          "title": "Introduction to framing",
+          "type": "instruction",
+          "path": "instruction/introduction-to-framing/introduction-to-framing.md",
+          "id": "86f139a3-5ddd-4a82-a97c-5678d0e9ff02",
+          "description": "What it means to frame a problem, why it is important, and why it must be done before any other activity. \n\nThe core concept is to describe the problem from a user's perspective and not from the perspective of  a technical solution."
         }
       ]
     },
