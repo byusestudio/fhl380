@@ -46,7 +46,15 @@
     },
     {
       "title": "Frame",
-      "topics": []
+      "topics": [
+        {
+          "title": "Problem identification",
+          "type": "instruction",
+          "path": "instruction/problem-identification/problem-identification.md",
+          "id": "388147f2-a726-4c73-9cbc-92016502382b",
+          "description": "Clearly define the core humanitarian or societal challenge being addressed."
+        }
+      ]
     }
   ]
 }
