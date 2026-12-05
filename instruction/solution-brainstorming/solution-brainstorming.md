@@ -2,23 +2,27 @@
 
 The transition from a student of software engineering to a practitioner involves more than just writing code; it requires identifying problems worth solving and designing systems that can live beyond the classroom. In the context of SE Studio, brainstorming a solution is an exercise in alignment. You are not just looking for a "cool" app or a technically complex challenge; you are seeking a project that intersects with the mission of Brigham Young University to provide service to the world while adhering to the rigorous disciplinary patterns of enterprise software engineering.
 
-Finding a project that fits this niche requires a balance of passion and pragmatism. You are working with a substantial cohort of 12 to 50 engineers. While the collective brainpower is significant, each individual is only contributing roughly 10 hours a week. This unique resource profile—high headcount but fragmented time—demands a specific type of architectural and organizational approach.
+Finding a project that fits this niche requires a balance of passion and pragmatism. You are working with a substantial cohort of 12 to 50 engineers. While the collective brainpower is significant, each individual is only contributing roughly 10 hours a week. This unique resource profile, high headcount but fragmented time, demands a specific type of architectural and organizational approach.
 
 ## The Four Pillars of a Quality Project
 
 When evaluating your initial ideas, use these four criteria as a filter. A project that fails to meet one of these may lead to a lack of motivation, a redundant product, or a technical failure due to lack of resources.
 
-### Addressing a Significant Societal Need
-The core of SE Studio is humanitarian. We aim to build software that improves the human condition. This might mean tools for literacy, platforms for disaster relief coordination, systems for managing local food banks, or privacy-preserving healthcare trackers. If the project's primary goal is commercial profit or entertainment without a social mission, it is likely not a fit for this studio.
+1. **Addressing a Significant Societal Need**
 
-### Identifying the Gap in Existing Solutions
-If a successful, accessible solution already exists, your efforts are likely better spent elsewhere. We look for "white space"—areas where commercial interests have ignored a demographic because it isn't profitable, or where existing open-source tools have become bloated or abandoned. Your solution should offer a unique value proposition that is currently missing from the ecosystem.
+    The core of SE Studio is humanitarian. We aim to build software that improves the human condition. This might mean tools for literacy, platforms for disaster relief coordination, systems for managing local food banks, or privacy-preserving healthcare trackers. If the project's primary goal is commercial profit or entertainment without a social mission, it is likely not a fit for this studio.
 
-### The Community and Non-Profit Fit
-Some problems are best solved by a community rather than a corporation. Corporations are beholden to shareholders and must prioritize monetization, which often leads to "vendor lock-in" or data harvesting. A grass-roots, open-source project is beholden only to its users. We prefer solutions that empower the end-user and the community to own their data and their tools.
+1. **Identifying the Gap in Existing Solutions**
 
-### Appropriate Scope for the Cohort
-A team of 50 people over 12 months can accomplish incredible things, but only if the project can be broken down into modular, parallelizable components. A project that requires a single "hero" developer to hold the entire architecture in their head will fail in a studio environment. The project must be large enough to occupy the team but modular enough to survive the 10-hour-per-week constraint.
+    If a successful, accessible solution already exists, your efforts are likely better spent elsewhere. We look for "white space"—areas where commercial interests have ignored a demographic because it isn't profitable, or where existing open-source tools have become bloated or abandoned. Your solution should offer a unique value proposition that is currently missing from the ecosystem.
+
+1. **The Community and Non-Profit Fit**
+
+    Some problems are best solved by a community rather than a corporation. Corporations are beholden to shareholders and must prioritize monetization, which often leads to "vendor lock-in" or data harvesting. A grass-roots, open-source project is beholden only to its users. We prefer solutions that empower the end-user and the community to own their data and their tools.
+
+1. **Appropriate Scope for the Cohort**
+
+    A team of 50 people over 12 months can accomplish incredible things, but only if the project can be broken down into modular, parallelizable components. A project that requires a single "hero" developer to hold the entire architecture in their head will fail in a studio environment. The project must be large enough to occupy the team but modular enough to survive the 10-hour-per-week constraint.
 
 ## Technical Philosophy: Lean and Accessible
 
