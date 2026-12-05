@@ -130,6 +130,13 @@
           "path": "instruction/historical-appreciation/historical-appreciation.md",
           "id": "89147fa8-f6f6-45f0-8079-8f54596652ab",
           "description": "Conduct a deep dive into the history of the specific field, industry, or social context of the problem.\n\nYou can't create a true solution for a problem unless you understand the history that created the current context.\n\nWhat are the economic, societal, religious, governmental factors. Is there impact from war, famine, natural disaster, or man made disaster.\n\nWhat are the resources that are available or missing.\n\nWhat is the mental and physical state of the population."
+        },
+        {
+          "title": "Introduction to research",
+          "type": "instruction",
+          "path": "instruction/introduction-to-research/introduction-to-research.md",
+          "id": "3021a361-5188-43dc-8b23-9deeb24bfea7",
+          "description": "With framing in place we need to quickly learn what the problem space is in great detail, what has already been done, what worked and what didn't and why. What technologies might help us make advances and how can we test them quickly without going to production scale.\n\nWhat non-technical issues are we likely to experience.\n\nYou can you Uber as an example. They thought their problem was using technology for providing a taxi alternative. They were completely blindsided by how much time they needed to spend swaying public and legislative opinion that their product was beneficial to society.\n\nThe goal of research should be to fail fast. If the solution is not going to work. We want to know now."
         }
       ]
     }
