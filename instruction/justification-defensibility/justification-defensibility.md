@@ -41,6 +41,22 @@ To justify without bias, you must adopt the mindset of a "friendly skeptic." Ins
 2.  **Quantify the Pain:** Avoid vague statements like "the users are frustrated." Instead, use metrics like "the current process takes *72* hours and has a *15%* error rate."
 3.  **The "Null Hypothesis":** Consider the cost of doing nothing. If the situation remains the same for another two years, what is the actual fallout? If the answer is "not much," your justification is weak.
 
+
+```masteryls
+{"id":"3333a63f-fe7f-4f77-9f24-23254b5ed1c2","title":"Justifying Solutions Without Bias","type":"multiple-choice"}
+When determining if a specific solution is the "best" use of resources for your program, which approach most effectively minimizes bias and ensures the solution is defensibly superior to existing alternatives?
+
+- [ ] Relying on the shared passion and intuitive "gut feeling" of the project team to drive the justification.
+  You clearly value the energy and commitment that a dedicated team brings to a project! While passion is essential for implementation, relying on "gut feelings" often introduces personal bias and fails to account for objective resource management. To justify a solution without bias, you should instead use a balanced equation that weighs **need, cost, and return** against the likelihood that your organization is uniquely positioned to solve the problem.
+- [x] Evaluating the solution through a balanced equation of need, cost, and return compared against the likelihood of others addressing the problem.
+  Spot on! You've correctly identified that professional justification requires moving beyond "good" ideas to "best" ideas. By using a objective framework—balancing **need, cost, and return**—you create a defensible argument that minimizes personal bias. This approach ensures you are spending resources on the most impactful problems and that your solution is genuinely better than what others might easily replicate.
+- [ ] Selecting the solution that requires the lowest initial financial investment to ensure it is the most "cost-effective" option.
+  I appreciate your focus on being a good steward of financial resources! However, choosing a solution based solely on the lowest initial cost can be a form of bias that ignores the long-term **return** and the actual **need** of the program. A low-cost solution might not be the "best" if it doesn't solve the core problem effectively. The correct approach is to balance cost with the expected return and the unique value your program provides.
+- [ ] Prioritizing solutions that have already been proven successful by other organizations to minimize risk.
+  It is very wise to look at proven models and learn from the success of others! While this reduces some risk, relying solely on what others have done doesn't address the "defensibility" of *your* specific solution or explain why your program should be the one to implement it. To justify a solution without bias, you must demonstrate why your specific approach is **defensibly better** or more viable for your unique context than existing solutions or those that could be easily copied.
+```
+
+
 ## Defensibility Against Existing Solutions
 
 Defensibility also refers to why your solution is better than what currently exists or what could be easily copied. In software, "better" is often a trap. A solution that is only 10% better than a spreadsheet is rarely worth the cost of development and training. 
