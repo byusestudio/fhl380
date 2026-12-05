@@ -6,19 +6,6 @@ Framing is the process of defining the boundaries, the perspective, and the unde
 
 ![framing.jpg](framing.jpg)
 
-## Framing topics
-
-To move from the abstract concept of framing to a concrete, actionable project foundation, we will work through several key activities designed to anchor our focus on the user’s reality before exploring any technical implementation.
-
-| Activity | Description |
-| :--- | :--- |
-| **Problem Identification** | Clearly define the core humanitarian or societal challenge being addressed. |
-| **Justification & Defensibility** | Provide evidence for why this solution is necessary and why it is viable for this program. |
-| **Customer Identification** | Identify the specific populations, organizations, and stakeholders impacted by the solution. |
-| **Domain Definition** | Map out the primary entities, data objects, and workflows involved in the solution. |
-| **Evidence Gathering** | Collect qualitative and quantitative data to support the framing of the problem. |
-| **Elevator Pitch** | Create a concise, persuasive summary of the solution to gain stakeholder buy-in. |
-
 ## Defining the Problem Space
 
 To frame a problem is to describe the gap between the current state of the world and a desired future state. In a humanitarian context, this gap often involves significant human stakes. Framing requires us to resist the urge to see the world through the lens of a "solution space" (the tools we use) and instead immerse ourselves in the "problem space" (the reality of the user).
