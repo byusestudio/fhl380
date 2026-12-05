@@ -10,13 +10,24 @@ The SE Studio Sequence is organized into three distinct milestones designed to g
 
 By breaking down large-scale milestones into these smaller, manageable cycles, the SE Studio Sequence facilitates proactive risk mitigation and ensures that all stakeholders remain synchronized as the project advances toward enterprise-grade deployment.
 
-## Minor checkpoints
+## Minor Checkpoints
 
 Each of the sequence checkpoints are further subdivided into periodic checkpoints to ensure continuous momentum and establish a rigorous feedback loop throughout the development cycle. These recurring sessions provide a structured opportunity for teams to align on evolving requirements, critique technical implementations for quality assurance, and celebrate incremental progress.
 
-### Solution definition checkpoints
+## Solution Definition Checkpoints
 
-During the development of the solution definition, individual teams validate and enhance their proposals through the following process during each working block:
+During the development of the solution definition the 5 working blocks serve as the primary checkpoints.
+
+
+| Phase | Description |
+| :--- | :--- |
+| **Frame** | Defining the user's problem, objectives, success metrics, and identifying key stakeholders. |
+| **Research** | Gathering user insights, market data, and technical requirements to inform the solution. |
+| **Design** | Developing prototypes, wireframes, or architectural plans based on research findings. |
+| **Validation** | Testing the design against user needs and technical constraints to ensure it works as intended. |
+| **Finalization** | Polishing the assets, completing documentation, and handoff for production developlment. |
+
+During each block individual teams validate and enhance their proposals through the following process:
 
 1.  **Submit:** Each team pushes its deliverables to its assigned GitHub team repository.
 2.  **Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences. Faculty review the artifacts against the rubric to provide formal written guidance.
@@ -26,6 +37,93 @@ During the development of the solution definition, individual teams validate and
 
 ![progressPresentation.png](progressPresentation.png)
 
-### MVP deployment checkpoints
 
-### Enterprise deployment checkpoints
+```masteryls
+{"id":"8b7eef9c-a213-41b9-ae5b-f152485b1108","title":"The Purpose of Pitch Reviews","type":"multiple-choice"}
+In the context of project checkpoints, what is the primary purpose of conducting peer and public pitch reviews?
+
+- [ ] To replace the need for technical testing and prototyping by relying entirely on audience opinion to determine if a solution works.
+  Great attempt at thinking about the value of the audience! However, while pitch reviews provide excellent feedback on your *concept*, they cannot replace the technical validation found in prototyping and testing. The correct purpose is to gather diverse perspectives and external validation to refine your project's value proposition and identify blind spots you might have missed.
+- [ ] To assign a final performance grade and determine the ultimate success or failure of the project before it is finished.
+  I appreciate your focus on accountability! However, pitch reviews during checkpoints are meant to be **formative**, meaning they are tools for growth and improvement. The primary goal isn't to issue a final grade, but rather to provide the feedback necessary to refine the value proposition and identify flaws while there is still time to fix them.
+- [ ] To ensure the project details remain confidential and are only shared with competitors once the product is fully launched.
+  It's good to be cautious about project details, but pitch reviews actually serve the opposite purpose. Sharing your pitch is a strategic move to gain the validation and feedback needed for success. The main goal is to use external viewpoints to refine your ideas and identify potential flaws, rather than keeping the project a secret.
+- [x] To gather diverse perspectives and external validation to refine the project's value proposition and identify overlooked flaws.
+  You've got it! The core goal of these reviews is to step outside of your "bubble." By presenting to peers and the public, you receive feedback that helps you see the project through different eyes, allowing you to strengthen your arguments and fix issues before the final delivery.
+```
+
+## MVP Deployment Checkpoints
+
+The transition from a theoretical Solution Definition to a functional Minimum Viable Product (MVP) is a critical checkpoint in the product development lifecycle. This phase is characterized by the transformation of concepts into a living system. Instead of focusing solely on high-level features, this stage prioritizes the establishment of "plumbing" — the infrastructure, automation, and operational processes that allow a team to build, deploy, and monitor software reliably.
+
+During this checkpoint, the team allocates essential infrastructure. This typically involves provisioning a GitHub repository for version control and setting up cloud environments using providers like AWS, Vercel, or Supabase. By securing these resources early, the team ensures that the development environment mimics production as closely as possible, reducing the "it works on my machine" syndrome.
+
+
+| Checkpoint | Description |
+| :--- | :--- |
+| **Dev Setup** | Establishing the foundational workspace, including the selection of programming languages, initialization of GitHub repositories, and configuration of issue tracking, project management, and developer tooling. |
+| **Testing Practices and Infrastructure** | Defining the strategy and tools for unit, integration, and end-to-end (E2E) testing to ensure code reliability and prevent regressions during the development lifecycle. |
+| **Cloud Setup** | Provisioning the hosting environment and cloud resources (e.g., servers, databases, storage) required to support the application’s production and staging needs. |
+| **CI/CD** | Building Continuous Integration and Continuous Deployment pipelines to automate the building, testing, and deployment of code changes, ensuring a rapid and reliable release cycle. |
+| **Skeleton App** | Creating a minimal "walking skeleton" of the application—a basic functional structure that validates that all components of the tech stack are properly connected and deployable. |
+| **Observability Infrastructure** | Implementing logging, monitoring, and alerting systems to provide real-time visibility into the application’s health, performance, and error states. |
+| **Iterative MVP Deployments \*** | The practice of releasing small, functional increments of the product to a live environment to reduce risk and allow for continuous technical and functional assessment. |
+| **Customer Validation** | Engaging with real users to test individual feature reaction. |
+| **Security/HCI/Quality Audits** | Conducting systematic reviews to identify security vulnerabilities, evaluate Human-Computer Interaction (HCI) for usability, and ensure the code meets professional quality standards. |
+| **Beta Deployment** | Releasing the feature-complete MVP to a controlled, broader audience for final stress testing, performance tuning, and stabilization prior to the official launch. |
+| **Customer Validation** | Engaging with real users to test the MVP’s value proposition, gathering feedback to confirm the product effectively solves the target problem. |
+
+
+### Technical and Operational Scaffolding
+
+Before the first line of business logic is written, the operational framework must be defined. This includes establishing working schedules, communication channels (like Slack or Teams), and issue resolution protocols. A robust deployment pipeline is also non-negotiable.
+
+The following components must be established to pass this checkpoint:
+
+*   **CI/CD Pipelines:** Automated workflows that handle building, testing, and deploying the code every time a change is merged.
+*   **Observability:** Implementing logging and monitoring tools to ensure the team can see how the application performs in real-time.
+*   **Automation:** Scripting repetitive tasks to minimize human error and increase velocity.
+*   **Human-Computer Interaction (HCI):** Reaching out to customers to initiate feedback loops immediately upon the deployment of the skeleton application.
+
+### From Skeleton to MVP
+
+The deployment starts with a **Skeleton Application**. This is a minimal, functional version of the app that contains no real features but proves the deployment pipeline works from end to end. Once the skeleton is live, the team begins populating it with core MVP features. This process is supported by foundational activities such as security auditing and quality assurance (QA) to ensure that the rapid pace of development does not compromise the integrity of the system.
+
+
+### Public Beta: Purpose and Execution
+
+A public beta is a strategic checkpoint where a product is released to a wide, external audience before its official launch. This phase transitions the project from internal validation to real-world application, serving as the final quality assurance gate.
+
+#### Purpose of a Public Beta
+The primary objective of a public beta is to validate the product’s performance and usability at scale. Key purposes include:
+
+*   **Scalability and Stress Testing:** Evaluating how the infrastructure handles a large volume of concurrent users and identifying potential bottlenecks that internal testing cannot replicate.
+*   **Diverse Environment Testing:** Exposing the software to a wide variety of hardware configurations, operating systems, and network conditions to identify compatibility issues.
+*   **Edge Case Discovery:** Leveraging a larger user base to uncover rare bugs or "edge cases" that occur outside of standard use cases.
+*   **Market Validation:** Gathering qualitative feedback on user experience (UX) and feature utility to ensure the product meets the needs of its target audience.
+
+#### Execution of a Public Beta
+To execute a public beta effectively, the development team must move through several operational steps:
+
+1.  **Establishing a Stability Baseline:** Before opening access, the product must reach a "feature-complete" state where all core functions are operational and no known critical bugs exist.
+2.  **Defining Feedback Channels:** Clear mechanisms must be implemented for users to report bugs and provide suggestions. This often includes integrated feedback forms, dedicated support forums, or automated crash reporting.
+3.  **Monitoring and Analytics:** Teams must deploy telemetry tools to track system performance, error rates, and user engagement metrics in real-time.
+4.  **Iterative Patching:** The beta phase is not static; developers must be prepared to release frequent updates and patches based on the data and feedback collected.
+5.  **Exit Criteria:** The public beta concludes once the product meets predefined success metrics, such as a specific reduction in crash frequency or a target user satisfaction score, signaling readiness for General Availability (GA).
+
+
+```masteryls
+{"id":"fa4372b3-e564-45d4-acee-77cb5201f6ac","title":"The Core Purpose of MVP Deployment","type":"multiple-choice"}
+What is the primary goal of the MVP deployment checkpoint after the Solution Definition is complete?
+
+- [ ] To complete the full set of final product features before showing anything to the customer.
+  You might think waiting for a finished product is best, but this is incorrect. The goal is to deploy a skeleton app early to initiate HCI (Human-Computer Interaction) processes and gather feedback as features are added incrementally.
+- [x] To establish the technical infrastructure, automation, and operational processes required to deploy and monitor a skeleton application.
+  Exactly! You have correctly identified that this stage is about building the "scaffolding"—infrastructure, CI/CD, and observability—so that the team can safely populate the skeleton with features while maintaining quality and security.
+- [ ] To focus exclusively on manual coding without worrying about cloud infrastructure or automation until the end.
+  That is not the right approach. Building without automation or cloud infrastructure leads to deployment bottlenecks. This checkpoint requires that infrastructure and CI/CD are established upfront to ensure a professional delivery process.
+- [ ] To write the user documentation and marketing materials for the product launch.
+  While documentation is important, you are jumping ahead. This checkpoint focuses on the technical "plumbing," such as GitHub repos, cloud allocation, and the deployment of the skeleton application, rather than marketing.
+```
+
+## Enterprise deployment checkpoints
