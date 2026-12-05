@@ -61,11 +61,13 @@ For rural health clinics in sub-Saharan Africa that struggle with life-threateni
 
 Building an elevator pitch is an iterative process. You will likely encounter these common pitfalls:
 
-*   **The "Feature Dump":** You spend too much time listing features and not enough time explaining the problem.
+**Challenge: The "Feature Dump":** You spend too much time listing features and not enough time explaining the problem.
 >   *Solution:* Limit yourself to only one "hero feature" that directly solves the hook's problem.
-*   **The Jargon Trap:** Using acronyms or technical terms like `API`, `CI/CD`, or `Kubernetes`.
+
+**Challenge: The Jargon Trap:** Using acronyms or technical terms like API, CI/CD, or Kubernetes.
 >   *Solution:* Use "The Grandma Test." If your grandmother wouldn't understand the term, find a simpler way to say it.
-*   **Lack of Enthusiasm:** A monotone delivery kills a great idea.
+
+**Challenge: Lack of Enthusiasm:** A monotone delivery kills a great idea.
 >   *Solution:* Practice your delivery. Your belief in the humanitarian mission should be evident in your tone.
 
 ## Engagement and Practice
