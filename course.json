@@ -129,6 +129,9 @@
           "type": "instruction",
           "path": "instruction/introduction-to-research/introduction-to-research.md",
           "id": "3021a361-5188-43dc-8b23-9deeb24bfea7",
+          "interactions": [
+            "6fbe6b02-54f9-40a7-9680-016366548250"
+          ],
           "description": "With framing in place we need to quickly learn what the problem space is in great detail, what has already been done, what worked and what didn't and why. What technologies might help us make advances and how can we test them quickly without going to production scale.\n\nWhat non-technical issues are we likely to experience.\n\nYou can you Uber as an example. They thought their problem was using technology for providing a taxi alternative. They were completely blindsided by how much time they needed to spend swaying public and legislative opinion that their product was beneficial to society.\n\nThe goal of research should be to fail fast. If the solution is not going to work. We want to know now."
         },
         {
