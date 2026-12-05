@@ -42,10 +42,14 @@ While software engineers are most comfortable here, these constraints go beyond 
 *   **Hardware:** Does the target population have access to high-end smartphones, or are they using decade-old devices with limited memory and `O(n)` processing constraints?
 *   **Interoperability:** Does the solution need to integrate with ancient legacy systems used by local governments?
 
+![operatingConstraints.jpg](operatingConstraints.jpg)
+
 ### Legal Constraints
 Legal constraints are non-negotiable boundaries set by governments and international bodies. A common example is the General Data Protection Regulation (GDPR). If your target market includes any users within the European Union, you must design your data architecture to support the "right to be forgotten" and strict data portability.
 *   **Data Sovereignty:** Some nations require that any data collected on their citizens stay physically located on servers within their borders.
 *   **Accessibility:** In many jurisdictions, software used for public services must meet strict accessibility standards (like WCAG 2.1) to ensure it is usable by people with disabilities.
+
+
 
 ### Ethical Constraints
 Just because something is legal and technically possible does not mean it is right. In a humanitarian context, the ethical stakes are high.
@@ -56,6 +60,8 @@ Just because something is legal and technically possible does not mean it is rig
 Software is never deployed into a vacuum; it is deployed into a human culture.
 *   **Literacy and Language:** Is the solution designed for users who may have low digital literacy or who speak a dialect not supported by standard libraries?
 *   **Trust and Adoption:** In many communities, there is a deep-seated distrust of outside technology. If your solution requires users to input sensitive information, the social constraint of "trust" becomes a functional requirement for your UI/UX design.
+
+![socialDisruption.jpg](socialDisruption.jpg)
 
 ## Strategies for Identification and Mitigation
 
