@@ -20,16 +20,6 @@ Once the initial pitches are made, the cohort undergoes iterative merging. Rathe
 
 ![selectionProcess.png](selectionProcess.png)
 
-### Refinement Process
-
-The solution refinement process follows these steps:
-
-1.  **Submit:** Each team pushes its deliverables to its assigned GitHub team repository.
-2.  **Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences. Faculty review the artifacts against the rubric to provide formal written guidance.
-4.  **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up if needed.
-3.  **Pitch:** Each team pitches their solution to the class for feedback and peer review.
-5.  **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While class feedback informs the decision, the final selection is not determined by a popularity vote.
-
 ### Transitioning to Specialized Execution
 Once a single project is selected, the cohort must pivot from "what are we building?" to "how are we building it?" This requires reorganizing the 15–50 contributors into two distinct types of teams: **Feature Teams** and **Structural Teams**. This matrix ensures that while some people focus on the specific needs of the user, others ensure the system is stable, secure, and scalable. During the process of development, team members will shift so that knowledge, roles, and growth is maximized. 
 
