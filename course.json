@@ -93,6 +93,10 @@
           "type": "instruction",
           "path": "instruction/evidence-gathering/evidence-gathering.md",
           "id": "6ff15284-b108-4c16-8373-58e1dd787785",
+          "state": "published",
+          "interactions": [
+            "8529b18e-58c8-4752-908d-b28e9844ee04"
+          ],
           "description": "Collect qualitative and quantitative data to support the framing of the problem, customer identification, and proposed solution.\n\nDiscuss specific methods for evidence gathering, organization, and correlation."
         }
       ]
