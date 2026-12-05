@@ -2,6 +2,8 @@
 
 SE Studio combines the software engineering disciplinary pattern of engagement with the [Aims of BYU](https://aims.byu.edu/) to create an experiential, multi-semester program where students design, build, deploy, and manage enterprise-quality software for a humanitarian purpose.
 
+> **VISION**: Be a part of creation a solution that make a positive difference.
+
 ![teamwork.png](teamwork.png)
 
 ## Disciplinary Pattern
@@ -51,6 +53,8 @@ Upon completion of SE Studio, you will be able to:
 Your mastery is assessed by both the resulting product and the process used to get there. This includes: decision records, research quality, design reasoning, code and tests, teamwork, communication, ethical judgment, reflection, mentoring, and the quality of the final handoff.
 
 ## On a higher note
+
+![seStudioVision.jpg](seStudioVision.jpg)
 
 At its core, SE Studio is about looking beyond yourself. While you will grow significantly as a professional, the ultimate focus remains on the individuals and communities your software serves. We believe that software engineering is a powerful medium for good; a way to put into practice the commandment to love our neighbors by solving their most pressing challenges.
 
