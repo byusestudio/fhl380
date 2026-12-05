@@ -1,8 +1,11 @@
 # Data collection
 
+![dataCollection.png](dataCollection.png)
+
 Data is the lifeblood of every application you will build. Whether you are developing a tool for tracking medical supplies in rural clinics or a platform for coordinating disaster relief, the efficacy of your software depends entirely on the quality, structure, and flow of information. Data collection is not merely the act of gathering files; it is a systematic process of identifying where data originates, how it is transformed, and where it must eventually reside to serve a humanitarian purpose.
 
 To design an enterprise-quality solution, you must move beyond thinking of data as static fields in a database. You must understand its lineage, the journey from the moment a human or sensor records a fact to the moment a stakeholder views a report. This phase of research requires you to become an investigator, mapping out the ecosystem of information that your software will inhabit.
+
 
 ## The Lifecycle of Data: Source to Sink
 
