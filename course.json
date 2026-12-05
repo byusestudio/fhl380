@@ -104,6 +104,9 @@
           "type": "instruction",
           "path": "instruction/domain-definition/domain-definition.md",
           "id": "26125c82-1201-42de-824a-fe5fb58f4855",
+          "interactions": [
+            "9bfc283d-1d91-4803-b179-631b949f5611"
+          ],
           "description": "Discuss the value of Mapping out the primary entities, data objects, and workflows involved in the solution.\n\nDescribe a formal process for collecting and representing the important entities. Discuss visualization and diagrams that can be used to abstract the domain to the essential details while still making the solution extensible to future enhancement"
         }
       ]
