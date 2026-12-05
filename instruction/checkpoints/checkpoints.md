@@ -8,7 +8,7 @@ The SE Studio Sequence is organized into three distinct milestones designed to g
 | **2. MVP Deployment** | Focuses on the launch of a Minimum Viable Product (MVP) to validate core functionality and gather user feedback in a staging environment. | Deployment logs, User Acceptance Testing (UAT) results, and functional prototype. |
 | **3. Enterprise Deployment** | Scales the solution for full production use, prioritizing security, high availability, and operational monitoring. | Production environment metrics, security audit reports, and performance monitoring dashboards. |
 
-Each major checkpoint is further subdivided into biweekly checkpoints to ensure continuous momentum and establish a rigorous feedback loop throughout the development cycle. These recurring sessions provide a structured opportunity for teams to align on evolving requirements, critique technical implementations for quality assurance, and celebrate incremental progress.
+Each major checkpoint is further subdivided into periodic checkpoints to ensure continuous momentum and establish a rigorous feedback loop throughout the development cycle. These recurring sessions provide a structured opportunity for teams to align on evolving requirements, critique technical implementations for quality assurance, and celebrate incremental progress.
 
 ![progressPresentation.png](progressPresentation.png)
 
