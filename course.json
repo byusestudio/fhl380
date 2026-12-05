@@ -73,6 +73,13 @@
             "b0396310-f5c0-4e16-940c-936e992941cd"
           ],
           "description": "Create a concise, persuasive summary of the solution to gain stakeholder buy-in.\n\nexplain the origin of the term \"elevator pitch\".\n\nProvide templates, examples, and key principles to building a persuasive elevator pitch.\n\nBreak down the important components in the pitch"
+        },
+        {
+          "title": "Customer identification",
+          "type": "instruction",
+          "path": "instruction/customer-identification/customer-identification.md",
+          "id": "c355a142-5942-4cb1-8bbb-d1a976d6b334",
+          "description": "Identify the specific populations, organizations, and stakeholders impacted by the solution.\n\nOnce you have picked a justifiable and defensible problem to solve you must properly identify the customer. \n\nDiscuss how to properly identify the customer, avoid over generalizing to tangential users, create  customer personas.\n\nConsider referencing the principles taught in attest's customer profiling guide"
         }
       ]
     }
