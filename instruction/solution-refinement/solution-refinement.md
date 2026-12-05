@@ -1,10 +1,16 @@
 # Solution Refinement
 
-SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project.
+SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project. To be considered viable, the four pillars of a quality project must be kept in mind.
 
-![teamConsolidation.png](teamConsolidation.png)
+1.  **Address a significant societal need**
+2.  **Fill a gap**
+3.  **Non-commercial viability**
+4.  **Appropriate scope**
+
 
 During the first working block, you will be assigned a partner. Together, you will identify, frame, research, and propose a possible solution for the cohort to consider. At the end of the block, you will present your solution to the cohort for feedback.
+
+![teamConsolidation.png](teamConsolidation.png)
 
 The refinement process follows these steps:
 
