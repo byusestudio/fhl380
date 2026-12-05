@@ -164,6 +164,13 @@
             "799082b1-6fca-4495-9b57-3cd5563ce17c"
           ],
           "description": "Conduct a deep dive into the history of the specific field, industry, or social context of the problem.\n\nYou can't create a true solution for a problem unless you understand the history that created the current context.\n\nWhat are the economic, societal, religious, governmental factors. Is there impact from war, famine, natural disaster, or man made disaster.\n\nWhat are the resources that are available or missing.\n\nWhat is the mental and physical state of the population."
+        },
+        {
+          "title": "Previous solutions",
+          "type": "instruction",
+          "path": "instruction/previous-solutions/previous-solutions.md",
+          "id": "b7275c79-eb49-401c-aca0-d8f372f17971",
+          "description": "### Organizing the Repository\n\nTo maintain clarity, the file system of a Solution Repository should be intuitive. Below is an example of a standard directory structure designed for scalability and reproducibility:\n\nYou don't want to repeat work that has already been done.\n\nDiscover components, services, and algorithms that you can reuse.\n\nLearning from previous failures is sometimes more important than learning from previous successes.\n\nCare must be taken to avoid buying into marketing hype, unproven new technologies, or old technologies which are no longer relevant"
         }
       ]
     }
