@@ -79,6 +79,9 @@
           "type": "instruction",
           "path": "instruction/customer-identification/customer-identification.md",
           "id": "c355a142-5942-4cb1-8bbb-d1a976d6b334",
+          "interactions": [
+            "ff384018-ce48-4d31-af1e-dc8dfb45e52f"
+          ],
           "description": "Identify the specific populations, organizations, and stakeholders impacted by the solution.\n\nOnce you have picked a justifiable and defensible problem to solve you must properly identify the customer. \n\nDiscuss how to properly identify the customer, avoid over generalizing to tangential users, create  customer personas.\n\nConsider referencing the principles taught in attest's customer profiling guide"
         }
       ]
