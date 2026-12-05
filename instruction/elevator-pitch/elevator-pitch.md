@@ -87,8 +87,7 @@ Follow the Moore template and draft an elevator pitch for a suite of tools provi
 
 The elevator pitch is more than a summary; it is a strategic tool in the software engineering process. By framing your humanitarian project within a concise narrative of problem, solution, and impact, you gain the buy-in necessary to move from the "Frame" phase into active development. Remember that a pitch is successful if it results in more time to talk. Keep it simple, keep it human-centric, and always have a clear call to action.
 
-***
+### External Resources
 
-**References for Further Reading:**
 *   *Moore, G. A. (2014). Crossing the Chasm: Marketing and Selling Disruptive Products to Mainstream Customers.*
 *   *Pink, D. H. (2012). To Sell Is Human: The Surprising Truth About Moving Others.*
