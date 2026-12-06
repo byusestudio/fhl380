@@ -2,7 +2,7 @@
 
 The SE Studio Sequence is organized into three distinct milestones designed to guide a project from conceptualization to full-scale production. These checkpoints ensure that technical and business requirements are validated at each stage, providing a structured framework for managing risk and ensuring high-quality delivery throughout the development lifecycle.
 
-| Sequence Checkpoint | Description | Evidence |
+| Major Checkpoint | Description | Evidence |
 | :--- | :--- | :--- |
 | **1. Solution Definition** | Establishes the project’s technical architecture, scope, and strategic goals to ensure alignment before development begins. | Architectural diagrams, requirement specifications, and stakeholder sign-off. |
 | **2. MVP Deployment** | Focuses on the launch of a Minimum Viable Product (MVP) to validate core functionality and gather user feedback in a staging environment. | Deployment logs, User Acceptance Testing (UAT) results, and functional prototype. |
