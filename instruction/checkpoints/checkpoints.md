@@ -87,7 +87,7 @@ The following components must be established to pass this checkpoint:
 
 ### ✅ From Skeleton to MVP
 
-The deployment starts with a **Skeleton Application**. This is a minimal, functional version of the app that contains no real features but proves the deployment pipeline works from end to end. Once the skeleton is live, the team begins populating it with core MVP features. This process is supported by foundational activities such as security auditing and quality assurance (QA) to ensure that the rapid pace of development does not compromise the integrity of the system.
+The deployment starts with a **Skeleton Application**. This is a minimal, non-functional version of the app that contains no real features but proves the deployment pipeline works from end to end. Once the skeleton is live, the team begins populating it with core MVP features. This process is supported by foundational activities such as security auditing and quality assurance (QA) to ensure that the rapid pace of development does not compromise the integrity of the system.
 
 
 ### ✅ Beta Deployment
@@ -113,13 +113,13 @@ To execute a public beta effectively, the development team must move through sev
 
 
 ```masteryls
-{"id":"fa4372b3-e564-45d4-acee-77cb5201f6ac","title":"The Core Purpose of MVP Deployment","type":"multiple-choice"}
-What is the primary goal of the MVP deployment checkpoint after the Solution Definition is complete?
+{"id":"fa4372b3-e564-45d4-acee-77cb5201f6ac","title":"The Skeleton Deployment","type":"multiple-choice"}
+What is the primary goal of the Skeleton deployment checkpoint after the Solution Definition is complete?
 
 - [ ] To complete the full set of final product features before showing anything to the customer.
   You might think waiting for a finished product is best, but this is incorrect. The goal is to deploy a skeleton app early to initiate HCI (Human-Computer Interaction) processes and gather feedback as features are added incrementally.
-- [x] To establish the technical infrastructure, automation, and operational processes required to deploy and monitor a skeleton application.
-  Exactly! You have correctly identified that this stage is about building the "scaffolding"—infrastructure, CI/CD, and observability—so that the team can safely populate the skeleton with features while maintaining quality and security.
+- [x] To establish the technical infrastructure, automation, and operational processes required to deploy and monitor the future MVP deployment.
+  Exactly! You have correctly identified that the skeleton is about building the "scaffolding"—infrastructure, CI/CD, and observability—so that the team can safely populate the MVP with features while maintaining quality and security.
 - [ ] To focus exclusively on manual coding without worrying about cloud infrastructure or automation until the end.
   That is not the right approach. Building without automation or cloud infrastructure leads to deployment bottlenecks. This checkpoint requires that infrastructure and CI/CD are established upfront to ensure a professional delivery process.
 - [ ] To write the user documentation and marketing materials for the product launch.
