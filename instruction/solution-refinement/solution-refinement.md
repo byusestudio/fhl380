@@ -20,30 +20,6 @@ Once the initial pitches are made, the cohort undergoes iterative merging. Rathe
 
 ![selectionProcess.png](selectionProcess.png)
 
-### Transitioning to Specialized Execution
-Once a single project is selected, the cohort must pivot from "what are we building?" to "how are we building it?" This requires reorganizing the 15–50 contributors into two distinct types of teams: **Feature Teams** and **Structural Teams**. This matrix ensures that while some people focus on the specific needs of the user, others ensure the system is stable, secure, and scalable. During the process of development, team members will shift so that knowledge, roles, and growth is maximized. 
-
-| Team Type | Focus Areas | Examples |
-| :--- | :--- | :--- |
-| **Feature Teams** | User-facing functionality and domain-specific logic. | Communication (chat/notifications), Data Management (dashboards), Scheduling (calendars). |
-| **Structural Teams** | Cross-cutting concerns and system integrity. | HCI (User interface consistency), Security (Auth/Encryption), DevOps (CI/CD), Quality (Testing). |
-
-By dividing the cohort this way, the project avoids the "too many cooks in the kitchen" syndrome. Feature teams can iterate quickly on specific modules, while structural teams provide the "guardrails" that prevent the project from becoming fragmented or insecure.
-
-```masteryls
-{"id":"052c96ca-64fe-4a36-b2d6-6a00c48258d9","title":"Transitioning to Execution","type":"multiple-choice"}
-After the cohort has selected a single unified proposal, what is the primary reason for dividing contributors into 'Feature' and 'Structural' teams?
-
-- [ ] To encourage internal competition between the teams to see who can finish their tasks first.
-  You might be thinking about how competition can drive speed, but in a large cohort project, the goal is integration, not competition. Dividing into these specific roles ensures that both user needs and system integrity are addressed simultaneously.
-- [x] To allow for specialized focus on specific functionalities while maintaining system-wide standards like security and usability.
-  Great job! You recognized that this division allows Feature teams to focus on "what" the app does, while Structural teams ensure "how" it runs is consistent, secure, and high-quality across the entire project.
-- [ ] To reduce the number of people working on the project so that management is easier for the leads.
-  Actually, the size of the cohort remains the same (15-50 people). The division isn't about reducing the workforce, but about organizing that workforce into specialized roles to handle the complexity of a large-scale project.
-- [ ] To ensure that the original team members who proposed the idea stay together in their initial groups.
-  While it might seem comfortable to stay in initial groups, the pivot to execution usually requires breaking those initial groups apart to align people's specific skills (like security or UI design) with the needs of the unified project.
-```
-
 ## Working Block Focus
 
 In order to focus the development and narrowing of the solution ideation, we utilize the disciplinary process of engagement used in software engineering. During the initial stages of ideation the teams will focus mainly on **framing** a possible problem. As teams merge and idea become more substantial the focus shifts to **researching** solutions, and then finally to **designing** the details and **validating** the assumptions.
@@ -123,3 +99,28 @@ The Finalization phase prepares the project for active development. This involve
 | **Infrastructure Setup** | Configure version repositories, issue tracking (Project Boards), and CI/CD pipelines. |
 | **Communication Protocols** | Define how the team interacts internally and establishes protocols for customer interaction. |
 | **Customer recruitment** | Contact customers and negotiate commitment. |
+
+
+## Transitioning to Specialized Execution
+Once a single project is selected, the cohort must pivot from "what are we building?" to "how are we building it?" This requires reorganizing the 15–50 contributors into two distinct types of teams: **Feature Teams** and **Structural Teams**. This matrix ensures that while some people focus on the specific needs of the user, others ensure the system is stable, secure, and scalable. During the process of development, team members will shift so that knowledge, roles, and growth is maximized. 
+
+| Team Type | Focus Areas | Examples |
+| :--- | :--- | :--- |
+| **Feature Teams** | User-facing functionality and domain-specific logic. | Communication (chat/notifications), Data Management (dashboards), Scheduling (calendars). |
+| **Structural Teams** | Cross-cutting concerns and system integrity. | HCI (User interface consistency), Security (Auth/Encryption), DevOps (CI/CD), Quality (Testing). |
+
+By dividing the cohort this way, the project avoids the "too many cooks in the kitchen" syndrome. Feature teams can iterate quickly on specific modules, while structural teams provide the "guardrails" that prevent the project from becoming fragmented or insecure.
+
+```masteryls
+{"id":"052c96ca-64fe-4a36-b2d6-6a00c48258d9","title":"Transitioning to Execution","type":"multiple-choice"}
+After the cohort has selected a single unified proposal, what is the primary reason for dividing contributors into 'Feature' and 'Structural' teams?
+
+- [ ] To encourage internal competition between the teams to see who can finish their tasks first.
+  You might be thinking about how competition can drive speed, but in a large cohort project, the goal is integration, not competition. Dividing into these specific roles ensures that both user needs and system integrity are addressed simultaneously.
+- [x] To allow for specialized focus on specific functionalities while maintaining system-wide standards like security and usability.
+  Great job! You recognized that this division allows Feature teams to focus on "what" the app does, while Structural teams ensure "how" it runs is consistent, secure, and high-quality across the entire project.
+- [ ] To reduce the number of people working on the project so that management is easier for the leads.
+  Actually, the size of the cohort remains the same (15-50 people). The division isn't about reducing the workforce, but about organizing that workforce into specialized roles to handle the complexity of a large-scale project.
+- [ ] To ensure that the original team members who proposed the idea stay together in their initial groups.
+  While it might seem comfortable to stay in initial groups, the pivot to execution usually requires breaking those initial groups apart to align people's specific skills (like security or UI design) with the needs of the unified project.
+```
