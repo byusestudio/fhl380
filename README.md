@@ -2,7 +2,7 @@
 
 SE Studio combines the software engineering disciplinary pattern of engagement with the [Aims of BYU](https://aims.byu.edu/) to create an experiential, multi-semester program where students design, build, deploy, and manage enterprise-quality software for a humanitarian purpose.
 
-> **VISION**: Be a part of creation a solution that make a positive difference.
+> **VISION**: Be a part of creating solutions that make a positive difference.
 
 ![teamwork.png](teamwork.png)
 
