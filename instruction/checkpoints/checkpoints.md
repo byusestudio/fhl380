@@ -32,8 +32,8 @@ During each block individual teams validate and enhance their proposals through 
 1.  **Submit:** Each team pushes its deliverables to its assigned GitHub team repository.
 2.  **Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences. Faculty review the artifacts against the rubric to provide formal written guidance.
 4.  **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up if needed.
-3.  **Pitch:** Each team pitches their solution to the class for feedback and peer review.
-5.  **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While class feedback informs the decision, the final selection is not determined by a popularity vote.
+3.  **Pitch:** Each team pitches their solution to the cohort for feedback and peer review.
+5.  **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While cohort feedback informs the decision, the final selection is not determined by a popularity vote.
 
 ![progressPresentation.png](progressPresentation.png)
 
