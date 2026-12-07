@@ -3,7 +3,7 @@
 All page prompts, `STYLE.md`, `cast.prompt.md`, and the layout wireframes are generated from these files. Edit the source here, then run these from the repo root:
 
 ```
-python3 comic/tools/render.py comic              # rewrites comic/01-NN-*.prompt.md, comic/cast.prompt.md, comic/STYLE.md
+python3 comic/tools/render.py comic              # rewrites comic/01-NN-*.prompt.md, cast.prompt.md, STYLE.md, index.html (viewer)
 python3 comic/tools/wire.py comic/layouts NN ... # rewrites those pages' wireframes (needs Pillow); no page numbers = all pages
 python3 comic/tools/save.py <download> NN         # save a generated image as comic/01-NN-<topic>.jpg (or 'cast')
 python3 comic/tools/check.py                     # missing pages, changed lessons, unrecorded images
