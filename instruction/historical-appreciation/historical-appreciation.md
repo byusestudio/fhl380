@@ -1,5 +1,7 @@
 # Historical Appreciation
 
+![Historical Appreciation comic](../../comic/01-14-historical-appreciation.jpg)
+
 To build a solution for the future, one must first become a student of the past. In the context of software engineering for humanitarian purposes, "Historical Appreciation" is the disciplined study of the events, cultural shifts, and systemic structures that have shaped the current environment of a problem. We often treat software as a "greenfield" opportunity—a blank slate where we can apply modern logic to solve old problems. However, the problems we face in SE Studio are rarely just technical; they are the results of decades or centuries of economic, political, and social evolution.
 
 ![understandingTheWhy.jpg](understandingTheWhy.jpg)

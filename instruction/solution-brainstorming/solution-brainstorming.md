@@ -1,5 +1,7 @@
 # Solution brainstorming
 
+![Solution Brainstorming comic](../../comic/01-02-solution-brainstorming.jpg)
+
 The transition from a student of software engineering to a practitioner involves more than just writing code; it requires identifying problems worth solving and designing systems that can live beyond the classroom. In the context of SE Studio, brainstorming a solution is an exercise in alignment. You are not just looking for a "cool" app or a technically complex challenge; you are seeking a project that intersects with the mission of Brigham Young University to provide service to the world while adhering to the rigorous disciplinary patterns of enterprise software engineering.
 
 Finding a project that fits this niche requires a balance of passion and pragmatism. You are working with a substantial cohort of 12 to 50 engineers. While the collective brainpower is significant, each individual is only contributing roughly 10 hours a week. This unique resource profile, high headcount but fragmented time, demands a specific type of architectural and organizational approach.

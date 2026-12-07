@@ -1,5 +1,7 @@
 # Introduction to framing
 
+![Introduction to Framing comic](../../comic/01-06-introduction-to-framing.jpg)
+
 In the world of software engineering, there is a powerful temptation to begin every project by discussing technologies. We want to talk about which language to use, which database is most scalable, or which cloud provider offers the best credits. However, in the context of the SE Studio, where we build software for humanitarian purposes, the most critical activity happens before a single line of code is written or an architecture is debated. This activity is framing.
 
 Framing is the process of defining the boundaries, the perspective, and the underlying "truth" of the problem you intend to solve. It is the act of drawing a mental map of the territory you are about to enter. Without a clear frame, a team is likely to build a "perfect" solution for a problem that does not exist or a solution that the intended users cannot actually use.

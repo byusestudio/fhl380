@@ -1,5 +1,7 @@
 # Justification & defensibility
 
+![Justification & Defensibility comic](../../comic/01-08-justification-defensibility.jpg)
+
 In the wake of identifying a compelling problem, the natural impulse of a software engineer is to begin architecting a solution immediately. However, in the context of the SE Studio and high-stakes humanitarian work, identifying a real problem is only the beginning. The world is full of real problems, many of which are painful and valid. But as President Dallin H. Oaks famously elaborated on a principle often taught by President Nelson, we must distinguish between that which is [Good, Better, and Best](https://www.churchofjesuschrist.org/study/general-conference/2007/10/good-better-best).
 
 Justification and defensibility represent the rigorous process of proving that a specific problem is the *best* use of our limited resources and that our proposed solution is the most viable path forward. This stage requires us to step back from our technical enthusiasm and look objectively at the evidence, the costs, and the competitive landscape to ensure our contribution is both necessary and sustainable.

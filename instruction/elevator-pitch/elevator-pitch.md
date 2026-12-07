@@ -1,5 +1,7 @@
 # Elevator pitch
 
+![Elevator Pitch comic](../../comic/01-12-elevator-pitch.jpg)
+
 ![pitchToJobs.png](pitchToJobs.png)
 
 In the high-stakes environment of software engineering and social entrepreneurship, the ability to communicate a complex idea succinctly is often more important than the technical implementation itself. The elevator pitch is a concise, persuasive summary of a solution designed to spark interest and gain stakeholder buy-in. Within the SE Studio framework, the elevator pitch serves as the bridge between identifying a problem and justifying your technical approach. It is the moment where you translate **n** hours of research and development into a narrative that a non-technical stakeholder can immediately grasp and support.

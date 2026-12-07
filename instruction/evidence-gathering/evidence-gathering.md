@@ -1,5 +1,7 @@
 # Evidence Gathering
 
+![Evidence Gathering comic](../../comic/01-11-evidence-gathering.jpg)
+
 In the context of the Software Engineering Studio, building enterprise-quality software for humanitarian purposes requires more than technical proficiency; it requires a deep understanding of the problem space. Evidence gathering is the rigorous process of collecting qualitative and quantitative data to validate your assumptions about the problem, the people it affects (customers/users), and the viability of your proposed solution. Without a solid foundation of evidence, even the most elegantly written code may fail to address the actual needs of the community it serves.
 
 ![evidenceGathering-1.jpg](evidenceGathering-1.jpg)

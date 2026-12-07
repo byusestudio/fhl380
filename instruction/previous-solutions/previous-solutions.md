@@ -1,5 +1,7 @@
 # Previous solutions
 
+![Previous Solutions comic](../../comic/01-15-previous-solutions.jpg)
+
 In the context of Software Engineering Studio, the goal is not merely to build software, but to build sustainable, enterprise-quality solutions for humanitarian needs. One of the most common pitfalls in software engineering is the "Not Invented Here" (NIH) syndrome—the tendency to reject existing solutions in favor of building something from scratch. This topic focuses on the critical research phase of identifying, evaluating, and documenting previous solutions. By analyzing what has come before, we ensure that our engineering efforts are additive rather than redundant.
 
 Reviewing previous solutions is a foundational element of the research module. It requires a disciplined approach to searching through existing codebases, architectural diagrams, and post-mortem reports. Whether these solutions originated within your own organization or are part of the broader open-source community, they provide a roadmap of what is possible and, more importantly, what is practical.

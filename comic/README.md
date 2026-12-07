@@ -85,7 +85,8 @@ Lessons are in `instruction/<topic>/<topic>.md`; Home is the repo's `README.md`.
    ```
    Fix any WARNING it prints. Read the new `01-NN-<topic>.prompt.md` once end to end, as a student would.
 9. **Generate and check** the image (see "The generation loop" below), then log it in `PROGRESS.md`.
-10. **Record it:** `python3 comic/tools/check.py --record NN`.
+10. **Show it in the lesson.** Add the image directly under the lesson's `# ` heading, above any other image, with a blank line on each side: `![<Title> comic](../../comic/01-NN-<topic>.jpg)`. Home has no `# ` heading, so its comic goes right under the logo in the repo's `README.md`, as `comic/01-01-home.jpg`. This one line is the only edit to lesson files the comic work makes. `check.py` reports "NO LINK" if it's missing, and ignores this line when it checks whether the lesson changed.
+11. **Record it:** `python3 comic/tools/check.py --record NN`.
 
 ## B. Revise a page after a lesson changes
 
@@ -180,7 +181,7 @@ If a page still comes out as an even grid after a retry:
 
 - Don't commit or push to git. I'll review and commit myself.
 - Don't delete files. Old images are replaced in place.
-- Don't change the lesson markdown in `instruction/`.
+- Don't change the lesson markdown in `instruction/`, except to add the comic image line (step A.10).
 - Don't hand-edit the prompt files, `STYLE.md`, or the wireframes. Change `comic/tools/` and re-render.
 - Don't overwrite `01-01-home.jpg` or `01-Maya.jpg` unless I ask.
 

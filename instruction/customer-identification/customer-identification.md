@@ -1,5 +1,7 @@
 # Customer identification
 
+![Customer Identification comic](../../comic/01-09-customer-identification.jpg)
+
 Once you have identified a justifiable and defensible problem to solve within the SE Studio, your next imperative is to create a detailed profile of who the customer is. In the context of humanitarian software engineering, the "customer" is rarely a monolithic entity. It is a complex ecosystem of populations, organizations, and stakeholders. Failing to precisely identify these groups leads to "feature creep," wasted resources, and software that—while technically functional—fails to achieve its intended social impact.
 
 Customer identification is the process of narrowing your focus from the broad population to the specific individuals whose lives will be fundamentally altered by your solution. This stage of the Frame module ensures that your engineering efforts are anchored in human reality rather than abstract assumptions.

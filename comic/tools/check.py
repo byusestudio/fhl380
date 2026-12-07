@@ -30,8 +30,15 @@ def last_commit(path):
     r = subprocess.run(["git", "log", "-1", "--format=%h", "--", path], cwd=REPO, capture_output=True, text=True)
     return r.stdout.strip() or None
 def image(p): return os.path.join(COMIC, f"01-{p['num']}-{p['slug']}{IMG_EXT}")
+def lesson_sha(p):
+    # Ignore the lesson's own comic image line, so adding or moving it doesn't count as a content change.
+    try: text = open(os.path.join(REPO, p["source"]), encoding="utf-8").read()
+    except FileNotFoundError: return None
+    text = "\n".join(l for l in text.split("\n") if f"comic/{os.path.basename(image(p))}" not in l)
+    return hashlib.sha256(text.encode()).hexdigest()[:16]
+def comic_link(p): return f"comic/{os.path.basename(image(p))})"
 def current(p):
-    return dict(lesson=sha(os.path.join(REPO, p["source"])), page=page_sha(p), image=sha(image(p)))
+    return dict(lesson=lesson_sha(p), page=page_sha(p), image=sha(image(p)))
 
 pages = {p["num"]: p for p in P}
 man = json.load(open(MANIFEST)) if os.path.exists(MANIFEST) else {}
@@ -67,6 +74,8 @@ for n, p in sorted(pages.items()):
     cur, rec = current(p), man.get(n)
     if not os.path.exists(os.path.join(COMIC, f"01-{n}-{p['slug']}.prompt.md")): say(n, "NO PROMPT: run render.py.")
     if not cur["image"]: say(n, "NO IMAGE: generate it."); continue
+    if n != "00" and comic_link(p) not in open(os.path.join(REPO, p["source"]), encoding="utf-8").read():
+        say(n, f"NO LINK: {p['source']} doesn't show its comic. Add `![{p['title']} comic](<relative path>/comic/{os.path.basename(image(p))})` under its # heading.")
     if not rec: say(n, "NOT RECORDED: check the image, then run check.py --record " + n); continue
     if cur["lesson"] != rec["lesson"]: say(n, f"LESSON CHANGED since {rec['recorded']}: run `git diff {rec.get('lesson_commit') or 'HEAD'} -- {p['source']}` and compare with the page's captions; update tools/ if needed.")
     if cur["page"] != rec["page"]: say(n, "PAGE EDITED in tools/ since the image was made: re-render and regenerate the image.")

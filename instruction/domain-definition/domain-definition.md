@@ -1,5 +1,7 @@
 # Domain definition
 
+![Domain Definition comic](../../comic/01-10-domain-definition.jpg)
+
 To build software that truly serves a humanitarian purpose, a developer must first understand the world in which that software lives. Before a single line of code is written or a database schema is finalized, we must engage in domain definition. This is the process of mapping out the primary entities, data objects, and workflows that constitute the problem space. In the context of the SE Studio, domain definition transforms a vague "problem" into a structured landscape that engineers can navigate, ensuring that the final product is not just technically sound, but contextually relevant.
 
 A well-defined domain serves as the "source of truth" for the project. It prevents the common pitfall of building features that no one needs or failing to account for critical real-world constraints. By abstracting the domain into its essential details, we create a blueprint that supports both the immediate solution and future enhancements.

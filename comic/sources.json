@@ -2,7 +2,7 @@
  "00": {
   "source": "README.md",
   "lesson_commit": "9ce88df",
-  "lesson": "6a1dc77c437af4fe",
+  "lesson": "d5446d6252229872",
   "page": "5697dfd869a30878",
   "image": "83cef527602bef7c",
   "recorded": "2026-12-07"
@@ -10,7 +10,7 @@
  "01": {
   "source": "README.md",
   "lesson_commit": "9ce88df",
-  "lesson": "6a1dc77c437af4fe",
+  "lesson": "253d1dcc0b8db4f6",
   "page": "025a58597b333227",
   "image": "06b2381864afe32d",
   "recorded": "2026-12-07"
@@ -18,7 +18,7 @@
  "02": {
   "source": "instruction/solution-brainstorming/solution-brainstorming.md",
   "lesson_commit": "532a09d",
-  "lesson": "04d343474ec2291f",
+  "lesson": "028674de10360c40",
   "page": "a2bf727c2be4a24e",
   "image": "0180bff22af70595",
   "recorded": "2026-12-07"
@@ -26,7 +26,7 @@
  "03": {
   "source": "instruction/solution-refinement/solution-refinement.md",
   "lesson_commit": "b428654",
-  "lesson": "66eaa0530fa45dbe",
+  "lesson": "789442d8d0d30a48",
   "page": "5e1de9690749b985",
   "image": "e9b11584e7cb144b",
   "recorded": "2026-12-07"
@@ -34,7 +34,7 @@
  "04": {
   "source": "instruction/checkpoints/checkpoints.md",
   "lesson_commit": "d8abe45",
-  "lesson": "5e3eedab1dac06bb",
+  "lesson": "7e98a77227c6d114",
   "page": "a1164b81adb44781",
   "image": "27514696f41687ba",
   "recorded": "2026-12-07"
@@ -42,7 +42,7 @@
  "05": {
   "source": "instruction/cohort-repository/cohort-repository.md",
   "lesson_commit": "3414920",
-  "lesson": "b76220acfbdebd6c",
+  "lesson": "a15372b522da7bd0",
   "page": "ca99b0ecd0e398dd",
   "image": "9c7fbd209a26ec2c",
   "recorded": "2026-12-07"
@@ -50,7 +50,7 @@
  "06": {
   "source": "instruction/introduction-to-framing/introduction-to-framing.md",
   "lesson_commit": "5cf00a3",
-  "lesson": "2f88ac8db4bef5a5",
+  "lesson": "88038da40637aadb",
   "page": "8dac704c96f2a05e",
   "image": "68d71657875c0e07",
   "recorded": "2026-12-07"
@@ -58,7 +58,7 @@
  "07": {
   "source": "instruction/problem-identification/problem-identification.md",
   "lesson_commit": "022519d",
-  "lesson": "f18ffc722a023e85",
+  "lesson": "69b80c12c4b135a1",
   "page": "470df79b2e488c35",
   "image": "036d8b944dfb47c1",
   "recorded": "2026-12-07"
@@ -66,7 +66,7 @@
  "08": {
   "source": "instruction/justification-defensibility/justification-defensibility.md",
   "lesson_commit": "fcc2ed4",
-  "lesson": "45da0a557ffa6a50",
+  "lesson": "c72895b2e30ef455",
   "page": "d979cb178d6a0357",
   "image": "1b227a5dbb486fdd",
   "recorded": "2026-12-07"
@@ -74,7 +74,7 @@
  "09": {
   "source": "instruction/customer-identification/customer-identification.md",
   "lesson_commit": "ca488d7",
-  "lesson": "ed571ba0b6145e56",
+  "lesson": "fb93ee6b39d01bd3",
   "page": "3a48d9acc71ea8bd",
   "image": "1f4bf85e0dece54b",
   "recorded": "2026-12-07"
@@ -82,7 +82,7 @@
  "10": {
   "source": "instruction/domain-definition/domain-definition.md",
   "lesson_commit": "d5f2f80",
-  "lesson": "fb01456df57ae374",
+  "lesson": "8c141c2a0d3d3dd8",
   "page": "59c9a7ac81c8d0d6",
   "image": "1ef204ea12d6d538",
   "recorded": "2026-12-07"
@@ -90,7 +90,7 @@
  "11": {
   "source": "instruction/evidence-gathering/evidence-gathering.md",
   "lesson_commit": "46799db",
-  "lesson": "4aa873848b665ac3",
+  "lesson": "b43bfc0cec719354",
   "page": "86de3bb0553b6ea1",
   "image": "b6629041e45c4674",
   "recorded": "2026-12-07"
@@ -98,7 +98,7 @@
  "12": {
   "source": "instruction/elevator-pitch/elevator-pitch.md",
   "lesson_commit": "7a28022",
-  "lesson": "2eebdb2cf4a541d1",
+  "lesson": "100102c270b7d70d",
   "page": "7a5a13cbca282589",
   "image": "bdef39f57657e8b0",
   "recorded": "2026-12-07"
@@ -106,7 +106,7 @@
  "13": {
   "source": "instruction/introduction-to-research/introduction-to-research.md",
   "lesson_commit": "eab5e25",
-  "lesson": "c35a40ed427f0a97",
+  "lesson": "513e6d07b70f461b",
   "page": "bdb5ad4a1acb733c",
   "image": "57db7329b7b77a47",
   "recorded": "2026-12-07"
@@ -114,7 +114,7 @@
  "14": {
   "source": "instruction/historical-appreciation/historical-appreciation.md",
   "lesson_commit": "8422308",
-  "lesson": "188fc6adcb95f3b9",
+  "lesson": "ebd3f72735b8e078",
   "page": "54507d275e7253f0",
   "image": "73a763ef6306eb37",
   "recorded": "2026-12-07"
@@ -122,7 +122,7 @@
  "15": {
   "source": "instruction/previous-solutions/previous-solutions.md",
   "lesson_commit": "f5afc09",
-  "lesson": "506f5097224f1265",
+  "lesson": "a0076062d2379104",
   "page": "a67d690246122540",
   "image": "1b28704dadeee686",
   "recorded": "2026-12-07"
@@ -130,7 +130,7 @@
  "16": {
   "source": "instruction/constraint-identification/constraint-identification.md",
   "lesson_commit": "572fe0f",
-  "lesson": "522fd86dd2455298",
+  "lesson": "9e5d2d4ebededbde",
   "page": "b2ca7c59139932f4",
   "image": "0a751c18bce42ac6",
   "recorded": "2026-12-07"
@@ -138,7 +138,7 @@
  "17": {
   "source": "instruction/data-collection/data-collection.md",
   "lesson_commit": "7302ddf",
-  "lesson": "ea1131faff1d2d13",
+  "lesson": "b77329dfdfe89f66",
   "page": "05db6424c70f48ee",
   "image": "c86700ae3dd23fc8",
   "recorded": "2026-12-07"
