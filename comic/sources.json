@@ -1,5 +1,5 @@
 {
- "00": {
+ "cover": {
   "source": "README.md",
   "lesson_commit": "ff809ab",
   "lesson": "616355275e4f7cf9",
@@ -7,7 +7,7 @@
   "image": "83cef527602bef7c",
   "recorded": "2026-12-07"
  },
- "01": {
+ "home": {
   "source": "README.md",
   "lesson_commit": "ff809ab",
   "lesson": "616355275e4f7cf9",
@@ -15,7 +15,7 @@
   "image": "06b2381864afe32d",
   "recorded": "2026-12-07"
  },
- "02": {
+ "solution-brainstorming": {
   "source": "instruction/solution-brainstorming/solution-brainstorming.md",
   "lesson_commit": "532a09d",
   "lesson": "028674de10360c40",
@@ -23,7 +23,7 @@
   "image": "0180bff22af70595",
   "recorded": "2026-12-07"
  },
- "03": {
+ "solution-refinement": {
   "source": "instruction/solution-refinement/solution-refinement.md",
   "lesson_commit": "ad48743",
   "lesson": "35690c75a88522bd",
@@ -31,7 +31,7 @@
   "image": "e9b11584e7cb144b",
   "recorded": "2026-12-07"
  },
- "04": {
+ "checkpoints": {
   "source": "instruction/checkpoints/checkpoints.md",
   "lesson_commit": "d8abe45",
   "lesson": "7e98a77227c6d114",
@@ -39,7 +39,7 @@
   "image": "27514696f41687ba",
   "recorded": "2026-12-07"
  },
- "05": {
+ "cohort-repository": {
   "source": "instruction/cohort-repository/cohort-repository.md",
   "lesson_commit": "3414920",
   "lesson": "a15372b522da7bd0",
@@ -47,7 +47,7 @@
   "image": "9c7fbd209a26ec2c",
   "recorded": "2026-12-07"
  },
- "06": {
+ "introduction-to-framing": {
   "source": "instruction/introduction-to-framing/introduction-to-framing.md",
   "lesson_commit": "5cf00a3",
   "lesson": "88038da40637aadb",
@@ -55,7 +55,7 @@
   "image": "68d71657875c0e07",
   "recorded": "2026-12-07"
  },
- "07": {
+ "problem-identification": {
   "source": "instruction/problem-identification/problem-identification.md",
   "lesson_commit": "022519d",
   "lesson": "69b80c12c4b135a1",
@@ -63,7 +63,7 @@
   "image": "036d8b944dfb47c1",
   "recorded": "2026-12-07"
  },
- "08": {
+ "justification-defensibility": {
   "source": "instruction/justification-defensibility/justification-defensibility.md",
   "lesson_commit": "fcc2ed4",
   "lesson": "c72895b2e30ef455",
@@ -71,7 +71,7 @@
   "image": "1b227a5dbb486fdd",
   "recorded": "2026-12-07"
  },
- "09": {
+ "customer-identification": {
   "source": "instruction/customer-identification/customer-identification.md",
   "lesson_commit": "ca488d7",
   "lesson": "fb93ee6b39d01bd3",
@@ -79,7 +79,7 @@
   "image": "1f4bf85e0dece54b",
   "recorded": "2026-12-07"
  },
- "10": {
+ "domain-definition": {
   "source": "instruction/domain-definition/domain-definition.md",
   "lesson_commit": "d5f2f80",
   "lesson": "8c141c2a0d3d3dd8",
@@ -87,7 +87,7 @@
   "image": "1ef204ea12d6d538",
   "recorded": "2026-12-07"
  },
- "11": {
+ "evidence-gathering": {
   "source": "instruction/evidence-gathering/evidence-gathering.md",
   "lesson_commit": "ad48743",
   "lesson": "77e5419808095a4c",
@@ -95,7 +95,7 @@
   "image": "b6629041e45c4674",
   "recorded": "2026-12-07"
  },
- "12": {
+ "elevator-pitch": {
   "source": "instruction/elevator-pitch/elevator-pitch.md",
   "lesson_commit": "7a28022",
   "lesson": "100102c270b7d70d",
@@ -103,7 +103,7 @@
   "image": "bdef39f57657e8b0",
   "recorded": "2026-12-07"
  },
- "13": {
+ "introduction-to-research": {
   "source": "instruction/introduction-to-research/introduction-to-research.md",
   "lesson_commit": "eab5e25",
   "lesson": "513e6d07b70f461b",
@@ -111,7 +111,7 @@
   "image": "57db7329b7b77a47",
   "recorded": "2026-12-07"
  },
- "14": {
+ "previous-solutions": {
   "source": "instruction/previous-solutions/previous-solutions.md",
   "lesson_commit": "f5afc09",
   "lesson": "a0076062d2379104",
@@ -119,7 +119,7 @@
   "image": "1b28704dadeee686",
   "recorded": "2026-12-07"
  },
- "15": {
+ "constraint-identification": {
   "source": "instruction/constraint-identification/constraint-identification.md",
   "lesson_commit": "ad48743",
   "lesson": "3cb174fb71f09ddd",
@@ -127,7 +127,7 @@
   "image": "08abba67e5047888",
   "recorded": "2026-12-07"
  },
- "16": {
+ "data-collection": {
   "source": "instruction/data-collection/data-collection.md",
   "lesson_commit": "7302ddf",
   "lesson": "b77329dfdfe89f66",

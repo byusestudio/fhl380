@@ -1,7 +1,7 @@
-# Page 01 — Home: A Journey of Engineering and Service (image-generation prompt)
+# Home: A Journey of Engineering and Service (image-generation prompt)
 
-Attach as references: `01-Maya.jpg` (Maya's face, hair, and outfit), `01-cast.jpg` (every cast member's face, hair, and outfit), `01-01-home.jpg` (art style, coloring, and cast), and `layouts/01-01-layout.png` (panel layout wireframe).
-Output name: `01-01-home.jpg` (save it with `python3 comic/tools/save.py <download> 01`)
+Attach as references: `maya.jpg` (Maya's face, hair, and outfit), `cast.jpg` (every cast member's face, hair, and outfit), `home.jpg` (art style, coloring, and cast), and `layouts/home.png` (panel layout wireframe).
+Output name: `home.jpg` (save it with `python3 comic/tools/save.py <download> home`)
 Source: `README.md`
 Panels: 7
 
@@ -9,7 +9,7 @@ Panels: 7
 
 Create a single instructional comic book page, landscape 16:9 (1920×1080).
 
-LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/01-01-layout.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. Panel positions:
+LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/home.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. Panel positions:
 - Panel 1: left 0% to 37% of the width, top 0% to 100% of the height (about 37% of the page).
 - Panel 2: left 37% to 67% of the width, top 0% to 38% of the height (about 11% of the page).
 - Panel 3: left 67% to 100% of the width, top 0% to 38% of the height (about 13% of the page).
@@ -25,7 +25,7 @@ Setting: a sunny university campus with a white clock tower, leafy trees with ye
 Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordable shared inventory app that helps rural clinics near the relief camp get food and medical supplies before they run out. When the lesson uses a different example, show it as a CASE STUDY panel: clearly sepia-toned (browns and creams, unlike the full-color story panels) with a small "CASE STUDY" tag on the caption box. Case-study people are not the cast.
 
 Recurring cast (draw each one the same way every time they appear):
-- MAYA (hero, match the attached character reference `01-Maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
+- MAYA (hero, match the attached character reference `maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
 - BEN (mentor): friendly man in his 40s with a short brown beard, tan baseball cap, gray t-shirt, orange safety vest.
 - ROSA (community partner): woman in her 50s with short wavy gray hair, round glasses, gold earrings, mauve blazer over a white top.
 - JAY (teammate): young man with short dark curly hair, round black glasses, orange safety vest.
@@ -33,7 +33,7 @@ Recurring cast (draw each one the same way every time they appear):
 - NURSE GRACE (clinic partner): woman in light blue scrubs with a stethoscope and short natural hair.
 Other students wear orange safety vests. Show diverse ages and backgrounds.
 Unnamed characters (directors, elders, farmers, clinic staff) must look clearly different from every named cast member: different hair, face, clothing, and build.
-Match every named cast member to the attached cast sheet `01-cast.jpg`.
+Match every named cast member to the attached cast sheet `cast.jpg`.
 
 All text must be spelled exactly as written below, in uppercase comic lettering unless shown otherwise. Keep text short and legible. Do not add other words. Do not use real company logos or brand names.
 

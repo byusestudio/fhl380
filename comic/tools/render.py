@@ -1,50 +1,47 @@
-import sys, os, glob, importlib
+import sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
 from story import CANON, BEATS
-# Load every pages_*.py (pages_a: 00–04, pages_b: 05–17, add pages_c.py etc. for new topics).
-for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "pages_*.py"))):
-    importlib.import_module(os.path.basename(f)[:-3])
-from pages_a import P
+from catalog import load
+P, TOPICS = load()   # cover, then course.json order; files are named by slug, never by position
 from boxes import B, describe
 from rows import R, describe_rows
-P.sort(key=lambda p: p["num"])
-nums = [p["num"] for p in P]
-assert len(nums) == len(set(nums)), f"duplicate page numbers: {nums}"
 for p in P:
-    if p['num'] not in B: assert p['layout'], f"page {p['num']} has no wireframe, so it needs layout=\"...\""
-    if p['num'] in R:
-        assert sum(len(ws) for _, ws in R[p['num']]) == len(p['panels']), f"page {p['num']}: rows.py has a different panel count than the page"
-    elif p['num'] not in ('00', '01'):
-        print(f"WARNING: page {p['num']} has no row layout in rows.py")
-    if p['num'] not in BEATS:
-        print(f"WARNING: page {p['num']} has no story beat in story.py")
+    k = p['slug']
+    if p['pos'] is None: print(f"WARNING: {k} is not in course.json (its source {p['source']} is gone); it is left out of the viewer")
+    if k not in B: assert p['layout'], f"{k} has no wireframe, so it needs layout=\"...\""
+    if k in R:
+        assert sum(len(ws) for _, ws in R[k]) == len(p['panels']), f"{k}: rows.py has a different panel count than the page"
+    elif k not in ('cover', 'home'):
+        print(f"WARNING: {k} has no row layout in rows.py")
+    if k not in BEATS:
+        print(f"WARNING: {k} has no story beat in story.py")
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 has_sheet = os.path.exists(os.path.join(out, CAST_SHEET))
 SHEET_REF = f", `{CAST_SHEET}` (every cast member's face, hair, and outfit)" if has_sheet else ""
 SHEET_LINE = f"\nMatch every named cast member to the attached cast sheet `{CAST_SHEET}`." if has_sheet else ""
 
 for p in P:
-    n = len(p["panels"])
-    L = [f"# Page {p['num']} — {p['title']} (image-generation prompt)", "",
-         f"Attach as references: `{MAYA_REF}` (Maya's face, hair, and outfit){SHEET_REF}, `{STYLE_REF}` (art style, coloring, and cast)" + (f", and `layouts/01-{p['num']}-layout.png` (panel layout wireframe)." if p['num'] in B else "."),
-         f"Output name: `01-{p['num']}-{p['slug']}{IMG_EXT}` (save it with `python3 comic/tools/save.py <download> {p['num']}`)",
-         f"Source: `{p['source']}`", f"Panels: {n if p['num']!='00' else 'splash (1)'}", ""]
+    n = len(p["panels"]); k = p['slug']; cover = k == 'cover'
+    L = [f"# {p['title']} (image-generation prompt)", "",
+         f"Attach as references: `{MAYA_REF}` (Maya's face, hair, and outfit){SHEET_REF}, `{STYLE_REF}` (art style, coloring, and cast)" + (f", and `layouts/{layout_name(k)}` (panel layout wireframe)." if k in B else "."),
+         f"Output name: `{image_name(k)}` (save it with `python3 comic/tools/save.py <download> {k}`)",
+         f"Source: `{p['source']}`", f"Panels: {n if not cover else 'splash (1)'}", ""]
     if p["fixes"]:
         L += ["Changes in this revision:"] + [f"- {f}" for f in p["fixes"]] + [""]
     L += ["---", "",
       f"Create a single instructional comic book page, {RATIO}.", "",
-      (f"LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/01-{p['num']}-layout.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. " + ("The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:\n" + describe_rows(R[p['num']]) if p['num'] in R else "Panel positions:\n" + describe(B[p['num']]))) if p['num'] in B else f"Layout: {p['layout']}", "",
+      (f"LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/{layout_name(k)}`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. " + ("The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:\n" + describe_rows(R[k]) if k in R else "Panel positions:\n" + describe(B[k]))) if k in B else f"Layout: {p['layout']}", "",
       STYLE, "",
       "Setting: " + "; and ".join(SETTINGS[s] for s in p["settings"]) + ".", "",
       STORY, "", CAST + SHEET_LINE, "", TEXT, ""]
     for i, pan in enumerate(p["panels"]):
-        L.append((f"**Panel {i+1} — {pan['name']}**" + "") if p['num']!='00' else "**Splash**")
+        L.append(f"**Panel {i+1} — {pan['name']}**" if not cover else "**Splash**")
         if pan["cap"]: L.append(f"Caption: \"{pan['cap']}\"")
         L.append(f"Scene: {pan['scene']}")
         L += pan["lines"]; L.append("")
-    open(os.path.join(out, f"01-{p['num']}-{p['slug']}.prompt.md"), "w").write("\n".join(L).rstrip()+"\n")
-    print(p['num'], n, p['slug'])
+    open(os.path.join(out, prompt_name(k)), "w").write("\n".join(L).rstrip()+"\n")
+    print(k, n)
 
 # cast sheet (character model sheet) prompt
 names = ["MAYA", "BEN", "ROSA", "JAY", "LINA", "NURSE GRACE"]
@@ -64,19 +61,19 @@ print("cast sheet prompt")
 # style guide
 S = ["# SE Studio comic — style guide", "",
  "Generated by `comic/tools/render.py`; do not edit by hand. Every page prompt repeats these rules word for word, so they stay consistent. Change them in `comic/tools/` first, then re-render.", "",
- f"## Format\n\n- Aspect ratio: {RATIO}.\n- Pages have 2–7 panels depending on how much the lesson covers; the cover is a single splash.\n- Layouts are horizontal rows of different heights with sharply different panel widths (`tools/rows.py`), so the comic doesn't feel like a grid.\n- File names: `01-NN-<topic>.jpg`, where NN is the topic's position in `course.json` (Home is 01; 00 is the cover). Each image has a matching `.prompt.md`.",
+ f"## Format\n\n- Aspect ratio: {RATIO}.\n- Pages have 2–7 panels depending on how much the lesson covers; the cover is a single splash.\n- Layouts are horizontal rows of different heights with sharply different panel widths (`tools/rows.py`), so the comic doesn't feel like a grid.\n- File names: `<slug>.jpg`, where the slug is the lesson's folder name (`cover` and `home` for the README pages), with a matching `<slug>.prompt.md` and `layouts/<slug>.png`. Page order comes from `course.json`, never from file names.",
  "", "## Art style\n\n" + STYLE, "", "## Cast\n\n" + CAST.split("\n",1)[1], "",
  "## World\n\n" + "\n".join(f"- **{k}**: {v}" for k,v in SETTINGS.items()), "",
  "## Story\n\n" + STORY, "",
  "## Canon (every page must agree)\n\n" + "\n".join(f"- {c}" for c in CANON), "",
- "## Story so far\n\n" + "\n".join(f"- **{p['num']} {p['title']}**: {BEATS.get(p['num'], '(no beat yet: add one to tools/story.py)')}" for p in P), "",
+ "## Story so far (in course order)\n\n" + "\n".join(f"- **{p['title']}**: {BEATS.get(p['slug'], '(no beat yet: add one to tools/story.py)')}" for p in P if p['pos'] is not None), "",
  "## Text\n\n" + TEXT, "",
- f"## References\n\n- `{MAYA_REF}`: Maya's face, hair, and outfit. Attach to every page.\n- `{CAST_SHEET}`: the cast model sheet (all six named characters). Attach to every page once it exists; its prompt is `cast.prompt.md`.{'' if has_sheet else ' (Not made yet.)'}\n- `{STYLE_REF}`: the approved 16:9 page; use it as the art-style and cast reference for every page.\n- `layouts/01-NN-layout.png`: a wireframe of each page's exact panel boxes. Attach it so the generator copies the uneven panel sizes instead of falling back to an even grid. Panel boxes live in one table, so wireframes and prompts always agree."]
+ f"## References\n\n- `{MAYA_REF}`: Maya's face, hair, and outfit. Attach to every page.\n- `{CAST_SHEET}`: the cast model sheet (all six named characters). Attach to every page once it exists; its prompt is `cast.prompt.md`.{'' if has_sheet else ' (Not made yet.)'}\n- `{STYLE_REF}`: the approved 16:9 page; use it as the art-style and cast reference for every page.\n- `layouts/<slug>.png`: a wireframe of each page's exact panel boxes. Attach it so the generator copies the uneven panel sizes instead of falling back to an even grid. Panel boxes live in one table, so wireframes and prompts always agree."]
 open(os.path.join(out, "STYLE.md"), "w").write("\n".join(S)+"\n")
 
 # flip-through viewer
 import json as _json
-pages_js = _json.dumps([{"num": p["num"], "title": p["title"].split(":")[0] if p["num"] == "01" else p["title"], "src": f"01-{p['num']}-{p['slug']}{IMG_EXT}"} for p in P], ensure_ascii=False, indent=1)
+pages_js = _json.dumps([{"slug": p["slug"], "title": p["title"].split(":")[0] if p["slug"] == "home" else p["title"], "src": image_name(p["slug"])} for p in P if p["pos"] is not None], ensure_ascii=False, indent=1)
 HTML = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -117,7 +114,7 @@ HTML = """<!DOCTYPE html>
 const PAGES = __PAGES__;
 const $ = id => document.getElementById(id);
 let i = 0;
-PAGES.forEach((p, k) => $("jump").add(new Option(p.num + "  " + p.title, k)));
+PAGES.forEach((p, k) => $("jump").add(new Option((k ? k + ". " : "") + p.title, k)));
 function show(k) {
   i = Math.max(0, Math.min(PAGES.length - 1, k));
   const p = PAGES[i];
@@ -126,7 +123,7 @@ function show(k) {
   $("count").textContent = (i + 1) + " / " + PAGES.length;
   $("jump").value = i;
   $("prev").disabled = i === 0; $("next").disabled = i === PAGES.length - 1;
-  history.replaceState(null, "", "#" + p.num);
+  history.replaceState(null, "", "#" + p.slug);
   if (PAGES[i + 1]) new Image().src = PAGES[i + 1].src;  // preload the next page
 }
 $("prev").onclick = $("zprev").onclick = () => show(i - 1);
@@ -142,7 +139,7 @@ document.addEventListener("keydown", e => {
 let x0 = null;
 $("img").addEventListener("touchstart", e => x0 = e.touches[0].clientX, { passive: true });
 $("img").addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
-const start = PAGES.findIndex(p => p.num === location.hash.slice(1));
+const start = PAGES.findIndex(p => p.slug === location.hash.slice(1));
 show(start < 0 ? 0 : start);
 </script>
 </body>

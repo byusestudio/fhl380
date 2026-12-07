@@ -1,6 +1,6 @@
 # Introduction to framing
 
-![Introduction to Framing comic](../../comic/01-06-introduction-to-framing.jpg)
+![Introduction to Framing comic](../../comic/introduction-to-framing.jpg)
 
 In the world of software engineering, there is a powerful temptation to begin every project by discussing technologies. We want to talk about which language to use, which database is most scalable, or which cloud provider offers the best credits. However, in the context of the SE Studio, where we build software for humanitarian purposes, the most critical activity happens before a single line of code is written or an architecture is debated. This activity is framing.
 

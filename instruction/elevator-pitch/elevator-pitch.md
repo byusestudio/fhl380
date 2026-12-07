@@ -1,6 +1,6 @@
 # Elevator pitch
 
-![Elevator Pitch comic](../../comic/01-12-elevator-pitch.jpg)
+![Elevator Pitch comic](../../comic/elevator-pitch.jpg)
 
 ![pitchToJobs.png](pitchToJobs.png)
 

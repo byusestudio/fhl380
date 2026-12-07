@@ -1,6 +1,6 @@
 # Constraint identification
 
-![Constraint Identification comic](../../comic/01-15-constraint-identification.jpg)
+![Constraint Identification comic](../../comic/constraint-identification.jpg)
 
 In the previous topic, we explored the importance of building upon existing work and learning from the successes and failures of those who came before us. However, understanding what *can* be built is only half of the research phase. To build enterprise-quality software, especially for humanitarian purposes, you must also understand what you *cannot* or *should not* do. Constraint identification is the process of mapping the boundaries of your solution space. It ensures that you aren't blinded by technical possibilities while ignoring the legal, ethical, and social realities that will inevitably define your project's success or failure in the real world.
 

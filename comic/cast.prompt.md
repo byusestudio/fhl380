@@ -1,7 +1,7 @@
 # Cast sheet (image-generation prompt)
 
-Attach as references: `01-Maya.jpg` (Maya's face, hair, and outfit) and `01-01-home.jpg` (art style, coloring, and how the cast already looks).
-Output name: `01-cast.jpg` (save it with `python3 comic/tools/save.py <download> cast`)
+Attach as references: `maya.jpg` (Maya's face, hair, and outfit) and `home.jpg` (art style, coloring, and how the cast already looks).
+Output name: `cast.jpg` (save it with `python3 comic/tools/save.py <download> cast`)
 Purpose: a character model sheet attached to every page so the whole cast stays consistent, not just Maya.
 
 ---
@@ -13,7 +13,7 @@ Layout: two rows on a plain warm off-white background, no scenery. Top row (abou
 Art style: match the attached approved page exactly: hand-inked line art with soft watercolor/digital coloring and warm daylight.
 
 Cast, left to right (draw each exactly as described; match Maya to the attached reference and match everyone to how they look in the attached approved page):
-- MAYA (hero, match the attached character reference `01-Maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
+- MAYA (hero, match the attached character reference `maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
 - BEN (mentor): friendly man in his 40s with a short brown beard, tan baseball cap, gray t-shirt, orange safety vest.
 - ROSA (community partner): woman in her 50s with short wavy gray hair, round glasses, gold earrings, mauve blazer over a white top.
 - JAY (teammate): young man with short dark curly hair, round black glasses, orange safety vest.

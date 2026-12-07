@@ -6,7 +6,7 @@ STYLE = ("Art style: hand-inked line art with soft watercolor/digital coloring, 
  "Lay the page out like a real comic book: panel sizes vary dramatically, with one dominant HERO panel for the key moment, small beat panels for reactions and details, and occasional insets, borderless panels, or elements breaking a panel border. Never use an even grid of equal panels. Vary camera distance between panels (close-up, medium, wide).")
 
 CAST = """Recurring cast (draw each one the same way every time they appear):
-- MAYA (hero, match the attached character reference `01-Maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
+- MAYA (hero, match the attached character reference `maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
 - BEN (mentor): friendly man in his 40s with a short brown beard, tan baseball cap, gray t-shirt, orange safety vest.
 - ROSA (community partner): woman in her 50s with short wavy gray hair, round glasses, gold earrings, mauve blazer over a white top.
 - JAY (teammate): young man with short dark curly hair, round black glasses, orange safety vest.
@@ -30,7 +30,10 @@ TEXT = "All text must be spelled exactly as written below, in uppercase comic le
 
 # Page images and references are JPEG (quality 90; save them with tools/save.py). Wireframes stay PNG.
 IMG_EXT = ".jpg"
+def image_name(slug): return slug + IMG_EXT
+def prompt_name(slug): return slug + ".prompt.md"
+def layout_name(slug): return slug + ".png"   # in comic/layouts/
 # Reference images. CAST_SHEET is attached to a page only once the file exists in comic/ (render.py checks).
-MAYA_REF = "01-Maya.jpg"
-CAST_SHEET = "01-cast.jpg"
-STYLE_REF = "01-01-home.jpg"
+MAYA_REF = "maya.jpg"
+CAST_SHEET = "cast.jpg"
+STYLE_REF = "home.jpg"

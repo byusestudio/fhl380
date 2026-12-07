@@ -1,6 +1,6 @@
 # Previous solutions
 
-![Previous Solutions comic](../../comic/01-14-previous-solutions.jpg)
+![Previous Solutions comic](../../comic/previous-solutions.jpg)
 
 In the context of Software Engineering Studio, the goal is not merely to build software, but to build sustainable, enterprise-quality solutions for humanitarian needs. One of the most common pitfalls in software engineering is the "Not Invented Here" (NIH) syndrome—the tendency to reject existing solutions in favor of building something from scratch. This topic focuses on the critical research phase of identifying, evaluating, and documenting previous solutions. By analyzing what has come before, we ensure that our engineering efforts are additive rather than redundant.
 

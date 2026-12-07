@@ -1,7 +1,7 @@
-# Page 09 — Customer Identification (image-generation prompt)
+# Customer Identification (image-generation prompt)
 
-Attach as references: `01-Maya.jpg` (Maya's face, hair, and outfit), `01-cast.jpg` (every cast member's face, hair, and outfit), `01-01-home.jpg` (art style, coloring, and cast), and `layouts/01-09-layout.png` (panel layout wireframe).
-Output name: `01-09-customer-identification.jpg` (save it with `python3 comic/tools/save.py <download> 09`)
+Attach as references: `maya.jpg` (Maya's face, hair, and outfit), `cast.jpg` (every cast member's face, hair, and outfit), `home.jpg` (art style, coloring, and cast), and `layouts/customer-identification.png` (panel layout wireframe).
+Output name: `customer-identification.jpg` (save it with `python3 comic/tools/save.py <download> customer-identification`)
 Source: `instruction/customer-identification/customer-identification.md`
 Panels: 5
 
@@ -9,7 +9,7 @@ Panels: 5
 
 Create a single instructional comic book page, landscape 16:9 (1920×1080).
 
-LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/01-09-layout.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:
+LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/customer-identification.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:
 - Row 1: top 0% to 40% of the height (40% tall), containing panel 1 (60% wide), panel 2 (40% wide), left to right.
 - Row 2: top 40% to 100% of the height (60% tall), containing panel 3 (25% wide), panel 4 (50% wide), panel 5 (25% wide), left to right.
 
@@ -20,7 +20,7 @@ Setting: a humanitarian relief camp: off-white canvas tents, green trees, stacke
 Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordable shared inventory app that helps rural clinics near the relief camp get food and medical supplies before they run out. When the lesson uses a different example, show it as a CASE STUDY panel: clearly sepia-toned (browns and creams, unlike the full-color story panels) with a small "CASE STUDY" tag on the caption box. Case-study people are not the cast.
 
 Recurring cast (draw each one the same way every time they appear):
-- MAYA (hero, match the attached character reference `01-Maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
+- MAYA (hero, match the attached character reference `maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
 - BEN (mentor): friendly man in his 40s with a short brown beard, tan baseball cap, gray t-shirt, orange safety vest.
 - ROSA (community partner): woman in her 50s with short wavy gray hair, round glasses, gold earrings, mauve blazer over a white top.
 - JAY (teammate): young man with short dark curly hair, round black glasses, orange safety vest.
@@ -28,7 +28,7 @@ Recurring cast (draw each one the same way every time they appear):
 - NURSE GRACE (clinic partner): woman in light blue scrubs with a stethoscope and short natural hair.
 Other students wear orange safety vests. Show diverse ages and backgrounds.
 Unnamed characters (directors, elders, farmers, clinic staff) must look clearly different from every named cast member: different hair, face, clothing, and build.
-Match every named cast member to the attached cast sheet `01-cast.jpg`.
+Match every named cast member to the attached cast sheet `cast.jpg`.
 
 All text must be spelled exactly as written below, in uppercase comic lettering unless shown otherwise. Keep text short and legible. Do not add other words. Do not use real company logos or brand names.
 

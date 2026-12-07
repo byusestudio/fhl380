@@ -1,6 +1,6 @@
 # Introduction to research
 
-![Introduction to Research comic](../../comic/01-13-introduction-to-research.jpg)
+![Introduction to Research comic](../../comic/introduction-to-research.jpg)
 
 In the context of the Software Engineering Studio, research is not merely an academic exercise or a precursor to writing code; it is the systematic process of reducing uncertainty. When we embark on a humanitarian project, we often start with a "framing"—a high-level understanding of a need. However, framing is only the beginning. Research is the deep dive into the problem space to understand the nuances of the environment, the history of previous attempts, and the technical and non-technical constraints that will define the success or failure of our intervention.
 

@@ -1,16 +1,18 @@
 P = []
-def page(num, slug, title, source, settings, panels, layout=None, fixes=None):
-    # layout: prose layout, only for pages with no wireframe (the cover). fixes: notes on what a revision changes.
-    P.append(dict(num=num, slug=slug, title=title, source=source, settings=settings, layout=layout, panels=panels, fixes=fixes or []))
+def page(slug, title, source, settings, panels, layout=None, fixes=None):
+    # slug: the lesson's folder name ("cover" and "home" for the README pages); it names every file for the page.
+    # Order comes from course.json (see catalog.py), never from the file. layout: prose layout, only for pages with
+    # no wireframe (the cover). fixes: notes on what a revision changes.
+    P.append(dict(slug=slug, title=title, source=source, settings=settings, layout=layout, panels=panels, fixes=fixes or []))
 def pn(name, cap, scene, *lines): return dict(name=name, cap=cap, scene=scene, lines=list(lines))
 
-page("00","cover","Cover","README.md",["campus"],
+page("cover","Cover","README.md",["campus"],
  [pn("Splash", None,
    "Title lettering \"SE STUDIO\" in big bold navy-and-yellow comic letters, with a cream ribbon banner beneath it reading \"ENGINEERING IN SERVICE\". A small yellow corner box: \"ISSUE #1\". In the sky, a glowing loop of six rounded bubbles connected by blue arrows: \"FRAME\" (stakeholder-map icon), \"RESEARCH\" (magnifying glass), \"DESIGN\" (blueprint), \"BUILD\" (</> code window), \"TEST\" (checklist), \"EVALUATE\" (bar chart with people), with \"THE ENGINEERING CYCLE\" in the center. Maya looks up at it, hopeful, hugging her laptop. Around her on the campus lawn: Ben, Rosa, Jay, Lina, and other students working together at tables. The clock tower stands on the left.",
    "Bottom ribbon banner: \"BUILD WITH COMPETENCE. SERVE WITH COMPASSION.\"")],
  layout="A single full-bleed splash image (no panel grid). Title block across the upper-left, Maya as the large focal figure on the right third, the cycle diagram glowing in the sky behind her.")
 
-page("01","home","Home: A Journey of Engineering and Service","README.md",["campus","camp"],
+page("home","Home: A Journey of Engineering and Service","README.md",["campus","camp"],
  [pn("Welcome","1. WELCOME TO SE STUDIO: A MULTI-SEMESTER PROGRAM WHERE YOU BUILD SOFTWARE THAT SERVES PEOPLE.",
    "Wide shot. A winding path leaves the campus with signposts \"SEMESTER 1\", \"SEMESTER 2\", \"SEMESTER 3\", \"SEMESTER 4+\", ending at a sign \"COMMUNITY PARTNER\" where Rosa waves. Maya, Jay, Lina and Ben start down the path.",
    "Ben's balloon: \"LEARN BY DESIGNING, BUILDING, DEPLOYING, AND MANAGING REAL SOFTWARE.\""),
@@ -31,7 +33,7 @@ page("01","home","Home: A Journey of Engineering and Service","README.md",["camp
    "Maya looks out at the camp at sunset, laptop under her arm, with a gentle smile.",
    "Bottom banner: \"BUILD WITH COMPETENCE. SERVE WITH COMPASSION.\"")])
 
-page("02","solution-brainstorming","Solution Brainstorming","instruction/solution-brainstorming/solution-brainstorming.md",["camp","clinic"],
+page("solution-brainstorming","Solution Brainstorming","instruction/solution-brainstorming/solution-brainstorming.md",["camp","clinic"],
  [pn("Ideas","1. WHICH HUMANITARIAN PROJECT IS WORTH BUILDING TOGETHER?",
    "The team in front of a whiteboard titled \"PROJECT IDEAS\" with sticky notes: \"DISASTER ALERTS\", \"MOBILE CLINIC\", \"FOOD PANTRY NETWORK\", \"CLINIC SUPPLY NETWORK\", \"VOLUNTEER COORDINATION\". Maya thinks, chin on hand.",
    "Maya's balloon: \"WHICH IDEA WILL LAST?\""),
@@ -49,7 +51,7 @@ page("02","solution-brainstorming","Solution Brainstorming","instruction/solutio
    "Nurse Grace at the clinic with a tablet; a big green button \"DEPLOY (ONE-SCRIPT SETUP)\" and a small arrow card \"RUN ONE SCRIPT → APP READY\".",
    "Nurse Grace's balloon: \"EASY TO SET UP, AND IT TRACKS OUR SUPPLIES!\"")])
 
-page("03","solution-refinement","Refinement Process","instruction/solution-refinement/solution-refinement.md",["camp"],
+page("solution-refinement","Refinement Process","instruction/solution-refinement/solution-refinement.md",["camp"],
  [pn("Working blocks","1. EACH TEAM FRAMES A PROBLEM, THEN REFINES IT THROUGH FIVE 2–3 WEEK WORKING BLOCKS.",
    "Wide banner. Small teams of 2–3 hold posters: \"CLINIC SUPPLY NETWORK\", \"FOOD PANTRY NETWORK\", \"CONNECTING FAMILIES\", \"DIGITAL LITERACY\". A path of five stepping-stone cards climbs to the right: \"1 FRAME\" (target), \"2 RESEARCH\" (magnifying glass), \"3 DESIGN\" (blueprint), \"4 VALIDATE\" (shield check), \"5 FINALIZE\" (flag). Maya walks the path carrying a document that grows from a thin sheet into a thick binder. A sign: \"BROAD → DETAILED\"."),
   pn("Merge","2. TEAMS WITH RELATED IDEAS MERGE INSTEAD OF COMPETING.",
@@ -65,7 +67,7 @@ page("03","solution-refinement","Refinement Process","instruction/solution-refin
    "A tiny faded inset of chefs bumping around one pot with a red X. Main: the cohort working smoothly; a laptop shows a board \"TO DO / DOING / DONE\".",
    "Maya's balloon: \"FROM MANY IDEAS TO ONE MISSION!\"")])
 
-page("04","checkpoints","Checkpoints","instruction/checkpoints/checkpoints.md",["camp","clinic"],
+page("checkpoints","Checkpoints","instruction/checkpoints/checkpoints.md",["camp","clinic"],
  [pn("Three checkpoints","1. THREE MAJOR CHECKPOINTS TAKE A PROJECT FROM IDEA TO PRODUCTION.",
    "Wide timeline across a hillside: \"1 SOLUTION DEFINITION\" (proposal with lightbulb), \"2 MVP DEPLOYMENT\" (laptop with </>), \"3 ENTERPRISE DEPLOYMENT\" (server with check). Maya strides along it.",
    "Maya's balloon: \"WE PROVE IT'S READY AT EVERY STAGE.\""),

@@ -1,6 +1,6 @@
 from pages_a import page, pn, P
 
-page("05","cohort-repository","SE Studio Repositories","instruction/cohort-repository/cohort-repository.md",["camp"],
+page("cohort-repository","SE Studio Repositories","instruction/cohort-repository/cohort-repository.md",["camp"],
  [pn("Two repositories","1. SE STUDIO RUNS ON TWO REPOSITORIES.",
    "Tall panel. Maya stands between two large glowing folders. Top folder \"COHORT REPOSITORY\" with a folder tree: \"README.md\", \"teams/\" → \"blue/\" → \"frame\", \"research\", \"design\", \"validate\", \"final\", plus \"members/\" and \"resources/\". Bottom folder \"SOLUTION REPOSITORY\" with drawers: \"SOURCE CODE\", \"CI/CD WORKFLOWS\", \"INSTALL & DEPLOY SCRIPTS\", \"DOCS & MARKETING\".",
    "Maya's balloon: \"ONE TRACKS HOW WE GET THERE. ONE IS WHAT WE SHIP.\""),
@@ -11,7 +11,7 @@ page("05","cohort-repository","SE Studio Repositories","instruction/cohort-repos
    "A tiny faded inset: Jay shrugging at a laptop, \"WORKS ON MY MACHINE?\", red X. Main: Maya presses a green \"DEPLOY\" button and the Clinic Supply App appears on three screens: \"DEV\", \"STAGING\", \"PRODUCTION\", each with a check.",
    "Maya's balloon: \"SAME CODE. SAME SCRIPTS. EVERY ENVIRONMENT.\"")])
 
-page("06","introduction-to-framing","Introduction to Framing","instruction/introduction-to-framing/introduction-to-framing.md",["camp","clinic"],
+page("introduction-to-framing","Introduction to Framing","instruction/introduction-to-framing/introduction-to-framing.md",["camp","clinic"],
  [pn("Frame first","1. BEFORE ANY CODE, WE FRAME THE PROBLEM.",
    "Wide shot. Jay and Lina crowd a whiteboard scribbled with \"NoSQL?\", \"REACT?\", \"CLOUD?\". Maya holds up an empty wooden picture frame so Nurse Grace, working at the clinic, appears inside it. A small two-part card in the corner: \"TODAY\" (stressed, stacks of paper) → bridge \"THE GAP WE FRAME\" → \"BETTER TOMORROW\" (calm, organized).",
    "Maya's balloon: \"WAIT. WHAT PROBLEM ARE WE SOLVING?\""),
@@ -24,7 +24,7 @@ page("06","introduction-to-framing","Introduction to Framing","instruction/intro
    "CASE STUDY. A farmer holds a phone with a loading spinner. A short ladder of \"WHY?\" signs leads down to \"REAL PROBLEM: CAN'T CHECK CROP PRICES BEFORE MARKET CLOSES\".",
    "Farmer's balloon: \"THE WEBSITE IS SLOW.\"")])
 
-page("07","problem-identification","Problem Identification","instruction/problem-identification/problem-identification.md",["clinic"],
+page("problem-identification","Problem Identification","instruction/problem-identification/problem-identification.md",["clinic"],
  [pn("Five whys","1. ASK \"WHY?\" FIVE TIMES TO FIND THE ROOT.",
    "Tall panel. A staircase descending into the ground. Top: \"CLINIC IS LOSING PATIENT RECORDS\". Steps, each starting with \"WHY?\": \"FILES MISFILED OR DAMAGED\", \"NO STANDARD FILING\", \"STAFF OVERWHELMED\", \"SAME DATA ON 3 GOVERNMENT FORMS\". Bottom, glowing: \"ROOT CAUSE: REPORTING IGNORES RURAL REALITIES\". Maya walks down with a lantern."),
   pn("Wrong problem","2. SOLVING THE WRONG PROBLEM WASTES SCARCE RESOURCES.",
@@ -39,7 +39,7 @@ page("07","problem-identification","Problem Identification","instruction/problem
    "CASE STUDY. Crossed-out card \"KIDS' LITERACY APP\" (red X) beside a glowing card \"TEACHER SUPPORT & SYNC TOOL\" (check). A village teacher smiles at a phone linked to a \"CENTRAL OFFICE\".",
    "Teacher's balloon: \"FINALLY, SOMEONE TO TELL ME I'M ON TRACK!\"")])
 
-page("08","justification-defensibility","Justification & Defensibility","instruction/justification-defensibility/justification-defensibility.md",["camp"],
+page("justification-defensibility","Justification & Defensibility","instruction/justification-defensibility/justification-defensibility.md",["camp"],
  [pn("Limited resources","1. A REAL PROBLEM ISN'T ENOUGH. CHOOSE THE BEST USE OF LIMITED RESOURCES.",
    "A board full of idea cards. A table with three small piles: \"DEV HOURS\", \"BUDGET\", \"PARTNER TIME\". Maya studies the board.",
    "Maya's balloon: \"WHICH ONE MATTERS MOST?\""),
@@ -56,7 +56,7 @@ page("08","justification-defensibility","Justification & Defensibility","instruc
    "A camp coordinator with chat bubbles and a paper ledger: \"TODAY: 20% SPOILAGE\". Arrow to a phone with an offline app: \"SPOILAGE CUT IN HALF • SAVES $40,000/YEAR\".",
    "Maya's balloon: \"NOW THAT'S DEFENSIBLE.\"")])
 
-page("09","customer-identification","Customer Identification","instruction/customer-identification/customer-identification.md",["camp","village"],
+page("customer-identification","Customer Identification","instruction/customer-identification/customer-identification.md",["camp","village"],
  [pn("Narrow it","1. \"HUNGRY PEOPLE\" IS NOT A CUSTOMER.",
    "A funnel: \"EVERYONE\" → \"HUNGRY PEOPLE\" → one highlighted person \"PRIMARY CUSTOMER\". Banner: \"SOLVE 100% FOR A FEW, NOT 10% FOR EVERYONE.\"",
    "Maya's balloon: \"WHO FEELS THE PROBLEM MOST?\""),
@@ -71,7 +71,7 @@ page("09","customer-identification","Customer Identification","instruction/custo
    "The team at a board: \"OFFLINE-FIRST\" (check), \"SMS UPDATES\" (check), \"HEAVY WEB APP\" (red X). Small inset: Samuel smiling at an SMS: \"REPAIR CREW ARRIVES TOMORROW\".",
    "Maya's balloon: \"WOULD SAMUEL UNDERSTAND THIS BUTTON?\"")])
 
-page("10","domain-definition","Domain Definition","instruction/domain-definition/domain-definition.md",["camp"],
+page("domain-definition","Domain Definition","instruction/domain-definition/domain-definition.md",["camp"],
  [pn("Map the world","1. BEFORE CODE, MAP THE WORLD YOUR SOFTWARE LIVES IN.",
    "Maya unrolls a big hand-drawn map labeled \"OUR DOMAIN\" across a camp table. Rosa and a supply manager lean in. A \"PROJECT GLOSSARY\" card is pinned beside it: \"CLINIC\", \"BATCH\", \"DISTRIBUTION\".",
    "Maya's balloon: \"LET'S AGREE ON WHAT EVERY WORD MEANS.\""),
@@ -83,7 +83,7 @@ page("10","domain-definition","Domain Definition","instruction/domain-definition
    "A fence labeled \"BOUNDED CONTEXT\" around core boxes; an \"HR MODULE\" box outside with a red X. A \"NOTIFICATION\" box plugs into \"SMS\", \"EMAIL\", \"PUSH\". Sign: \"AS-IS → TO-BE\".",
    "Jay's balloon: \"ADD THE REST LATER.\"")])
 
-page("11","evidence-gathering","Evidence Gathering","instruction/evidence-gathering/evidence-gathering.md",["clinic","camp"],
+page("evidence-gathering","Evidence Gathering","instruction/evidence-gathering/evidence-gathering.md",["clinic","camp"],
  [pn("Why and how many","1. TURN A HUNCH INTO EVIDENCE: QUALITATIVE TELLS US WHY, QUANTITATIVE TELLS US HOW MANY.",
    "Tall panel. Top: Nurse Grace tells Maya a story. Bottom: a bar chart card \"RECORDS LOST PER MONTH\" and a survey card \"n = 50\".",
    "Nurse Grace's balloon: \"LAST WEEK WE LOST A PATIENT'S FILE AGAIN.\""),
@@ -98,7 +98,7 @@ page("11","evidence-gathering","Evidence Gathering","instruction/evidence-gather
    "CASE STUDY. A field worker carries paper folders between tents. Cards: \"3 INTERVIEWS: PROGRESS LOST BETWEEN CAMPS\" + \"SURVEY OF 25: 72% LOSE A REPORT MONTHLY\" → \"JUSTIFIED FRAME\".",
    "Maya's balloon: \"STORIES PLUS NUMBERS MAKE A DEFENSIBLE CASE.\"")])
 
-page("12","elevator-pitch","Elevator Pitch","instruction/elevator-pitch/elevator-pitch.md",["office","clinic"],
+page("elevator-pitch","Elevator Pitch","instruction/elevator-pitch/elevator-pitch.md",["office","clinic"],
  [pn("The elevator","1. YOU HAVE 30–60 SECONDS TO WIN SUPPORT.",
    "Maya and an NGO director (an older man with silver hair, a short white beard, glasses, a gray suit and a red tie; clearly not Ben or Rosa) in a glass elevator. The floor buttons are four glowing cards: \"1 PROBLEM\", \"2 SOLUTION\", \"3 VALUE\", \"4 ASK\". A timer card: \"0:60\". Through the glass, a memory bubble of the clinic's empty medicine shelf.",
    "Maya's balloon: \"RURAL CLINICS RUN OUT OF MEDICINE. WE BUILT A SIMPLE APP THAT WARNS THEM BEFORE IT HAPPENS.\""),
@@ -109,7 +109,7 @@ page("12","elevator-pitch","Elevator Pitch","instruction/elevator-pitch/elevator
    "The elevator doors open. The director smiles and checks his calendar.",
    "Maya's balloon: \"DO YOU HAVE FIFTEEN MINUTES NEXT TUESDAY?\"", "Director's balloon: \"LET'S MEET.\"")])
 
-page("13","introduction-to-research","Introduction to Research","instruction/introduction-to-research/introduction-to-research.md",["camp","clinic"],
+page("introduction-to-research","Introduction to Research","instruction/introduction-to-research/introduction-to-research.md",["camp","clinic"],
  [pn("Reduce uncertainty","1. RESEARCH REDUCES UNCERTAINTY BEFORE WE BUILD.",
    "Maya holds a lantern over a foggy map on a camp table; parts are clear, parts still in fog.",
    "Maya's balloon: \"WHAT DON'T WE KNOW YET?\""),
@@ -126,7 +126,7 @@ page("13","introduction-to-research","Introduction to Research","instruction/int
    "CASE STUDY. A generic ride-share car with a map-pin icon is stopped by a crowd with protest signs and a giant gavel labeled \"REGULATION\". Cards: \"PRIVACY LAWS\", \"CULTURE\", \"WHO MAINTAINS IT?\"",
    "Ben's balloon: \"GREAT CODE ISN'T ENOUGH.\"")])
 
-page("14","previous-solutions","Previous Solutions","instruction/previous-solutions/previous-solutions.md",["camp","clinic"],
+page("previous-solutions","Previous Solutions","instruction/previous-solutions/previous-solutions.md",["camp","clinic"],
  [pn("Solved before?","1. HAS THIS BEEN SOLVED BEFORE?",
    "Maya blows dust off a records-tent drawer labeled \"PREVIOUS SOLUTIONS\". Behind her, Jay waves a banner \"BUILD IT ALL FROM SCRATCH!\" stamped in red \"NOT INVENTED HERE\". A shelf of tested parts with checks: \"ENCRYPTION LIBRARY\", \"DATA CLEANUP SCRIPT\".",
    "Maya's balloon: \"LET'S SEE WHAT OTHERS LEARNED FIRST.\""),
@@ -138,7 +138,7 @@ page("14","previous-solutions","Previous Solutions","instruction/previous-soluti
    "An old note card with a red warning: \"PouchDB: MEMORY LEAKS ON LOW-END PHONES\" → green card \"NEW CHOICE: SQLite + CUSTOM SYNC\". Nurse Grace uses an inexpensive phone smoothly. A folder card: \"research/previous_solutions/\" → \"internal/\", \"external/\", \"obsolete/\".",
    "Maya's balloon: \"THE BEST CODE IS CODE WE DIDN'T HAVE TO WRITE.\"")])
 
-page("15","constraint-identification","Constraint Identification","instruction/constraint-identification/constraint-identification.md",["clinic"],
+page("constraint-identification","Constraint Identification","instruction/constraint-identification/constraint-identification.md",["clinic"],
  [pn("Real conditions","1. A SOLUTION MUST FIT THE WORLD IT ENTERS.",
    "Maya sketches the Clinic Supply App in a notebook, then looks up at an old phone showing \"NO SIGNAL\" and \"LOW MEMORY\".",
    "Maya's balloon: \"WAIT. WE HAVE TO WORK WITH REAL CONDITIONS.\""),
@@ -159,7 +159,7 @@ page("15","constraint-identification","Constraint Identification","instruction/c
    "A sign \"FEASIBLE?\" splits to \"YES: PILOT AT 1–2 CLINICS\" and \"NO: PIVOT EARLY\". Nurse Grace records a delivery on her phone; a small card \"SENDS WHEN SIGNAL RETURNS\".",
    "Maya's balloon: \"FINDING A DEAL-BREAKER EARLY IS PROGRESS.\"")])
 
-page("16","data-collection","Data Collection","instruction/data-collection/data-collection.md",["camp","clinic"],
+page("data-collection","Data Collection","instruction/data-collection/data-collection.md",["camp","clinic"],
  [pn("Storm","1. AFTER A STORM, THE TEAM RACES TO SUPPLY THE CLINICS.",
    "Ben and Lina hand Maya a paper delivery log, a supply spreadsheet printout, and a warehouse sensor readout.",
    "Maya's balloon: \"WHERE DOES EACH FACT BEGIN?\""),

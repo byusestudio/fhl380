@@ -1,6 +1,6 @@
 # SE Studio Repositories
 
-![SE Studio Repositories comic](../../comic/01-05-cohort-repository.jpg)
+![SE Studio Repositories comic](../../comic/cohort-repository.jpg)
 
 SE Studio has two primary repositories, the **Cohort Repository**, and the **Solution Repository**. The Cohort repository tracks solution discovery, ideation, project deadlines and issues. The Solution Repository is, or produces, the production artifact used by customers.
 

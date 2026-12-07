@@ -1,6 +1,6 @@
 # Problem identification
 
-![Problem Identification comic](../../comic/01-07-problem-identification.jpg)
+![Problem Identification comic](../../comic/problem-identification.jpg)
 
 Before a single line of code is written or a database schema is designed, the most critical task of a software engineer is to understand the "why." In the context of the SE Studio, where we aim to address humanitarian and societal challenges, this stage is not merely a formality—it is the foundation of ethical and impactful engineering. Problem identification is the process of stripping away assumptions to reveal the core friction in a system, ensuring that the software we build serves a genuine human need rather than just satisfying a technical curiosity.
 

@@ -1,6 +1,6 @@
 # Checkpoints
 
-![Checkpoints comic](../../comic/01-04-checkpoints.jpg)
+![Checkpoints comic](../../comic/checkpoints.jpg)
 
 The SE Studio Sequence is organized into three distinct milestones designed to guide a project from conceptualization to full-scale production. These checkpoints ensure that technical and business requirements are validated at each stage, providing a structured framework for managing risk and ensuring high-quality delivery throughout the development lifecycle.
 

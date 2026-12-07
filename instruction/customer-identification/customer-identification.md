@@ -1,6 +1,6 @@
 # Customer identification
 
-![Customer Identification comic](../../comic/01-09-customer-identification.jpg)
+![Customer Identification comic](../../comic/customer-identification.jpg)
 
 Once you have identified a justifiable and defensible problem to solve within the SE Studio, your next imperative is to create a detailed profile of who the customer is. In the context of humanitarian software engineering, the "customer" is rarely a monolithic entity. It is a complex ecosystem of populations, organizations, and stakeholders. Failing to precisely identify these groups leads to "feature creep," wasted resources, and software that—while technically functional—fails to achieve its intended social impact.
 
