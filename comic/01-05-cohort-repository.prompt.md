@@ -1,7 +1,7 @@
 # Page 05 — SE Studio Repositories (image-generation prompt)
 
-Attach as references: `01-Maya.png` (Maya's face, hair, and outfit), `01-01-home.png` (art style, coloring, and cast), and `layouts/01-05-layout.png` (panel layout wireframe).
-Output name: `01-05-cohort-repository.png`
+Attach as references: `01-Maya.jpg` (Maya's face, hair, and outfit), `01-cast.jpg` (every cast member's face, hair, and outfit), `01-01-home.jpg` (art style, coloring, and cast), and `layouts/01-05-layout.png` (panel layout wireframe).
+Output name: `01-05-cohort-repository.jpg` (save it with `python3 comic/tools/save.py <download> 05`)
 Source: `instruction/cohort-repository/cohort-repository.md`
 Panels: 3
 
@@ -17,16 +17,18 @@ Art style: hand-inked line art with soft watercolor/digital coloring, warm dayli
 
 Setting: a humanitarian relief camp: off-white canvas tents, green trees, stacked supply crates, and wooden worktables.
 
-Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordable shared inventory app that helps rural clinics near the relief camp get food and medical supplies before they run out. When the lesson uses a different example, show it as a CASE STUDY panel: slightly muted, sepia-tinted colors and a small "CASE STUDY" tag on the caption box.
+Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordable shared inventory app that helps rural clinics near the relief camp get food and medical supplies before they run out. When the lesson uses a different example, show it as a CASE STUDY panel: clearly sepia-toned (browns and creams, unlike the full-color story panels) with a small "CASE STUDY" tag on the caption box. Case-study people are not the cast.
 
 Recurring cast (draw each one the same way every time they appear):
-- MAYA (hero, match the attached character reference `01-Maya.png`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
+- MAYA (hero, match the attached character reference `01-Maya.jpg`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
 - BEN (mentor): friendly man in his 40s with a short brown beard, tan baseball cap, gray t-shirt, orange safety vest.
 - ROSA (community partner): woman in her 50s with short wavy gray hair, round glasses, gold earrings, mauve blazer over a white top.
 - JAY (teammate): young man with short dark curly hair, round black glasses, orange safety vest.
 - LINA (teammate): young woman with long straight dark hair in a ponytail, orange safety vest.
 - NURSE GRACE (clinic partner): woman in light blue scrubs with a stethoscope and short natural hair.
 Other students wear orange safety vests. Show diverse ages and backgrounds.
+Unnamed characters (directors, elders, farmers, clinic staff) must look clearly different from every named cast member: different hair, face, clothing, and build.
+Match every named cast member to the attached cast sheet `01-cast.jpg`.
 
 All text must be spelled exactly as written below, in uppercase comic lettering unless shown otherwise. Keep text short and legible. Do not add other words. Do not use real company logos or brand names.
 

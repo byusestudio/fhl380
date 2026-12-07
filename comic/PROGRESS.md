@@ -21,3 +21,9 @@ Generator: ChatGPT (chatgpt.com), one new chat per page. Checks: 16:9 | layout |
 | 15 previous solutions | 1 | pass (1672×941) | pass (rows ≈57/43; 62/38, 38/62) | pass, except letter case | pass | pass | Mixed-case text came out in uppercase: "PouchDB" → "POUCHDB", "SQLite" → "SQLITE", and the folder path is in capitals. Spelling is otherwise exact. |
 | 16 constraint identification | 1 | pass (1672×941) | pass (rows ≈37/26/37; 61/39, 100, 29/31/39) | pass | pass | pass | Maya's notebook sketch is labeled "CLINIC SUPPLY APP", which matches the scene description. |
 | 17 data collection | 1 | pass (1672×941) | pass (rows ≈34/40/27; 26/42/32, 42/28/30, 100) | pass, except letter case | pass | pass | The math is correct (22 LB × 0.4536 ≈ 10.0 KG; 10.0 + 10.0 = 20.0 KG). Mixed-case text came out in uppercase ("kg" → "KG", "Date_Delivered" → "DATE_DELIVERED"). The three handouts in panel 1 got labels ("DELIVERY LOG", etc.). |
+
+## Cast sheet
+
+| File | Attempts | 16:9 | Text | Cast | Notes |
+|---|---|---|---|---|---|
+| 01-cast.jpg | 2 | pass (1671×941) | pass (six names only) | pass | Attempt 1 gave Rosa shoulder-length hair; the correction made it short. In the close-up, Maya's bun sits high at the back from the three-quarter view; her full-body figure matches `01-Maya.png`. Waiting for approval. |

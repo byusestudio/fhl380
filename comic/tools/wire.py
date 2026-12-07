@@ -1,11 +1,18 @@
+# Usage: python3 comic/tools/wire.py comic/layouts [NN ...]
+# With page numbers, writes only those wireframes (so other pages' PNGs stay byte-identical).
 import sys,os; sys.path.insert(0,os.path.dirname(__file__))
 from boxes import B
 from PIL import Image, ImageDraw, ImageFont
 out=sys.argv[1]; os.makedirs(out,exist_ok=True)
+only=set(sys.argv[2:])
 W,H=1920,1080; g=14
-try: F=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",90)
-except: F=ImageFont.load_default()
+F=None
+for path in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"):
+    try: F=ImageFont.truetype(path,90); break
+    except OSError: pass
+F=F or ImageFont.load_default()
 for num,boxes in B.items():
+    if only and num not in only: continue
     im=Image.new("RGB",(W,H),"white"); d=ImageDraw.Draw(im)
     order=sorted(range(len(boxes)),key=lambda i:(len(boxes[i])>4 and boxes[i][4]=='circle'))
     for i in order:
@@ -20,4 +27,4 @@ for num,boxes in B.items():
             d.rectangle([x0,y0,x1,y1],fill=(225,225,225),outline="black",width=10)
         d.text(((x0+x1)/2,(y0+y1)/2),str(i+1),fill=(90,90,90),font=F,anchor="mm")
     im.save(os.path.join(out,f"01-{num}-layout.png"))
-print("ok",len(B))
+    print("wrote", num)

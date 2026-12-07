@@ -1,7 +1,6 @@
 from pages_a import page, pn, P
 
 page("05","cohort-repository","SE Studio Repositories","instruction/cohort-repository/cohort-repository.md",["camp"],
- "Three panels. One tall panel on the left (about 40% of the width) and two stacked panels on the right.",
  [pn("Two repositories","1. SE STUDIO RUNS ON TWO REPOSITORIES.",
    "Tall panel. Maya stands between two large glowing folders. Top folder \"COHORT REPOSITORY\" with a folder tree: \"README.md\", \"teams/\" → \"blue/\" → \"frame\", \"research\", \"design\", \"validate\", \"final\", plus \"members/\" and \"resources/\". Bottom folder \"SOLUTION REPOSITORY\" with drawers: \"SOURCE CODE\", \"CI/CD WORKFLOWS\", \"INSTALL & DEPLOY SCRIPTS\", \"DOCS & MARKETING\".",
    "Maya's balloon: \"ONE TRACKS HOW WE GET THERE. ONE IS WHAT WE SHIP.\""),
@@ -13,7 +12,6 @@ page("05","cohort-repository","SE Studio Repositories","instruction/cohort-repos
    "Maya's balloon: \"SAME CODE. SAME SCRIPTS. EVERY ENVIRONMENT.\"")])
 
 page("06","introduction-to-framing","Introduction to Framing","instruction/introduction-to-framing/introduction-to-framing.md",["camp","clinic"],
- "Four panels. A wide panel across the top half; the bottom half has three panels of different widths (narrow, wide, narrow).",
  [pn("Frame first","1. BEFORE ANY CODE, WE FRAME THE PROBLEM.",
    "Wide shot. Jay and Lina crowd a whiteboard scribbled with \"NoSQL?\", \"REACT?\", \"CLOUD?\". Maya holds up an empty wooden picture frame so Nurse Grace, working at the clinic, appears inside it. A small two-part card in the corner: \"TODAY\" (stressed, stacks of paper) → bridge \"THE GAP WE FRAME\" → \"BETTER TOMORROW\" (calm, organized).",
    "Maya's balloon: \"WAIT. WHAT PROBLEM ARE WE SOLVING?\""),
@@ -27,7 +25,6 @@ page("06","introduction-to-framing","Introduction to Framing","instruction/intro
    "Farmer's balloon: \"THE WEBSITE IS SLOW.\"")])
 
 page("07","problem-identification","Problem Identification","instruction/problem-identification/problem-identification.md",["clinic"],
- "Five panels. A tall panel on the far left spanning the full height (the five-whys staircase). To its right, a 2×2 arrangement where the top-left and bottom-right panels are wider than their neighbors.",
  [pn("Five whys","1. ASK \"WHY?\" FIVE TIMES TO FIND THE ROOT.",
    "Tall panel. A staircase descending into the ground. Top: \"CLINIC IS LOSING PATIENT RECORDS\". Steps, each starting with \"WHY?\": \"FILES MISFILED OR DAMAGED\", \"NO STANDARD FILING\", \"STAFF OVERWHELMED\", \"SAME DATA ON 3 GOVERNMENT FORMS\". Bottom, glowing: \"ROOT CAUSE: REPORTING IGNORES RURAL REALITIES\". Maya walks down with a lantern."),
   pn("Wrong problem","2. SOLVING THE WRONG PROBLEM WASTES SCARCE RESOURCES.",
@@ -40,11 +37,9 @@ page("07","problem-identification","Problem Identification","instruction/problem
    "Template card: \"[WHO] IS EXPERIENCING [PAIN] BECAUSE OF [ROOT CAUSE], RESULTING IN [IMPACT].\" Lina fills one in on a clipboard."),
   pn("Right problem","5. THE RIGHT PROBLEM CHANGES THE SOLUTION.",
    "CASE STUDY. Crossed-out card \"KIDS' LITERACY APP\" (red X) beside a glowing card \"TEACHER SUPPORT & SYNC TOOL\" (check). A village teacher smiles at a phone linked to a \"CENTRAL OFFICE\".",
-   "Teacher's balloon: \"FINALLY, SOMEONE TO TELL ME I'M ON TRACK!\"")],
- fixes=["The lesson's 5 Whys list starts numbering at 2; the comic shows all five steps correctly."])
+   "Teacher's balloon: \"FINALLY, SOMEONE TO TELL ME I'M ON TRACK!\"")])
 
 page("08","justification-defensibility","Justification & Defensibility","instruction/justification-defensibility/justification-defensibility.md",["camp"],
- "Six panels. Top row: two panels, the left one wide. Middle: one wide horizontal strip across the full width (the equation). Bottom row: three panels of equal width.",
  [pn("Limited resources","1. A REAL PROBLEM ISN'T ENOUGH. CHOOSE THE BEST USE OF LIMITED RESOURCES.",
    "A board full of idea cards. A table with three small piles: \"DEV HOURS\", \"BUDGET\", \"PARTNER TIME\". Maya studies the board.",
    "Maya's balloon: \"WHICH ONE MATTERS MOST?\""),
@@ -62,7 +57,6 @@ page("08","justification-defensibility","Justification & Defensibility","instruc
    "Maya's balloon: \"NOW THAT'S DEFENSIBLE.\"")])
 
 page("09","customer-identification","Customer Identification","instruction/customer-identification/customer-identification.md",["camp","village"],
- "Five panels. Upper area: on the left half, a wide panel on top with two side-by-side panels below it; on the right half, one large tall panel (the persona, panel 4). Bottom: a wide strip across the full width (panel 5).",
  [pn("Narrow it","1. \"HUNGRY PEOPLE\" IS NOT A CUSTOMER.",
    "A funnel: \"EVERYONE\" → \"HUNGRY PEOPLE\" → one highlighted person \"PRIMARY CUSTOMER\". Banner: \"SOLVE 100% FOR A FEW, NOT 10% FOR EVERYONE.\"",
    "Maya's balloon: \"WHO FEELS THE PROBLEM MOST?\""),
@@ -78,7 +72,6 @@ page("09","customer-identification","Customer Identification","instruction/custo
    "Maya's balloon: \"WOULD SAMUEL UNDERSTAND THIS BUTTON?\"")])
 
 page("10","domain-definition","Domain Definition","instruction/domain-definition/domain-definition.md",["camp"],
- "Four panels. A wide panel across the top; below it, three panels where the middle one is a circle-shaped inset overlapping its neighbors.",
  [pn("Map the world","1. BEFORE CODE, MAP THE WORLD YOUR SOFTWARE LIVES IN.",
    "Maya unrolls a big hand-drawn map labeled \"OUR DOMAIN\" across a camp table. Rosa and a supply manager lean in. A \"PROJECT GLOSSARY\" card is pinned beside it: \"CLINIC\", \"BATCH\", \"DISTRIBUTION\".",
    "Maya's balloon: \"LET'S AGREE ON WHAT EVERY WORD MEANS.\""),
@@ -91,7 +84,6 @@ page("10","domain-definition","Domain Definition","instruction/domain-definition
    "Jay's balloon: \"ADD THE REST LATER.\"")])
 
 page("11","evidence-gathering","Evidence Gathering","instruction/evidence-gathering/evidence-gathering.md",["clinic","camp"],
- "Five panels. Left half: one tall panel. Right half: a wide panel on top, then two panels side by side, then a wide panel on the bottom.",
  [pn("Why and how many","1. TURN A HUNCH INTO EVIDENCE: QUALITATIVE TELLS US WHY, QUANTITATIVE TELLS US HOW MANY.",
    "Tall panel. Top: Nurse Grace tells Maya a story. Bottom: a bar chart card \"RECORDS LOST PER MONTH\" and a survey card \"n = 50\".",
    "Nurse Grace's balloon: \"LAST WEEK WE LOST A PATIENT'S FILE AGAIN.\""),
@@ -107,19 +99,17 @@ page("11","evidence-gathering","Evidence Gathering","instruction/evidence-gather
    "Maya's balloon: \"STORIES PLUS NUMBERS MAKE A DEFENSIBLE CASE.\"")])
 
 page("12","elevator-pitch","Elevator Pitch","instruction/elevator-pitch/elevator-pitch.md",["office","clinic"],
- "Three panels. A wide panel across the top two-thirds (the elevator ride, with the four pitch parts drawn as floor buttons), and two panels across the bottom third, the right one wider.",
  [pn("The elevator","1. YOU HAVE 30–60 SECONDS TO WIN SUPPORT.",
-   "Maya and an NGO director in a glass elevator. The floor buttons are four glowing cards: \"1 PROBLEM\", \"2 SOLUTION\", \"3 VALUE\", \"4 ASK\". A timer card: \"0:60\". Through the glass, a memory bubble of the clinic's empty medicine shelf.",
+   "Maya and an NGO director (an older man with silver hair, a short white beard, glasses, a gray suit and a red tie; clearly not Ben or Rosa) in a glass elevator. The floor buttons are four glowing cards: \"1 PROBLEM\", \"2 SOLUTION\", \"3 VALUE\", \"4 ASK\". A timer card: \"0:60\". Through the glass, a memory bubble of the clinic's empty medicine shelf.",
    "Maya's balloon: \"RURAL CLINICS RUN OUT OF MEDICINE. WE BUILT A SIMPLE APP THAT WARNS THEM BEFORE IT HAPPENS.\""),
   pn("Traps","2. SKIP THE JARGON.",
    "Humorous beat. A kind grandmother squints at Jay reciting \"API! CI/CD! KUBERNETES!\". Small cards with red Xs: \"FEATURE DUMP\", \"JARGON\", \"MONOTONE\".",
    "Grandmother's balloon: \"A KUBER-WHAT?\""),
   pn("The ask","3. ALWAYS END WITH AN ASK.",
-   "The elevator doors open. The director smiles and checks her calendar.",
+   "The elevator doors open. The director smiles and checks his calendar.",
    "Maya's balloon: \"DO YOU HAVE FIFTEEN MINUTES NEXT TUESDAY?\"", "Director's balloon: \"LET'S MEET.\"")])
 
 page("13","introduction-to-research","Introduction to Research","instruction/introduction-to-research/introduction-to-research.md",["camp","clinic"],
- "Six panels in a staggered brick layout: top row two panels (wide, narrow), middle row two panels (narrow, wide), bottom row two panels (wide, narrow).",
  [pn("Reduce uncertainty","1. RESEARCH REDUCES UNCERTAINTY BEFORE WE BUILD.",
    "Maya holds a lantern over a foggy map on a camp table; parts are clear, parts still in fog.",
    "Maya's balloon: \"WHAT DON'T WE KNOW YET?\""),
@@ -137,7 +127,6 @@ page("13","introduction-to-research","Introduction to Research","instruction/int
    "Ben's balloon: \"GREAT CODE ISN'T ENOUGH.\"")])
 
 page("14","historical-appreciation","Historical Appreciation","instruction/historical-appreciation/historical-appreciation.md",["village"],
- "Four panels. A wide panorama across the top (the timeline mural). Below, three panels where the left one is tall and narrow and the other two are stacked... no: three panels side by side with slanted (diagonal) gutters.",
  [pn("Study the past","1. TO BUILD FOR THE FUTURE, STUDY THE PAST.",
    "Panorama. Maya sits with a village elder in front of a painted mural timeline: farming, a big storm, rebuilding, mobile phones. Small labels on the mural: \"ECONOMY\", \"GOVERNMENT\", \"SOCIETY & BELIEF\", \"DISASTER & CONFLICT\".",
    "Maya's balloon: \"HOW DID THINGS GET THIS WAY?\""),
@@ -152,7 +141,6 @@ page("14","historical-appreciation","Historical Appreciation","instruction/histo
 P[-1]["layout"] = "Four panels. A wide panorama across the top half (the timeline mural). Below it, three panels side by side separated by slanted diagonal gutters."
 
 page("15","previous-solutions","Previous Solutions","instruction/previous-solutions/previous-solutions.md",["camp","clinic"],
- "Four panels in an uneven 2×2: the top-left and bottom-right panels are wide, the other two are narrow.",
  [pn("Solved before?","1. HAS THIS BEEN SOLVED BEFORE?",
    "Maya blows dust off a records-tent drawer labeled \"PREVIOUS SOLUTIONS\". Behind her, Jay waves a banner \"BUILD IT ALL FROM SCRATCH!\" stamped in red \"NOT INVENTED HERE\". A shelf of tested parts with checks: \"ENCRYPTION LIBRARY\", \"DATA CLEANUP SCRIPT\".",
    "Maya's balloon: \"LET'S SEE WHAT OTHERS LEARNED FIRST.\""),
@@ -165,7 +153,6 @@ page("15","previous-solutions","Previous Solutions","instruction/previous-soluti
    "Maya's balloon: \"THE BEST CODE IS CODE WE DIDN'T HAVE TO WRITE.\"")])
 
 page("16","constraint-identification","Constraint Identification","instruction/constraint-identification/constraint-identification.md",["clinic"],
- "Six panels. Top row: one wide panel (two-thirds) and one narrow. Middle: a full-width strip with the four constraint categories. Bottom row: three panels of equal width.",
  [pn("Real conditions","1. A SOLUTION MUST FIT THE WORLD IT ENTERS.",
    "Maya sketches the Clinic Supply App in a notebook, then looks up at an old phone showing \"NO SIGNAL\" and \"LOW MEMORY\".",
    "Maya's balloon: \"WAIT. WE HAVE TO WORK WITH REAL CONDITIONS.\""),
@@ -181,11 +168,9 @@ page("16","constraint-identification","Constraint Identification","instruction/c
    "Lina's balloon: \"DESIGN AROUND IT. BUDGET FOR IT.\""),
   pn("Pilot","6. CHECK FEASIBILITY, THEN PILOT SMALL.",
    "A sign \"FEASIBLE?\" splits to \"YES: PILOT AT 1–2 CLINICS\" and \"NO: PIVOT EARLY\". Nurse Grace records a delivery on her phone; a small card \"SENDS WHEN SIGNAL RETURNS\".",
-   "Maya's balloon: \"FINDING A DEAL-BREAKER EARLY IS PROGRESS.\"")],
- fixes=["The rural clinic is now the Clinic Supply Network's clinic, with Nurse Grace, so the story continues."])
+   "Maya's balloon: \"FINDING A DEAL-BREAKER EARLY IS PROGRESS.\"")])
 
 page("17","data-collection","Data Collection","instruction/data-collection/data-collection.md",["camp","clinic"],
- "Seven panels. Top row: three panels (narrow, wide, narrow). Middle: a large panel on the left (the source-to-sink map) with two stacked panels on the right. Bottom: one wide closing panel across the full width.",
  [pn("Storm","1. AFTER A STORM, THE TEAM RACES TO SUPPLY THE CLINICS.",
    "Ben and Lina hand Maya a paper delivery log, a supply spreadsheet printout, and a warehouse sensor readout.",
    "Maya's balloon: \"WHERE DOES EACH FACT BEGIN?\""),
@@ -203,5 +188,4 @@ page("17","data-collection","Data Collection","instruction/data-collection/data-
    "A gate labeled \"VALIDATION\". Records go in: one duplicate (red), one missing date (red), good ones (green). Out come clean records with masked IDs \"C-104\", \"C-207\". Tags: \"REMOVE DUPLICATES\", \"FLAG MISSING DATA\", \"MASK NAMES\"."),
   pn("Payoff","7. GOOD DATA GETS HELP WHERE IT'S NEEDED.",
    "Wide panel. A dashboard \"CLINIC SUPPLY NETWORK\" shows \"18 CLINICS SUPPLIED\" and a map route to a rural clinic marked delivered. Nurse Grace receives a box from Ben.",
-   "Maya's balloon: \"CLEAN DATA, REAL DELIVERIES.\"")],
- fixes=["Fixed the math error: the two records are now two different deliveries from two NGOs, so 10 kg + 10 kg = 20 kg is correct (the old page called them the same delivery).", "Dates and units match the lesson's ISO 8601 and SI rule."])
+   "Maya's balloon: \"CLEAN DATA, REAL DELIVERIES.\"")])

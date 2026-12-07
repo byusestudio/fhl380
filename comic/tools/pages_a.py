@@ -1,17 +1,16 @@
 P = []
-def page(num, slug, title, source, settings, layout, panels, refs_note=None, fixes=None):
+def page(num, slug, title, source, settings, panels, layout=None, fixes=None):
+    # layout: prose layout, only for pages with no wireframe (the cover). fixes: notes on what a revision changes.
     P.append(dict(num=num, slug=slug, title=title, source=source, settings=settings, layout=layout, panels=panels, fixes=fixes or []))
 def pn(name, cap, scene, *lines): return dict(name=name, cap=cap, scene=scene, lines=list(lines))
 
 page("00","cover","Cover","README.md",["campus"],
- "A single full-bleed splash image (no panel grid). Title block across the upper-left, Maya as the large focal figure on the right third, the cycle diagram glowing in the sky behind her.",
  [pn("Splash", None,
    "Title lettering \"SE STUDIO\" in big bold navy-and-yellow comic letters, with a cream ribbon banner beneath it reading \"ENGINEERING IN SERVICE\". A small yellow corner box: \"ISSUE #1\". In the sky, a glowing loop of six rounded bubbles connected by blue arrows: \"FRAME\" (stakeholder-map icon), \"RESEARCH\" (magnifying glass), \"DESIGN\" (blueprint), \"BUILD\" (</> code window), \"TEST\" (checklist), \"EVALUATE\" (bar chart with people), with \"THE ENGINEERING CYCLE\" in the center. Maya looks up at it, hopeful, hugging her laptop. Around her on the campus lawn: Ben, Rosa, Jay, Lina, and other students working together at tables. The clock tower stands on the left.",
    "Bottom ribbon banner: \"BUILD WITH COMPETENCE. SERVE WITH COMPASSION.\"")],
- fixes=["Maya now has her top bun (the current cover shows loose curls).", "Cycle shows six stages, matching the README."])
+ layout="A single full-bleed splash image (no panel grid). Title block across the upper-left, Maya as the large focal figure on the right third, the cycle diagram glowing in the sky behind her.")
 
 page("01","home","Home: A Journey of Engineering and Service","README.md",["campus","camp"],
- "Seven panels. Top row: one wide establishing panel spanning the left two-thirds, and a tall narrow panel on the right that spans the top two rows. Middle row (left two-thirds): two panels side by side. Bottom row: three panels, the middle one widest.",
  [pn("Welcome","1. WELCOME TO SE STUDIO: A MULTI-SEMESTER PROGRAM WHERE YOU BUILD SOFTWARE THAT SERVES PEOPLE.",
    "Wide shot. A winding path leaves the campus with signposts \"SEMESTER 1\", \"SEMESTER 2\", \"SEMESTER 3\", \"SEMESTER 4+\", ending at a sign \"COMMUNITY PARTNER\" where Rosa waves. Maya, Jay, Lina and Ben start down the path.",
    "Ben's balloon: \"LEARN BY DESIGNING, BUILDING, DEPLOYING, AND MANAGING REAL SOFTWARE.\""),
@@ -30,11 +29,9 @@ page("01","home","Home: A Journey of Engineering and Service","README.md",["camp
    "Nurse Grace's balloon: \"IT'S WORKING. IT'S MAKING A DIFFERENCE!\""),
   pn("Mission","7. LOOK BEYOND YOURSELF.",
    "Maya looks out at the camp at sunset, laptop under her arm, with a gentle smile.",
-   "Bottom banner: \"BUILD WITH COMPETENCE. SERVE WITH COMPASSION.\"")],
- fixes=["Seven panels instead of six, with a story ending that leads into the cohort's project.", "Maya's hair is consistent with her reference image."])
+   "Bottom banner: \"BUILD WITH COMPETENCE. SERVE WITH COMPASSION.\"")])
 
 page("02","solution-brainstorming","Solution Brainstorming","instruction/solution-brainstorming/solution-brainstorming.md",["camp","clinic"],
- "Six panels in two rows of three with different widths: top row narrow, wide, narrow; bottom row wide, narrow, narrow. The cost-estimate card in panel 4 breaks its border.",
  [pn("Ideas","1. WHICH HUMANITARIAN PROJECT IS WORTH BUILDING TOGETHER?",
    "The team in front of a whiteboard titled \"PROJECT IDEAS\" with sticky notes: \"DISASTER ALERTS\", \"MOBILE CLINIC\", \"FOOD PANTRY NETWORK\", \"CLINIC SUPPLY NETWORK\", \"VOLUNTEER COORDINATION\". Maya thinks, chin on hand.",
    "Maya's balloon: \"WHICH IDEA WILL LAST?\""),
@@ -50,11 +47,9 @@ page("02","solution-brainstorming","Solution Brainstorming","instruction/solutio
    "Jay's balloon: \"TRUST, BUT CHECK.\""),
   pn("MVP","6. START SMALL AND MAKE SETUP ONE SCRIPT.",
    "Nurse Grace at the clinic with a tablet; a big green button \"DEPLOY (ONE-SCRIPT SETUP)\" and a small arrow card \"RUN ONE SCRIPT → APP READY\".",
-   "Nurse Grace's balloon: \"EASY TO SET UP, AND IT TRACKS OUR SUPPLIES!\"")],
- fixes=["The chosen idea is now the Clinic Supply Network, so the story continues through later pages (the old page picked the food pantry).", "\"Community fit, not profit\" matches the lesson's pillar wording."])
+   "Nurse Grace's balloon: \"EASY TO SET UP, AND IT TRACKS OUR SUPPLIES!\"")])
 
 page("03","solution-refinement","Refinement Process","instruction/solution-refinement/solution-refinement.md",["camp"],
- "Five panels. A wide banner panel across the top (the working-block path). Below it, a large square panel on the left and three smaller panels on the right: one on top, two side by side beneath it.",
  [pn("Working blocks","1. EACH TEAM FRAMES A PROBLEM, THEN REFINES IT THROUGH FIVE 2–3 WEEK WORKING BLOCKS.",
    "Wide banner. Small teams of 2–3 hold posters: \"CLINIC SUPPLY NETWORK\", \"FOOD PANTRY NETWORK\", \"CONNECTING FAMILIES\", \"DIGITAL LITERACY\". A path of five stepping-stone cards climbs to the right: \"1 FRAME\" (target), \"2 RESEARCH\" (magnifying glass), \"3 DESIGN\" (blueprint), \"4 VALIDATE\" (shield check), \"5 FINALIZE\" (flag). Maya walks the path carrying a document that grows from a thin sheet into a thick binder. A sign: \"BROAD → DETAILED\"."),
   pn("Merge","2. TEAMS WITH RELATED IDEAS MERGE INSTEAD OF COMPETING.",
@@ -68,11 +63,9 @@ page("03","solution-refinement","Refinement Process","instruction/solution-refin
    "Maya's balloon: \"FEATURES SERVE USERS. STRUCTURE KEEPS IT SOLID.\""),
   pn("Payoff","5. NO \"TOO MANY COOKS\": FOCUSED TEAMS PLUS SHARED GUARDRAILS.",
    "A tiny faded inset of chefs bumping around one pot with a red X. Main: the cohort working smoothly; a laptop shows a board \"TO DO / DOING / DONE\".",
-   "Maya's balloon: \"FROM MANY IDEAS TO ONE MISSION!\"")],
- fixes=["Five panels instead of six; the block path is now the wide hero panel.", "Icons are spelled out so they match the prompt (the old image used different icons than its prompt).", "Replaces `example.prompt.md`."])
+   "Maya's balloon: \"FROM MANY IDEAS TO ONE MISSION!\"")])
 
 page("04","checkpoints","Checkpoints","instruction/checkpoints/checkpoints.md",["camp","clinic"],
- "Six panels. A wide panel across the top showing the three checkpoints as a timeline. Below it, a row of three panels of equal width. Bottom: two panels, the right one twice as wide.",
  [pn("Three checkpoints","1. THREE MAJOR CHECKPOINTS TAKE A PROJECT FROM IDEA TO PRODUCTION.",
    "Wide timeline across a hillside: \"1 SOLUTION DEFINITION\" (proposal with lightbulb), \"2 MVP DEPLOYMENT\" (laptop with </>), \"3 ENTERPRISE DEPLOYMENT\" (server with check). Maya strides along it.",
    "Maya's balloon: \"WE PROVE IT'S READY AT EVERY STAGE.\""),
@@ -90,5 +83,4 @@ page("04","checkpoints","Checkpoints","instruction/checkpoints/checkpoints.md",[
    "Lina's balloon: \"READY MEANS SAFE, USABLE, AND RELIABLE.\""),
   pn("Go live","6. PASS THE GATE, GO LIVE, AND KEEP IMPROVING.",
    "Wide panel. A gate card \"ALL CHECKS PASS\" splits to \"GO\" (green) and \"FIX FIRST\" (red). The team celebrates as a \"LIVE MONITORING\" screen shows healthy green bars. Clinic staff use the app in the background.",
-   "Maya's balloon: \"WE'RE LIVE, AND STILL RESPONSIBLE FOR HOW IT WORKS.\"")],
- fixes=["App is named the Clinic Supply App (was \"Relief App\") to continue the story."])
+   "Maya's balloon: \"WE'RE LIVE, AND STILL RESPONSIBLE FOR HOW IT WORKS.\"")])
