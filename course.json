@@ -1,5 +1,5 @@
 {
-  "title": "FHL - SE Studio",
+  "title": "FHTL - SE Studio",
   "links": {},
   "schedule": {
     "id": "14f2ace4-92b5-4bc3-ac35-4d77dd0dc647",
@@ -180,7 +180,15 @@
           "type": "instruction",
           "path": "instruction/data-collection/data-collection.md",
           "id": "da089780-87dc-4d56-8048-8eac3e843855",
+          "state": "published",
           "description": "Data is the lifeblood of applications. You need to know where the data comes from, where it goes, and what format it is in, how clean it is, how much normalization is required or possible.\n\nFind sample data sets that you can use to model, train, and validate the solution.\n\nUnderstanding the data and how it is stored in source and reporting systems is key to the next phase of designing the solution."
+        },
+        {
+          "title": "Technology probing",
+          "type": "instruction",
+          "path": "instruction/technology-probing/technology-probing.md",
+          "id": "ed13b1df-f24f-47e5-82bc-05cab08afb4f",
+          "description": "Evaluate and test potential technical stacks, third-party APIs, or frameworks via small spikes.\n\nCompile a list of technology we discovered from previous solutions and possible technology that we might work for our solution.\n\nResearch how it works, how rigid it is, how secure it is. If it has a good support base. How, expensive it is, will it be supported in the future. What would it cost us to reimplement or take ownership of it.\n\nTechnology probing could also cover algorithms and patterns we might need to implement ourselves.\n\nWe want to use existing quality, inexpensive, technology as much as possible but we need to evaluate it before we make assumptions "
         }
       ]
     }
