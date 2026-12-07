@@ -17,13 +17,18 @@ Generator: ChatGPT (chatgpt.com), one new chat per page. Checks: 16:9 | layout |
 | 11 evidence gathering | 2 | pass (1672×941) | pass (rows ≈55/45; 37/63, 24/41/35) | pass | pass | pass | Attempt 1 invented quote text and a "TALLY" heading in panel 3 and made panel 5 the widest; the correction fixed both. |
 | 12 elevator pitch | 2 | pass (1672×941) | pass (rows ≈63/37; 100, 46/54) | pass | pass | pass | In attempt 1 the unnamed NGO director looked exactly like Rosa, and an "NGO" wall sign was added. My correction made the director a distinct man in a gray suit, but the prompt says "her calendar", so this needs your review. Attempt 1 (a woman who looks like Rosa) is kept in scratch. |
 | 13 intro to research | 1 | pass (1672×941) | pass (rows ≈40/27/33; 61/39, 40/60, 47/53) | pass | pass | pass | The ride-share car is generic with no logo, and the protest signs are blank. |
-| 14 historical appreciation | 1 | pass (1672×941) | pass (rows ≈49/51; 100, 27/31/41) | pass | pass | pass | The case study panel is properly sepia. Minor: the cell tower looks rusty rather than storm-damaged. |
-| 15 previous solutions | 1 | pass (1672×941) | pass (rows ≈57/43; 62/38, 38/62) | pass, except letter case | pass | pass | Mixed-case text came out in uppercase: "PouchDB" → "POUCHDB", "SQLite" → "SQLITE", and the folder path is in capitals. Spelling is otherwise exact. |
-| 16 constraint identification | 1 | pass (1672×941) | pass (rows ≈37/26/37; 61/39, 100, 29/31/39) | pass | pass | pass | Maya's notebook sketch is labeled "CLINIC SUPPLY APP", which matches the scene description. |
-| 17 data collection | 1 | pass (1672×941) | pass (rows ≈34/40/27; 26/42/32, 42/28/30, 100) | pass, except letter case | pass | pass | The math is correct (22 LB × 0.4536 ≈ 10.0 KG; 10.0 + 10.0 = 20.0 KG). Mixed-case text came out in uppercase ("kg" → "KG", "Date_Delivered" → "DATE_DELIVERED"). The three handouts in panel 1 got labels ("DELIVERY LOG", etc.). |
+| 14 previous solutions (old 15) | 1 | pass (1672×941) | pass (rows ≈57/43; 62/38, 38/62) | pass, except letter case | pass | pass | Mixed-case text came out in uppercase: "PouchDB" → "POUCHDB", "SQLite" → "SQLITE", and the folder path is in capitals. Spelling is otherwise exact. |
+| 15 constraint identification (old 16) | 1 | pass (1672×941) | pass (rows ≈37/26/37; 61/39, 100, 29/31/39) | pass | pass | pass | Maya's notebook sketch is labeled "CLINIC SUPPLY APP", which matches the scene description. |
+| 16 data collection (old 17) | 1 | pass (1672×941) | pass (rows ≈34/40/27; 26/42/32, 42/28/30, 100) | pass, except letter case | pass | pass | The math is correct (22 LB × 0.4536 ≈ 10.0 KG; 10.0 + 10.0 = 20.0 KG). Mixed-case text came out in uppercase ("kg" → "KG", "Date_Delivered" → "DATE_DELIVERED"). The three handouts in panel 1 got labels ("DELIVERY LOG", etc.). |
 
 ## Cast sheet
 
 | File | Attempts | 16:9 | Text | Cast | Notes |
 |---|---|---|---|---|---|
 | 01-cast.jpg | 2 | pass (1671×941) | pass (six names only) | pass | Attempt 1 gave Rosa shoulder-length hair; the correction made it short. In the close-up, Maya's bun sits high at the back from the three-quarter view; her full-body figure matches `01-Maya.png`. Waiting for approval. |
+
+## Revisions
+
+| Date | Page | Attempts | 16:9 | Layout | Text | Cast | Logos/wireframe | Notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-07 | 15 constraint identification | 1 | pass (1672×941) | pass (rows ≈35/32/33; 59/41, 61/39, 26/31/42) | pass | pass | pass | Historical appreciation topic removed, so pages renumbered (15–17 became 14–16). Added panel 4 "HISTORY SHAPES CONSTRAINTS TOO." and a fifth "HISTORICAL" fence sign for the lesson's new section. The elder looks clearly different from the cast; the memory bubbles are sepia. Row heights came out closer to even than the 34/28/38 target, but the widths differ sharply. |

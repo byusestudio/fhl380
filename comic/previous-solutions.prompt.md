@@ -1,8 +1,8 @@
-# Page 14 — Historical Appreciation (image-generation prompt)
+# Page 14 — Previous Solutions (image-generation prompt)
 
 Attach as references: `01-Maya.jpg` (Maya's face, hair, and outfit), `01-cast.jpg` (every cast member's face, hair, and outfit), `01-01-home.jpg` (art style, coloring, and cast), and `layouts/01-14-layout.png` (panel layout wireframe).
-Output name: `01-14-historical-appreciation.jpg` (save it with `python3 comic/tools/save.py <download> 14`)
-Source: `instruction/historical-appreciation/historical-appreciation.md`
+Output name: `01-14-previous-solutions.jpg` (save it with `python3 comic/tools/save.py <download> 14`)
+Source: `instruction/previous-solutions/previous-solutions.md`
 Panels: 4
 
 ---
@@ -10,12 +10,12 @@ Panels: 4
 Create a single instructional comic book page, landscape 16:9 (1920×1080).
 
 LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/01-14-layout.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:
-- Row 1: top 0% to 50% of the height (50% tall), containing panel 1 (100% wide), left to right.
-- Row 2: top 50% to 100% of the height (50% tall), containing panel 2 (25% wide), panel 3 (33% wide), panel 4 (42% wide), left to right.
+- Row 1: top 0% to 58% of the height (58% tall), containing panel 1 (62% wide), panel 2 (38% wide), left to right.
+- Row 2: top 58% to 100% of the height (42% tall), containing panel 3 (38% wide), panel 4 (62% wide), left to right.
 
 Art style: hand-inked line art with soft watercolor/digital coloring, warm daylight, thick black panel borders with white gutters, yellow numbered caption boxes in bold uppercase comic lettering at the top-left of each panel, white rounded speech balloons with black outlines, and clean infographic cards (rounded rectangles, simple flat icons, green check marks, red X marks) blended into the scenes. Lay the page out like a real comic book: panel sizes vary dramatically, with one dominant HERO panel for the key moment, small beat panels for reactions and details, and occasional insets, borderless panels, or elements breaking a panel border. Never use an even grid of equal panels. Vary camera distance between panels (close-up, medium, wide).
 
-Setting: a village near the relief camp with a small market, simple homes, a hand-pump water well, and a cell tower.
+Setting: a humanitarian relief camp: off-white canvas tents, green trees, stacked supply crates, and wooden worktables; and a small rural clinic with a red-cross sign beside the humanitarian relief camp (canvas tents, trees, supply crates).
 
 Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordable shared inventory app that helps rural clinics near the relief camp get food and medical supplies before they run out. When the lesson uses a different example, show it as a CASE STUDY panel: clearly sepia-toned (browns and creams, unlike the full-color story panels) with a small "CASE STUDY" tag on the caption box. Case-study people are not the cast.
 
@@ -32,21 +32,20 @@ Match every named cast member to the attached cast sheet `01-cast.jpg`.
 
 All text must be spelled exactly as written below, in uppercase comic lettering unless shown otherwise. Keep text short and legible. Do not add other words. Do not use real company logos or brand names.
 
-**Panel 1 — Study the past**
-Caption: "1. TO BUILD FOR THE FUTURE, STUDY THE PAST."
-Scene: Panorama. Maya sits with a village elder in front of a painted mural timeline: farming, a big storm, rebuilding, mobile phones. Small labels on the mural: "ECONOMY", "GOVERNMENT", "SOCIETY & BELIEF", "DISASTER & CONFLICT".
-Maya's balloon: "HOW DID THINGS GET THIS WAY?"
+**Panel 1 — Solved before?**
+Caption: "1. HAS THIS BEEN SOLVED BEFORE?"
+Scene: Maya blows dust off a records-tent drawer labeled "PREVIOUS SOLUTIONS". Behind her, Jay waves a banner "BUILD IT ALL FROM SCRATCH!" stamped in red "NOT INVENTED HERE". A shelf of tested parts with checks: "ENCRYPTION LIBRARY", "DATA CLEANUP SCRIPT".
+Maya's balloon: "LET'S SEE WHAT OTHERS LEARNED FIRST."
 
-**Panel 2 — Scars**
-Caption: "2. HISTORY LEAVES SCARS AND GAPS."
-Scene: A resident points at a storm-damaged cell tower. A green card: "DESIGN: OFFLINE-FIRST".
-Resident's balloon: "WE REMEMBER WHEN THE TOWERS WENT DOWN."
+**Panel 2 — Failures**
+Caption: "2. FAILURES TEACH TOO."
+Scene: A post-mortem board "WHY DID IT FAIL?": "LIMITS OF THE TIME?", "TECH TOO NEW?", "MARKETING HYPE?"
 
-**Panel 3 — Trust**
-Caption: "3. REMEMBER THE PERSON."
-Scene: A skeptical resident looks at a phone Maya shows him: a big visible lock "YOUR DATA IS SAFE" and a large "UNDO" button.
-Resident's balloon: "WHY SHOULD I TRUST THIS?"
+**Panel 3 — Goldilocks**
+Caption: "3. FIND THE "JUST RIGHT" TECHNOLOGY."
+Scene: Three bowls: "TOO NEW: UNPROVEN" (bubbling), "TOO OLD: UNSUPPORTED" (cobwebs), "JUST RIGHT: MODERN + STABLE" (glowing, check).
 
 **Panel 4 — Example**
-Caption: "4. EXAMPLE: MICRO-LENDING AFTER A CIVIL WAR."
-Scene: CASE STUDY. A market stall owner uses a phone. Cards: "CURRENCY COLLAPSED → STABLE VALUE", "BROKEN TRUST → TRANSPARENT LEDGER", "NO LANDLINES → MOBILE-FIRST".
+Caption: "4. LEARN FROM IT, THEN WRITE IT DOWN."
+Scene: An old note card with a red warning: "PouchDB: MEMORY LEAKS ON LOW-END PHONES" → green card "NEW CHOICE: SQLite + CUSTOM SYNC". Nurse Grace uses an inexpensive phone smoothly. A folder card: "research/previous_solutions/" → "internal/", "external/", "obsolete/".
+Maya's balloon: "THE BEST CODE IS CODE WE DIDN'T HAVE TO WRITE."

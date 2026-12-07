@@ -12,7 +12,7 @@ python3 comic/tools/check.py --record NN ...     # after approving an image ("al
 
 - `common.py`: aspect ratio, art style, cast, settings, ongoing story, text rules, and reference file names (shared by every page).
 - `story.py`: `CANON` (facts every page must agree with) and `BEATS` (one line per page of what happens). Rendered into `STYLE.md`.
-- `pages_a.py` (pages 00–04), `pages_b.py` (05–17): each page's panels, captions, scenes, and balloons. Put new topics in `pages_c.py` and later files; `render.py` and `check.py` load every `pages_*.py`.
+- `pages_a.py` (pages 00–04), `pages_b.py` (05–16): each page's panels, captions, scenes, and balloons. Put new topics in `pages_c.py` and later files; `render.py` and `check.py` load every `pages_*.py`.
 - `rows.py`: row-based panel layouts (row heights and panel widths, in %). Every page except 00 and 01 needs an entry.
 - `boxes.py`: exact panel boxes (pages without one, i.e. the cover, use the `layout="..."` text in their `page(...)` call). Page 01 keeps its own column layout here; rows from `rows.py` override the rest.
 - `render.py` / `wire.py`: write the prompts and the wireframe PNGs.

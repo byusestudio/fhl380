@@ -126,21 +126,7 @@ page("13","introduction-to-research","Introduction to Research","instruction/int
    "CASE STUDY. A generic ride-share car with a map-pin icon is stopped by a crowd with protest signs and a giant gavel labeled \"REGULATION\". Cards: \"PRIVACY LAWS\", \"CULTURE\", \"WHO MAINTAINS IT?\"",
    "Ben's balloon: \"GREAT CODE ISN'T ENOUGH.\"")])
 
-page("14","historical-appreciation","Historical Appreciation","instruction/historical-appreciation/historical-appreciation.md",["village"],
- [pn("Study the past","1. TO BUILD FOR THE FUTURE, STUDY THE PAST.",
-   "Panorama. Maya sits with a village elder in front of a painted mural timeline: farming, a big storm, rebuilding, mobile phones. Small labels on the mural: \"ECONOMY\", \"GOVERNMENT\", \"SOCIETY & BELIEF\", \"DISASTER & CONFLICT\".",
-   "Maya's balloon: \"HOW DID THINGS GET THIS WAY?\""),
-  pn("Scars","2. HISTORY LEAVES SCARS AND GAPS.",
-   "A resident points at a storm-damaged cell tower. A green card: \"DESIGN: OFFLINE-FIRST\".",
-   "Resident's balloon: \"WE REMEMBER WHEN THE TOWERS WENT DOWN.\""),
-  pn("Trust","3. REMEMBER THE PERSON.",
-   "A skeptical resident looks at a phone Maya shows him: a big visible lock \"YOUR DATA IS SAFE\" and a large \"UNDO\" button.",
-   "Resident's balloon: \"WHY SHOULD I TRUST THIS?\""),
-  pn("Example","4. EXAMPLE: MICRO-LENDING AFTER A CIVIL WAR.",
-   "CASE STUDY. A market stall owner uses a phone. Cards: \"CURRENCY COLLAPSED → STABLE VALUE\", \"BROKEN TRUST → TRANSPARENT LEDGER\", \"NO LANDLINES → MOBILE-FIRST\".")])
-P[-1]["layout"] = "Four panels. A wide panorama across the top half (the timeline mural). Below it, three panels side by side separated by slanted diagonal gutters."
-
-page("15","previous-solutions","Previous Solutions","instruction/previous-solutions/previous-solutions.md",["camp","clinic"],
+page("14","previous-solutions","Previous Solutions","instruction/previous-solutions/previous-solutions.md",["camp","clinic"],
  [pn("Solved before?","1. HAS THIS BEEN SOLVED BEFORE?",
    "Maya blows dust off a records-tent drawer labeled \"PREVIOUS SOLUTIONS\". Behind her, Jay waves a banner \"BUILD IT ALL FROM SCRATCH!\" stamped in red \"NOT INVENTED HERE\". A shelf of tested parts with checks: \"ENCRYPTION LIBRARY\", \"DATA CLEANUP SCRIPT\".",
    "Maya's balloon: \"LET'S SEE WHAT OTHERS LEARNED FIRST.\""),
@@ -152,25 +138,28 @@ page("15","previous-solutions","Previous Solutions","instruction/previous-soluti
    "An old note card with a red warning: \"PouchDB: MEMORY LEAKS ON LOW-END PHONES\" → green card \"NEW CHOICE: SQLite + CUSTOM SYNC\". Nurse Grace uses an inexpensive phone smoothly. A folder card: \"research/previous_solutions/\" → \"internal/\", \"external/\", \"obsolete/\".",
    "Maya's balloon: \"THE BEST CODE IS CODE WE DIDN'T HAVE TO WRITE.\"")])
 
-page("16","constraint-identification","Constraint Identification","instruction/constraint-identification/constraint-identification.md",["clinic"],
+page("15","constraint-identification","Constraint Identification","instruction/constraint-identification/constraint-identification.md",["clinic"],
  [pn("Real conditions","1. A SOLUTION MUST FIT THE WORLD IT ENTERS.",
    "Maya sketches the Clinic Supply App in a notebook, then looks up at an old phone showing \"NO SIGNAL\" and \"LOW MEMORY\".",
    "Maya's balloon: \"WAIT. WE HAVE TO WORK WITH REAL CONDITIONS.\""),
   pn("Listen","2. ASK THE PEOPLE ON THE GROUND.",
    "Nurse Grace and a clinic elder talk with Maya.",
    "Nurse Grace's balloon: \"SIGNAL COMES AND GOES, AND WE PROTECT MOTHERS' DETAILS.\""),
-  pn("Four categories","3. NAME THE CONSTRAINTS UP FRONT.",
-   "A fenced field with a phone labeled \"POSSIBLE APP\" in the middle. Four signs on the fence: \"TECHNICAL: OLD PHONES, WEAK SIGNAL\", \"LEGAL: KEEP DATA IN-COUNTRY\", \"ETHICAL: PROTECT VULNERABLE FAMILIES\", \"SOCIAL: LOCAL LANGUAGE, TRUST\"."),
-  pn("Research","4. UNCOVER THEM EARLY.",
+  pn("Five categories","3. NAME THE CONSTRAINTS UP FRONT.",
+   "A fenced field with a phone labeled \"POSSIBLE APP\" in the middle. Five signs on the fence: \"TECHNICAL: OLD PHONES, WEAK SIGNAL\", \"LEGAL: KEEP DATA IN-COUNTRY\", \"ETHICAL: PROTECT VULNERABLE FAMILIES\", \"SOCIAL: LOCAL LANGUAGE, TRUST\", \"HISTORICAL: PAST EVENTS SHAPE TRUST\"."),
+  pn("History","4. HISTORY SHAPES CONSTRAINTS TOO.",
+   "The same clinic elder from panel 2 shares an oral history with Maya on a bench outside the clinic. Behind them, two small memory bubbles drawn in sepia: one of a village that never had landlines, one of officials taking down names. Each leads by an arrow to a green card: \"MOBILE-FIRST\" and \"NO ID COLLECTION\". Maya listens and takes notes.",
+   "Maya's balloon: \"DOES THIS CHANGE WHAT WE BUILD?\""),
+  pn("Research","5. UNCOVER THEM EARLY.",
    "Cards: \"INTERVIEW STAKEHOLDERS\", \"PESTLE CHECKLIST\" (Political, Economic, Social, Technological, Legal, Environmental), \"PRE-MORTEM: WHY DID IT FAIL?\""),
-  pn("Pivot","5. DESIGN AROUND THEM.",
+  pn("Pivot","6. DESIGN AROUND THEM.",
    "Jay and Lina show an updated screen: \"OFFLINE-FIRST\", \"LIGHTWEIGHT\", \"LOCAL LANGUAGE\", \"ANONYMOUS IDS\", \"MINIMAL DATA\".",
    "Lina's balloon: \"DESIGN AROUND IT. BUDGET FOR IT.\""),
-  pn("Pilot","6. CHECK FEASIBILITY, THEN PILOT SMALL.",
+  pn("Pilot","7. CHECK FEASIBILITY, THEN PILOT SMALL.",
    "A sign \"FEASIBLE?\" splits to \"YES: PILOT AT 1–2 CLINICS\" and \"NO: PIVOT EARLY\". Nurse Grace records a delivery on her phone; a small card \"SENDS WHEN SIGNAL RETURNS\".",
    "Maya's balloon: \"FINDING A DEAL-BREAKER EARLY IS PROGRESS.\"")])
 
-page("17","data-collection","Data Collection","instruction/data-collection/data-collection.md",["camp","clinic"],
+page("16","data-collection","Data Collection","instruction/data-collection/data-collection.md",["camp","clinic"],
  [pn("Storm","1. AFTER A STORM, THE TEAM RACES TO SUPPLY THE CLINICS.",
    "Ben and Lina hand Maya a paper delivery log, a supply spreadsheet printout, and a warehouse sensor readout.",
    "Maya's balloon: \"WHERE DOES EACH FACT BEGIN?\""),

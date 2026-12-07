@@ -1,6 +1,6 @@
 # Data collection
 
-![Data Collection comic](../../comic/01-17-data-collection.jpg)
+![Data Collection comic](../../comic/01-16-data-collection.jpg)
 
 ![dataCollection.png](dataCollection.png)
 

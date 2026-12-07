@@ -7,7 +7,7 @@
 comic/sources.json stores, for each page, hashes of the lesson it was drawn from, of its page entry in
 tools/ (captions, scenes, layout rows), and of the approved image. The report compares them with today's files.
 """
-import sys, os, json, hashlib, glob, importlib, datetime, subprocess
+import sys, os, re, json, hashlib, glob, importlib, datetime, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 for f in sorted(glob.glob(os.path.join(HERE, "pages_*.py"))):
@@ -23,7 +23,7 @@ def sha(path):
     try: return hashlib.sha256(open(path, "rb").read()).hexdigest()[:16]
     except FileNotFoundError: return None
 def page_sha(p):
-    d = {k: p[k] for k in ("num", "slug", "title", "source", "settings", "panels")}
+    d = {k: p[k] for k in ("slug", "title", "source", "settings", "panels")}  # not num: renumbering is not an edit
     d["rows"] = R.get(p["num"])
     return hashlib.sha256(json.dumps(d, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
 def last_commit(path):
@@ -34,7 +34,7 @@ def lesson_sha(p):
     # Ignore the lesson's own comic image line, so adding or moving it doesn't count as a content change.
     try: text = open(os.path.join(REPO, p["source"]), encoding="utf-8").read()
     except FileNotFoundError: return None
-    text = "\n".join(l for l in text.split("\n") if f"comic/{os.path.basename(image(p))}" not in l)
+    text = "\n".join(l for l in text.split("\n") if not re.search(r"comic/01-\d\d-[\w-]+\.jpg", l))
     return hashlib.sha256(text.encode()).hexdigest()[:16]
 def comic_link(p): return f"comic/{os.path.basename(image(p))})"
 def current(p):
@@ -74,6 +74,8 @@ for n, p in sorted(pages.items()):
     cur, rec = current(p), man.get(n)
     if not os.path.exists(os.path.join(COMIC, f"01-{n}-{p['slug']}.prompt.md")): say(n, "NO PROMPT: run render.py.")
     if not cur["image"]: say(n, "NO IMAGE: generate it."); continue
+    if not os.path.exists(os.path.join(REPO, p["source"])):
+        say(n, f"NO LESSON: {p['source']} doesn't exist."); continue
     if n != "00" and comic_link(p) not in open(os.path.join(REPO, p["source"]), encoding="utf-8").read():
         say(n, f"NO LINK: {p['source']} doesn't show its comic. Add `![{p['title']} comic](<relative path>/comic/{os.path.basename(image(p))})` under its # heading.")
     if not rec: say(n, "NOT RECORDED: check the image, then run check.py --record " + n); continue

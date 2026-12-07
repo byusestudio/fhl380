@@ -1,7 +1,7 @@
-# Page 17 — Data Collection (image-generation prompt)
+# Page 16 — Data Collection (image-generation prompt)
 
-Attach as references: `01-Maya.jpg` (Maya's face, hair, and outfit), `01-cast.jpg` (every cast member's face, hair, and outfit), `01-01-home.jpg` (art style, coloring, and cast), and `layouts/01-17-layout.png` (panel layout wireframe).
-Output name: `01-17-data-collection.jpg` (save it with `python3 comic/tools/save.py <download> 17`)
+Attach as references: `01-Maya.jpg` (Maya's face, hair, and outfit), `01-cast.jpg` (every cast member's face, hair, and outfit), `01-01-home.jpg` (art style, coloring, and cast), and `layouts/01-16-layout.png` (panel layout wireframe).
+Output name: `01-16-data-collection.jpg` (save it with `python3 comic/tools/save.py <download> 16`)
 Source: `instruction/data-collection/data-collection.md`
 Panels: 7
 
@@ -9,7 +9,7 @@ Panels: 7
 
 Create a single instructional comic book page, landscape 16:9 (1920×1080).
 
-LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/01-17-layout.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:
+LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/01-16-layout.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:
 - Row 1: top 0% to 30% of the height (30% tall), containing panel 1 (22% wide), panel 2 (50% wide), panel 3 (28% wide), left to right.
 - Row 2: top 30% to 72% of the height (42% tall), containing panel 4 (45% wide), panel 5 (25% wide), panel 6 (30% wide), left to right.
 - Row 3: top 72% to 100% of the height (28% tall), containing panel 7 (100% wide), left to right.

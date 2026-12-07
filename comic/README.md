@@ -39,7 +39,7 @@ Lessons are in `instruction/<topic>/<topic>.md`; Home is the repo's `README.md`.
 - There is one world (campus, relief camp, rural clinic, village, NGO office) and one running story: the cohort builds the **Clinic Supply Network**.
 - When a lesson uses a different example, draw it as a sepia "CASE STUDY" panel. Case-study people are never the cast.
 - No real company logos or brand names. For example, draw Uber as a generic ride-share car.
-- All file names use the `01-` prefix (issue #1), and NN continues past 17 (18, 19, …) as topics are added.
+- All file names use the `01-` prefix (issue #1), and NN continues past 16 (17, 18, …) as topics are added.
 - Images are JPEG at quality 90 (about 0.6 MB a page). Only the wireframes are PNG.
 - The generator is ChatGPT (chatgpt.com), in my Chrome, one new chat per page.
 
@@ -60,14 +60,14 @@ Lessons are in `instruction/<topic>/<topic>.md`; Home is the repo's `README.md`.
    - Pick up where "Story so far" leaves off.
    - Use a sepia CASE STUDY panel only for the lesson's own worked examples that aren't about the clinic, and keep it to at most one or two per page.
    - Choose one **hero panel** for the most important idea; it gets the biggest box.
-4. **Write the page entry.** Pages 05–17 are in `tools/pages_b.py`. Start a new file `tools/pages_c.py` for 18 and later (or for the next module); `render.py` loads every `pages_*.py` automatically. Copy the shape of an existing entry:
+4. **Write the page entry.** Pages 05–16 are in `tools/pages_b.py`. Start a new file `tools/pages_c.py` for 17 and later (or for the next module); `render.py` loads every `pages_*.py` automatically. Copy the shape of an existing entry:
    - `page("NN", "<topic-slug>", "<Title>", "<lesson path>", [settings], [panels])`
    - The slug is the lesson's folder name.
    - Settings are keys in `tools/common.py` `SETTINGS`. Add a new setting there only if no existing one fits.
    - Each panel is `pn("<short name>", "<N>. <CAPTION>", "<scene>", "<Name>'s balloon: \"...\"", ...)`.
    - Name every on-image word in quotes, in UPPERCASE.
    - Describe unnamed people specifically, for example "a tall man with a white beard and a green jacket", so they don't come out looking like the cast.
-5. **Writing rules for text in the art.** These come from failures in the first 17 pages:
+5. **Writing rules for text in the art.** These come from failures in the first pages:
    - Keep captions to one short sentence (under about 15 words) and balloons under about 12 words. Each card or label should be 1–5 words.
    - Write everything in UPPERCASE. The generator uppercases mixed case anyway ("PouchDB" came out "POUCHDB"), so avoid on-image text where case matters.
    - Every word on the page must appear in the prompt in quotes. Anything a scene describes but doesn't quote (a board, a folder, a dashboard) can get an invented label, so say "blank", "icon only", or "no title" when it should have no text.

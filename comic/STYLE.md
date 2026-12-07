@@ -43,7 +43,7 @@ Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordabl
 - Maya is the student hero and narrator. Ben is the mentor/instructor and hands out tools and lessons. Jay is the teammate who over-reaches for cool tech and learns better (comic relief). Lina is the steady, organized teammate. Rosa is the community partner (NGO side). Nurse Grace runs the rural clinic and is the primary end user.
 - The clinic's pains: supplies run out without warning, paper records get lost, weak or no cell signal, power outages, old low-end phones.
 - Design choices already made in the story: offline-first, lightweight, sends when the signal returns, local language, anonymous IDs, minimal data, one-script setup, near-zero hosting cost.
-- Examples that are not about the clinic (farmers, ride-share, micro-lending, literacy tracking, Samuel the farmer persona) are always CASE STUDY panels: sepia, tagged, and not part of the cast's story.
+- Examples that are not about the clinic (farmers, ride-share, literacy tracking, Samuel the farmer persona) are always CASE STUDY panels: sepia, tagged, and not part of the cast's story.
 - Units and dates follow the lessons: SI units (kg) and ISO 8601 dates. Numbers shown on a page must add up.
 
 ## Story so far
@@ -62,10 +62,9 @@ Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordabl
 - **11 Evidence Gathering**: Evidence gathering: Nurse Grace's story plus numbers; the team triangulates interviews, analytics and observation.
 - **12 Elevator Pitch**: Elevator pitch: Maya pitches the app to an NGO director in an elevator and gets a meeting; Jay learns to skip jargon.
 - **13 Introduction to Research**: Research intro: Maya lights up the unknowns; Jay builds small proofs of concept; AI helps but people check.
-- **14 Historical Appreciation**: Historical appreciation: Maya learns the village's history from an elder; a storm-damaged tower means offline-first.
-- **15 Previous Solutions**: Previous solutions: the team studies past attempts and picks "just right" technology, writing down why.
-- **16 Constraint Identification**: Constraints: the team names technical, economic, social and legal constraints with Nurse Grace and plans a small pilot.
-- **17 Data Collection**: Data collection: after a storm, the team standardizes two NGOs' delivery data and the app helps supply 18 clinics.
+- **14 Previous Solutions**: Previous solutions: the team studies past attempts and picks "just right" technology, writing down why.
+- **15 Constraint Identification**: Constraints: the team names technical, legal, ethical, social and historical constraints with Nurse Grace and a clinic elder, whose oral history turns into MOBILE-FIRST and NO ID COLLECTION, and plans a small pilot.
+- **16 Data Collection**: Data collection: after a storm, the team standardizes two NGOs' delivery data and the app helps supply 18 clinics.
 
 ## Text
 
