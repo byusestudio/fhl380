@@ -1,0 +1,59 @@
+# Page 08 — Justification & Defensibility (image-generation prompt)
+
+Attach as references: `01-Maya.png` (Maya's face, hair, and outfit), `01-01-home.png` (art style, coloring, and cast), and `layouts/01-08-layout.png` (panel layout wireframe).
+Output name: `01-08-justification-defensibility.png`
+Source: `instruction/justification-defensibility/justification-defensibility.md`
+Panels: 6
+
+---
+
+Create a single instructional comic book page, landscape 16:9 (1920×1080).
+
+LAYOUT (follow exactly): copy the panel boxes in the attached wireframe `layouts/01-08-layout.png`. Panel sizes are deliberately unequal; do not even them out into a regular grid. The wireframe's gray fill and numbers are only a guide and must not appear in the art. The page is built from horizontal rows of very different heights, and panel widths in each row differ sharply:
+- Row 1: top 0% to 35% of the height (35% tall), containing panel 1 (30% wide), panel 2 (70% wide), left to right.
+- Row 2: top 35% to 60% of the height (25% tall), containing panel 3 (100% wide), left to right.
+- Row 3: top 60% to 100% of the height (40% tall), containing panel 4 (25% wide), panel 5 (45% wide), panel 6 (30% wide), left to right.
+
+Art style: hand-inked line art with soft watercolor/digital coloring, warm daylight, thick black panel borders with white gutters, yellow numbered caption boxes in bold uppercase comic lettering at the top-left of each panel, white rounded speech balloons with black outlines, and clean infographic cards (rounded rectangles, simple flat icons, green check marks, red X marks) blended into the scenes. Lay the page out like a real comic book: panel sizes vary dramatically, with one dominant HERO panel for the key moment, small beat panels for reactions and details, and occasional insets, borderless panels, or elements breaking a panel border. Never use an even grid of equal panels. Vary camera distance between panels (close-up, medium, wide).
+
+Setting: a humanitarian relief camp: off-white canvas tents, green trees, stacked supply crates, and wooden worktables.
+
+Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordable shared inventory app that helps rural clinics near the relief camp get food and medical supplies before they run out. When the lesson uses a different example, show it as a CASE STUDY panel: slightly muted, sepia-tinted colors and a small "CASE STUDY" tag on the caption box.
+
+Recurring cast (draw each one the same way every time they appear):
+- MAYA (hero, match the attached character reference `01-Maya.png`): young software engineer, warm brown skin, dark curly hair always in a messy top bun, small gold hoop earrings, blue button-up work shirt with rolled sleeves, often carrying a silver laptop.
+- BEN (mentor): friendly man in his 40s with a short brown beard, tan baseball cap, gray t-shirt, orange safety vest.
+- ROSA (community partner): woman in her 50s with short wavy gray hair, round glasses, gold earrings, mauve blazer over a white top.
+- JAY (teammate): young man with short dark curly hair, round black glasses, orange safety vest.
+- LINA (teammate): young woman with long straight dark hair in a ponytail, orange safety vest.
+- NURSE GRACE (clinic partner): woman in light blue scrubs with a stethoscope and short natural hair.
+Other students wear orange safety vests. Show diverse ages and backgrounds.
+
+All text must be spelled exactly as written below, in uppercase comic lettering unless shown otherwise. Keep text short and legible. Do not add other words. Do not use real company logos or brand names.
+
+**Panel 1 — Limited resources**
+Caption: "1. A REAL PROBLEM ISN'T ENOUGH. CHOOSE THE BEST USE OF LIMITED RESOURCES."
+Scene: A board full of idea cards. A table with three small piles: "DEV HOURS", "BUDGET", "PARTNER TIME". Maya studies the board.
+Maya's balloon: "WHICH ONE MATTERS MOST?"
+
+**Panel 2 — Good better best**
+Caption: "2. GOOD, BETTER, BEST."
+Scene: A three-step podium: "GOOD: HELPS SOME", "BETTER: MEASURABLE GAIN", "BEST: CRITICAL NEED, ONLY WE WILL SOLVE IT" with a gold star.
+
+**Panel 3 — Equation**
+Caption: "3. WEIGH THE VALUE."
+Scene: A wide chalkboard: "VALUE = (NEED × RETURN) ÷ (COST × RISK)" with icons above each word. A sign at the end: "LOOK FOR THE WHITE SPACE". Ben teaches; students take notes.
+
+**Panel 4 — Skeptic**
+Caption: "4. BE A FRIENDLY SKEPTIC."
+Scene: Maya interviews Rosa. Cards: "SEEK DISCONFIRMING EVIDENCE", "QUANTIFY THE PAIN", "WHAT IF WE DO NOTHING?"
+Maya's balloon: "WHY DID PAST ATTEMPTS FAIL?"
+
+**Panel 5 — Beat it by a lot**
+Caption: "5. BEAT WHAT EXISTS, BY A LOT."
+Scene: A spreadsheet card "ONLY 10% BETTER?" with a red X. Checked cards: "10× GAIN", "FITS THE REAL WORKFLOW", "AFFORDABLE TO RUN". Small inset: "$500/MONTH HOSTING" vs "$1,000/YEAR BUDGET" with a red X.
+
+**Panel 6 — Example**
+Caption: "6. EXAMPLE: CUTTING MEDICINE SPOILAGE."
+Scene: A camp coordinator with chat bubbles and a paper ledger: "TODAY: 20% SPOILAGE". Arrow to a phone with an offline app: "SPOILAGE CUT IN HALF • SAVES $40,000/YEAR".
+Maya's balloon: "NOW THAT'S DEFENSIBLE."
