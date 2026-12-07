@@ -45,6 +45,12 @@ Often, evidence exists in the tools people already use. Analyzing existing sprea
 
 Not all evidence must be gathered firsthand. Existing literature, government reports, and case studies of similar humanitarian interventions provide a macro-level view of the problem. For instance, if you are tackling food insecurity, searching for **UN Food and Agriculture Organization** reports can provide context on the scale of the issue in your target region.
 
+### Historical and Cultural Context
+
+Contextual evidence should explain why the present problem has persisted without turning history into a stereotype or a single inevitable cause. Use multiple sources: local historians, community leaders, oral histories, institutional records, ethnographic studies, reports written from the region's perspective, and proxy data such as satellite imagery or historical service usage.
+
+In a "data desert," where reliable census or longitudinal records do not exist, triangulate available sources and clearly state their limitations. For example, a currency collapse or conflict may help explain why users distrust centralized systems, but it does not prove a specific technical requirement. Use the evidence to generate testable assumptions, then verify those assumptions with direct stakeholders or clearly identified proxies.
+
 ## Organizing and Correlating Evidence
 
 Once data is collected, it must be organized so that it can be synthesized into a coherent frame. Raw data is noisy; organized evidence is actionable.

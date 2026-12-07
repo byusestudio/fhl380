@@ -55,7 +55,6 @@ The Research phase shifts the focus toward existing knowledge and technical feas
 
 | Activity | Description |
 | :--- | :--- |
-| **Historical Appreciation** | Conduct a deep dive into the history of the specific field, industry, or social context of the problem. |
 | **Previous Solutions** | Analyze existing tools or past attempts to identify gaps, failures, and opportunities for improvement. |
 | **Constraint Identification** | Determine technical, legal, ethical, or social limitations that will impact the solution. |
 | **Data Collection** | Find sample data sets that you can use to model, train, and validate the solution. |

@@ -60,6 +60,16 @@ Valuable resources for sample data include:
 
 When using sample data, ensure that the scale is realistic. If you expect your system to eventually handle `10^6` records, testing with a 10-row spreadsheet will not reveal the performance bottlenecks you are likely to encounter.
 
+## Contextual Resource Assessment
+
+Data availability is influenced by the physical, knowledge, and institutional resources in the project environment. Classify these resources explicitly:
+
+*   **Physical resources:** Electricity, network coverage, device capability, and connectivity duration.
+*   **Knowledge resources:** Digital literacy, language support, training, and the availability of technical maintainers.
+*   **Systemic resources:** Banking access, legal protections, reliable supply chains, trusted institutions, and long-term funding.
+
+For example, if a region historically lacks formal banking infrastructure, a financial solution may need to integrate with trusted informal lending systems instead of assuming that bank accounts, credit histories, or continuous online access exist. Similarly, a region recovering from conflict may have mobile networks but little reliable desktop infrastructure. Record these findings as data constraints so that the collection strategy reflects real user environments.
+
 ## Understanding Storage and Reporting Systems
 
 Designing the solution requires an intimate knowledge of how data is stored in both the source and the reporting systems. A source system might be an optimized `OLTP` (Online Transactional Processing) database designed for fast writes, while your reporting system might be an `OLAP` (Online Analytical Processing) warehouse designed for complex queries.

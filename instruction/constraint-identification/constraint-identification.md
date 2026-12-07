@@ -63,6 +63,11 @@ Software is never deployed into a vacuum; it is deployed into a human culture.
 *   **Literacy and Language:** Is the solution designed for users who may have low digital literacy or who speak a dialect not supported by standard libraries?
 *   **Trust and Adoption:** In many communities, there is a deep-seated distrust of outside technology. If your solution requires users to input sensitive information, the social constraint of "trust" becomes a functional requirement for your UI/UX design.
 
+### Historical and Contextual Constraints
+Many constraints are consequences of a community's history rather than isolated technical problems. Government structure, colonial or economic path dependencies, conflict, disaster, religious norms, and systemic exclusion can shape infrastructure, privacy expectations, trust, resource availability, and institutional stability. A community that has experienced surveillance may reject identity collection even when it is technically simple. A region that has never had reliable landline infrastructure may require a mobile-first design rather than a desktop-first one.
+
+Use context to explain a constraint, but verify that explanation with stakeholders rather than assuming an outside perspective is complete. Research should remain constraint-focused: ask whether the historical factor changes an architecture, interface, data practice, or adoption requirement. Use oral histories, local historians, community leaders, and proxy reports when written records or census data are unavailable.
+
 ![socialDisruption.jpg](socialDisruption.jpg)
 
 ## Strategies for Identification and Mitigation
@@ -103,4 +108,4 @@ Once a constraint is identified, you have three primary ways to handle it:
 
 ## Summary
 
-Constraint identification is the act of defining the "fence" around your project. By identifying technical, legal, ethical, and social limitations early, you ensure that the solution you build is not only technically sound but also viable in the real world. Remember that in the research phase, finding a "deal-breaking" constraint is a success, not a failure. It allows you to pivot your strategy or move on to a more viable problem before significant resources are wasted. As you move into the next topic, Historical Appreciation, you will see how the history of a problem space often dictates the very constraints you have just identified.
+Constraint identification is the act of defining the "fence" around your project. By identifying technical, legal, ethical, social, and historically grounded limitations early, you ensure that the solution you build is not only technically sound but also viable in the real world. Remember that in the research phase, finding a "deal-breaking" constraint is a success, not a failure. It allows you to pivot your strategy or move on to a more viable problem before significant resources are wasted.
