@@ -188,10 +188,18 @@
           "type": "instruction",
           "path": "instruction/technology-probing/technology-probing.md",
           "id": "ed13b1df-f24f-47e5-82bc-05cab08afb4f",
+          "state": "published",
           "interactions": [
             "49731578-f265-48a7-9d37-785af0c58bfc"
           ],
           "description": "Evaluate and test potential technical stacks, third-party APIs, or frameworks via small spikes.\n\nCompile a list of technology we discovered from previous solutions and possible technology that we might work for our solution.\n\nResearch how it works, how rigid it is, how secure it is. If it has a good support base. How, expensive it is, will it be supported in the future. What would it cost us to reimplement or take ownership of it.\n\nTechnology probing could also cover algorithms and patterns we might need to implement ourselves.\n\nWe want to use existing quality, inexpensive, technology as much as possible but we need to evaluate it before we make assumptions "
+        },
+        {
+          "title": "Prototyping",
+          "type": "instruction",
+          "path": "instruction/prototyping/prototyping.md",
+          "id": "2ec9f6e0-b068-4047-94ba-cc88a02ca83a",
+          "description": "Build quick, low-fidelity prototypes to prove the flow of data and basic user interactions.\n\nKnowing that the technology works is a good foundations, but we also need to research hirer level questions such as will we be able to properly execute data ETL from beginning to end, or will the user comprehend complex UI interactions. \n\nThis sometimes requires very rough prototypes to be built and evaluated.\n\nGive examples of appropriate prototypes to create at the research level. \n\nCaution must be observed to make sure a dirty prototype does not turn into production work. Discuss techniques for avoiding this.\n\nDiscuss how AI can be used to build larger scale prototypes than just evaluating if a specific technology works.\n\nDiscuss how rapid deployment systems such as Vercel can be used to build Prototypes."
         }
       ]
     }
