@@ -211,6 +211,10 @@
     {
       "title": "Validate",
       "topics": []
+    },
+    {
+      "title": "Finalize",
+      "topics": []
     }
   ]
 }
