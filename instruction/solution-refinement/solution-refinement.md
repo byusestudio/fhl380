@@ -2,7 +2,7 @@
 
 ![Refinement Process comic](../../comic/solution-refinement.jpg)
 
-SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project. To be considered viable, the four pillars of a quality project must be kept in mind.
+Once a solution has been brainstormed it needs to be refined. SE Studio follows a process of generating and refining candidate solutions for real-world humanitarian or societal challenges. A candidate solution must be sufficiently detailed to meet the standards of an SE Studio project. To be considered viable, the four pillars of a quality project must be kept in mind.
 
 1.  **Address a significant societal need**
 2.  **Fill a gap**
