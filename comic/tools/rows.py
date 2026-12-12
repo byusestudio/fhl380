@@ -9,7 +9,7 @@ R = {
 "customer-identification":[(40,[60,40]),(60,[25,50,25])],
 "domain-definition":[(55,[100]),(45,[30,40,30])],
 "evidence-gathering":[(40,[100]),(60,[70,30])],
-"elevator-pitch":[(70,[100]),(30,[40,60])],
+"elevator-pitch":[(60,[100]),(40,[20,80])],
 "introduction-to-research":[(40,[62,38]),(25,[35,65]),(35,[45,55])],
 "previous-solutions":[(58,[62,38]),(42,[38,62])],
 "constraint-identification":[(34,[62,38]),(28,[68,32]),(38,[25,33,42])],

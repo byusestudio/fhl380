@@ -97,15 +97,20 @@ page("evidence-gathering","Evidence Gathering","instruction/evidence-gathering/e
    "Nurse Grace's balloon: \"WE LOST A PATIENT'S FILE AGAIN.\"")])
 
 page("elevator-pitch","Elevator Pitch","instruction/elevator-pitch/elevator-pitch.md",["office","clinic"],
- [pn("The elevator","1. YOU HAVE 30–60 SECONDS TO WIN SUPPORT.",
-   "Maya and an NGO director (an older man with silver hair, a short white beard, glasses, a gray suit and a red tie; clearly not Ben or Rosa) in a glass elevator. The floor buttons are four glowing cards: \"1 PROBLEM\", \"2 SOLUTION\", \"3 VALUE\", \"4 ASK\". A timer card: \"0:60\". Through the glass, a memory bubble of the clinic's empty medicine shelf.",
-   "Maya's balloon: \"RURAL CLINICS RUN OUT OF MEDICINE. WE BUILT A SIMPLE APP THAT WARNS THEM BEFORE IT HAPPENS.\""),
-  pn("Traps","2. SKIP THE JARGON.",
-   "Humorous beat. A kind grandmother squints at Jay reciting \"API! CI/CD! KUBERNETES!\". Small cards with red Xs: \"FEATURE DUMP\", \"JARGON\", \"MONOTONE\".",
-   "Grandmother's balloon: \"A KUBER-WHAT?\""),
-  pn("The ask","3. ALWAYS END WITH AN ASK.",
-   "The elevator doors open. The director smiles and checks his calendar.",
-   "Maya's balloon: \"DO YOU HAVE FIFTEEN MINUTES NEXT TUESDAY?\"", "Director's balloon: \"LET'S MEET.\"")])
+ # Panels come from the lesson's starred (⭐) headings: README workflow D.
+ [pn("Structure","1. IN 30–60 SECONDS: THE PROBLEM, THE SOLUTION, AND WHY IT'S BETTER.",
+   "HERO panel, wide. Maya pitches to an NGO director (an older man with silver hair, a short white beard, glasses, a gray suit and a red tie; clearly not Ben or Rosa) inside a glass elevator. Three floor buttons glow as large cards, left to right: \"PROBLEM (THE HOOK)\", \"SOLUTION (THE MEAT)\", \"VALUE (THE DIFFERENTIATION)\". A small timer card: \"30–60 SEC\". Through the glass, a memory bubble shows Nurse Grace at the clinic beside an empty medicine shelf. Place each of Maya's three balloons near its matching button card.",
+   "Maya's balloon 1: \"RURAL CLINICS RUN OUT OF MEDICINE WITHOUT WARNING.\"",
+   "Maya's balloon 2: \"OUR OFFLINE-FIRST APP WARNS THEM BEFORE SHELVES GO EMPTY.\"",
+   "Maya's balloon 3: \"UNLIKE COSTLY SYSTEMS, IT'S NEARLY FREE AND CLINIC-OWNED.\""),
+  pn("The ask","2. ALWAYS END WITH AN ASK.",
+   "Close-up. The elevator doors open; the same director smiles and checks a pocket calendar with no writing.",
+   "Maya's balloon: \"CAN WE MEET NEXT TUESDAY?\"",
+   "Director's balloon: \"LET'S MEET.\""),
+  pn("Traps","3. AVOID THREE TRAPS: FEATURE DUMP, JARGON, AND MONOTONE.",
+   "Three beats left to right, each with a red-X trap card and a green-check fix card. Beat 1: Jay is buried under a long unrolled scroll covered in tiny bullet icons (no words); cards \"FEATURE DUMP\" (red X) and \"ONE HERO FEATURE\" (green check). Beat 2: a kind grandmother with short white curls and a lavender cardigan squints at Jay, who recites jargon; cards \"JARGON\" (red X) and \"THE GRANDMA TEST\" (green check). Beat 3: Lina rehearses her pitch with energy while Ben gives a thumbs-up; cards \"MONOTONE\" (red X) and \"PRACTICE YOUR DELIVERY\" (green check).",
+   "Jay's balloon: \"API! CI/CD! KUBERNETES!\"",
+   "Grandmother's balloon: \"A KUBER-WHAT?\"")])
 
 page("introduction-to-research","Introduction to Research","instruction/introduction-to-research/introduction-to-research.md",["camp","clinic"],
  [pn("Reduce uncertainty","1. RESEARCH REDUCES UNCERTAINTY BEFORE WE BUILD.",

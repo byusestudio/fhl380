@@ -182,11 +182,11 @@ If the stars change later, run D again. `check.py` reports the lesson as changed
 
 ### Doing it in Chrome (what worked)
 
-- Pillow is needed by `wire.py` and `save.py`. If `python3` can't import `PIL`, make a venv in the scratchpad, install `pillow` there, and run those two scripts with it.
+- Pillow is needed by `wire.py` and `save.py`. If `python3` can't import `PIL`, make a venv in a temporary folder (the scratchpad, or `mktemp -d` under `$TMPDIR` if there is none), install `pillow` there, and run those two scripts with it.
 - On chatgpt.com, switch the top toggle to **Chat** (not Work) before starting.
 - Upload the references through the hidden "Attach files" file input. Don't click the upload button, because it opens a file picker you can't use.
 - Put the prompt in the composer with `document.execCommand('insertText', false, text)` after clearing it. A synthetic paste event doesn't work. Check the composer's text length before sending.
-- When the image is done (alt "Generated image 1"), download it by fetching its `blob:` URL in the page and clicking a temporary link with `download="<slug>-attempt<N>.png"`. It lands in `~/Downloads`. After `save.py`, delete it.
+- When the image is done (alt "Generated image 1"; search the whole document, because it isn't always inside `<main>`), download it by fetching its `blob:` URL in the page and clicking a temporary link with `download="<slug>-attempt<N>.png"`. It lands in `~/Downloads`. After `save.py`, delete it.
 - Inspect the image by cropping each panel, so small text can be read.
 
 ### Common failures seen so far

@@ -57,11 +57,11 @@
  },
  "elevator-pitch": {
   "source": "instruction/elevator-pitch/elevator-pitch.md",
-  "lesson_commit": "7a28022",
-  "lesson": "100102c270b7d70d",
-  "page": "6459885a3d5e3904",
-  "image": "bdef39f57657e8b0",
-  "recorded": "2026-12-07"
+  "lesson_commit": "f4d6afa",
+  "lesson": "631cd456e2b18e06",
+  "page": "2d8eae2bfc16c950",
+  "image": "501aed75829bfc51",
+  "recorded": "2026-12-12"
  },
  "evidence-gathering": {
   "source": "instruction/evidence-gathering/evidence-gathering.md",

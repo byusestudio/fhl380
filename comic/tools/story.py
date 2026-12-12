@@ -26,7 +26,7 @@ BEATS = {
  "customer-identification": "Customer identification: the team narrows to a primary customer, maps stakeholders, and lets a persona shape the design (offline-first, SMS).",
  "domain-definition": "Domain definition: Maya maps the domain with Rosa and a supply manager: entities, workflows, and a bounded context.",
  "evidence-gathering": "Evidence gathering: Maya turns Jay's hunch into a justified frame; the team gathers evidence five ways (interviews, surveys, artifacts and observation, secondary research, history and culture) and pairs Nurse Grace's story with the numbers.",
- "elevator-pitch": "Elevator pitch: Maya pitches the app to an NGO director in an elevator and gets a meeting; Jay learns to skip jargon.",
+ "elevator-pitch": "Elevator pitch: in an elevator Maya pitches the app to an NGO director (problem, solution, value), ends with an ask and gets a meeting; Jay learns the three traps (feature dump, jargon, monotone).",
  "introduction-to-research": "Research intro: Maya lights up the unknowns; Jay builds small proofs of concept; AI helps but people check.",
  "previous-solutions": "Previous solutions: the team studies past attempts and picks \"just right\" technology, writing down why.",
  "constraint-identification": "Constraints: the team names technical, legal, ethical, social and historical constraints with Nurse Grace and a clinic elder, whose oral history turns into MOBILE-FIRST and NO ID COLLECTION, and plans a small pilot.",

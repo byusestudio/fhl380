@@ -60,7 +60,7 @@ Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordabl
 - **Customer Identification**: Customer identification: the team narrows to a primary customer, maps stakeholders, and lets a persona shape the design (offline-first, SMS).
 - **Domain Definition**: Domain definition: Maya maps the domain with Rosa and a supply manager: entities, workflows, and a bounded context.
 - **Evidence Gathering**: Evidence gathering: Maya turns Jay's hunch into a justified frame; the team gathers evidence five ways (interviews, surveys, artifacts and observation, secondary research, history and culture) and pairs Nurse Grace's story with the numbers.
-- **Elevator Pitch**: Elevator pitch: Maya pitches the app to an NGO director in an elevator and gets a meeting; Jay learns to skip jargon.
+- **Elevator Pitch**: Elevator pitch: in an elevator Maya pitches the app to an NGO director (problem, solution, value), ends with an ask and gets a meeting; Jay learns the three traps (feature dump, jargon, monotone).
 - **Introduction to Research**: Research intro: Maya lights up the unknowns; Jay builds small proofs of concept; AI helps but people check.
 - **Previous Solutions**: Previous solutions: the team studies past attempts and picks "just right" technology, writing down why.
 - **Constraint Identification**: Constraints: the team names technical, legal, ethical, social and historical constraints with Nurse Grace and a clinic elder, whose oral history turns into MOBILE-FIRST and NO ID COLLECTION, and plans a small pilot.
