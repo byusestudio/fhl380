@@ -65,11 +65,11 @@
  },
  "evidence-gathering": {
   "source": "instruction/evidence-gathering/evidence-gathering.md",
-  "lesson_commit": "ad48743",
-  "lesson": "77e5419808095a4c",
-  "page": "6d823cfefde8d7d5",
-  "image": "b6629041e45c4674",
-  "recorded": "2026-12-07"
+  "lesson_commit": "3c93e18",
+  "lesson": "7afaa74f421b2689",
+  "page": "16ba4b537ebbbd7a",
+  "image": "5230cfded8ee89d5",
+  "recorded": "2026-12-12"
  },
  "home": {
   "source": "README.md",

@@ -83,20 +83,18 @@ page("domain-definition","Domain Definition","instruction/domain-definition/doma
    "A fence labeled \"BOUNDED CONTEXT\" around core boxes; an \"HR MODULE\" box outside with a red X. A \"NOTIFICATION\" box plugs into \"SMS\", \"EMAIL\", \"PUSH\". Sign: \"AS-IS → TO-BE\".",
    "Jay's balloon: \"ADD THE REST LATER.\"")])
 
-page("evidence-gathering","Evidence Gathering","instruction/evidence-gathering/evidence-gathering.md",["clinic","camp"],
- [pn("Why and how many","1. TURN A HUNCH INTO EVIDENCE: QUALITATIVE TELLS US WHY, QUANTITATIVE TELLS US HOW MANY.",
-   "Tall panel. Top: Nurse Grace tells Maya a story. Bottom: a bar chart card \"RECORDS LOST PER MONTH\" and a survey card \"n = 50\".",
-   "Nurse Grace's balloon: \"LAST WEEK WE LOST A PATIENT'S FILE AGAIN.\""),
-  pn("Methods","2. GATHER EVIDENCE FOUR WAYS.",
-   "Four icon cards: \"INTERVIEWS\", \"SURVEYS\", \"OBSERVATION\", \"SECONDARY RESEARCH\". Maya quietly shadows a clinic worker.",
-   "Maya's balloon: \"TELL ME ABOUT A TIME THE SYSTEM GOT IN YOUR WAY.\""),
-  pn("Tagging","3. TAG QUOTES TO FIND PATTERNS.",
-   "Sticky-note quotes with colored tags \"SECURITY\", \"PRIVACY\", \"SPEED\"; a tally circles SECURITY as the most common."),
-  pn("Triangulate","4. WHEN SOURCES AGREE, THE EVIDENCE IS STRONG.",
-   "A triangle: \"INTERVIEWS: FORM IS CONFUSING\", \"ANALYTICS: 45% QUIT HALFWAY\", \"OBSERVATION: USERS ASK FOR HELP\", pointing to center \"FIX THE FORM\"."),
-  pn("Example","5. EXAMPLE: LITERACY TRACKING IN REFUGEE CAMPS.",
-   "CASE STUDY. A field worker carries paper folders between tents. Cards: \"3 INTERVIEWS: PROGRESS LOST BETWEEN CAMPS\" + \"SURVEY OF 25: 72% LOSE A REPORT MONTHLY\" → \"JUSTIFIED FRAME\".",
-   "Maya's balloon: \"STORIES PLUS NUMBERS MAKE A DEFENSIBLE CASE.\"")])
+page("evidence-gathering","Evidence Gathering","instruction/evidence-gathering/evidence-gathering.md",["clinic","camp","village"],
+ # Panels come from the lesson's starred (⭐) headings: README workflow D.
+ [pn("Hunch to frame","1. EVIDENCE TURNS A HUNCH INTO A JUSTIFIED FRAME.",
+   "Wide panel at the relief camp, read left to right. On the left, Jay points confidently at a wobbly thought cloud labeled \"HUNCH\". Blue arrows lead through three check cards: \"THE PROBLEM\", \"THE PEOPLE\", \"THE SOLUTION\". On the right, Maya holds up a sturdy wooden picture frame labeled \"JUSTIFIED FRAME\" with a green check.",
+   "Jay's balloon: \"I'M SURE I KNOW WHAT THEY NEED.\"",
+   "Maya's balloon: \"LET'S PROVE IT WITH EVIDENCE.\""),
+  pn("Methods","2. GATHER EVIDENCE FIVE WAYS. PICK THE METHOD THAT FITS YOUR GOAL.",
+   "HERO panel: five small scenes side by side, each with a label tag. \"INTERVIEWS\": Maya interviews Nurse Grace at the clinic. \"SURVEYS\": Lina hands clinic staff a tablet showing a five-star scale \"RATE 1–5\". \"ARTIFACTS & OBSERVATION\": Jay quietly shadows a clinic worker (a stocky older man with a gray mustache and a brown vest) who writes on a paper form with a taped-on sticky note. \"SECONDARY RESEARCH\": Ben reads a stack of reports with blank covers. \"HISTORY & CULTURE\": in the village, an elderly woman with a white headscarf and a green shawl tells Rosa a story while Rosa takes notes.",
+   "Maya's balloon: \"CAN YOU DESCRIBE A TIME THE SYSTEM GOT IN YOUR WAY?\""),
+  pn("Why and how many","3. QUALITATIVE SHOWS WHY AND HOW. QUANTITATIVE SHOWS WHAT AND HOW MANY.",
+   "Split panel. Top half, tag \"QUALITATIVE\": Nurse Grace holds an empty paper folder, frustrated. Bottom half, tag \"QUANTITATIVE\": a bar chart card \"RECORDS LOST PER MONTH\" (bars with no numbers) and a survey card \"50 USERS RATE IT 1–10\".",
+   "Nurse Grace's balloon: \"WE LOST A PATIENT'S FILE AGAIN.\"")])
 
 page("elevator-pitch","Elevator Pitch","instruction/elevator-pitch/elevator-pitch.md",["office","clinic"],
  [pn("The elevator","1. YOU HAVE 30–60 SECONDS TO WIN SUPPORT.",

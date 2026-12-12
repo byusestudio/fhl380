@@ -8,7 +8,7 @@ R = {
 "justification-defensibility":[(35,[30,70]),(25,[100]),(40,[25,45,30])],
 "customer-identification":[(40,[60,40]),(60,[25,50,25])],
 "domain-definition":[(55,[100]),(45,[30,40,30])],
-"evidence-gathering":[(55,[35,65]),(45,[25,45,30])],
+"evidence-gathering":[(40,[100]),(60,[70,30])],
 "elevator-pitch":[(70,[100]),(30,[40,60])],
 "introduction-to-research":[(40,[62,38]),(25,[35,65]),(35,[45,55])],
 "previous-solutions":[(58,[62,38]),(42,[38,62])],

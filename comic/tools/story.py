@@ -25,7 +25,7 @@ BEATS = {
  "justification-defensibility": "Justification: the team weighs need, return, cost and risk and interviews Rosa as a friendly skeptic.",
  "customer-identification": "Customer identification: the team narrows to a primary customer, maps stakeholders, and lets a persona shape the design (offline-first, SMS).",
  "domain-definition": "Domain definition: Maya maps the domain with Rosa and a supply manager: entities, workflows, and a bounded context.",
- "evidence-gathering": "Evidence gathering: Nurse Grace's story plus numbers; the team triangulates interviews, analytics and observation.",
+ "evidence-gathering": "Evidence gathering: Maya turns Jay's hunch into a justified frame; the team gathers evidence five ways (interviews, surveys, artifacts and observation, secondary research, history and culture) and pairs Nurse Grace's story with the numbers.",
  "elevator-pitch": "Elevator pitch: Maya pitches the app to an NGO director in an elevator and gets a meeting; Jay learns to skip jargon.",
  "introduction-to-research": "Research intro: Maya lights up the unknowns; Jay builds small proofs of concept; AI helps but people check.",
  "previous-solutions": "Previous solutions: the team studies past attempts and picks \"just right\" technology, writing down why.",
