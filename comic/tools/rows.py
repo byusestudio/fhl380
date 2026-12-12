@@ -1,7 +1,7 @@
 R = {
 "solution-brainstorming":[(60,[18,52,30]),(40,[40,35,25])],
 "solution-refinement":[(30,[100]),(40,[60,40]),(30,[35,65])],
-"checkpoints":[(30,[100]),(35,[45,25,30]),(35,[30,70])],
+"checkpoints":[(40,[60,40]),(60,[100])],
 "cohort-repository":[(62,[100]),(38,[35,65])],
 "introduction-to-framing":[(65,[70,30]),(35,[40,60])],
 "problem-identification":[(55,[25,75]),(45,[30,40,30])],

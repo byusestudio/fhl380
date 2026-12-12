@@ -68,21 +68,13 @@ page("solution-refinement","Refinement Process","instruction/solution-refinement
    "Maya's balloon: \"FROM MANY IDEAS TO ONE MISSION!\"")])
 
 page("checkpoints","Checkpoints","instruction/checkpoints/checkpoints.md",["camp","clinic"],
- [pn("Three checkpoints","1. THREE MAJOR CHECKPOINTS TAKE A PROJECT FROM IDEA TO PRODUCTION.",
-   "Wide timeline across a hillside: \"1 SOLUTION DEFINITION\" (proposal with lightbulb), \"2 MVP DEPLOYMENT\" (laptop with </>), \"3 ENTERPRISE DEPLOYMENT\" (server with check). Maya strides along it.",
-   "Maya's balloon: \"WE PROVE IT'S READY AT EVERY STAGE.\""),
-  pn("Solution definition","2. AGREE ON THE PROBLEM, SCOPE, ARCHITECTURE, AND GOALS.",
-   "A proposal board: \"PROBLEM\", \"STAKEHOLDERS\", \"REQUIREMENTS\", \"ARCHITECTURE\". Arrow chips: \"SUBMIT → REVIEW → PITCH → REVISE\". Peers, Ben, and a faculty member give feedback.",
-   "Ben's balloon: \"FEEDBACK IS FOR GROWTH, NOT A POPULARITY VOTE.\""),
-  pn("Skeleton","3. BUILD THE PLUMBING AND DEPLOY A WALKING SKELETON.",
-   "Jay and Lina at laptops. Icon cards: \"REPOSITORY\", \"CLOUD\", \"CI/CD\", \"TESTS\", \"MONITORING\". A pipeline: \"CODE → BUILD → TEST → DEPLOY\". Screen: \"CLINIC SUPPLY APP (SKELETON)\".",
-   "Jay's balloon: \"THE PIPELINE WORKS!\""),
-  pn("Beta","4. RELEASE TO REAL USERS AND LEARN.",
-   "Nurse Grace tries the beta on a tablet while Maya takes notes. Small cards: \"LOW BANDWIDTH\", \"SPOTTY SIGNAL\", \"OFFLINE SYNC\".",
-   "Nurse Grace's balloon: \"THIS PART IS CLEAR. THIS SCREEN NEEDS WORK.\""),
-  pn("Harden","5. HARDEN IT.",
-   "Four small badge cards with checks: \"SECURITY\", \"ACCESSIBILITY\", \"PERFORMANCE\", \"RECOVERY\". Lina runs an outage drill.",
-   "Lina's balloon: \"READY MEANS SAFE, USABLE, AND RELIABLE.\""),
-  pn("Go live","6. PASS THE GATE, GO LIVE, AND KEEP IMPROVING.",
-   "Wide panel. A gate card \"ALL CHECKS PASS\" splits to \"GO\" (green) and \"FIX FIRST\" (red). The team celebrates as a \"LIVE MONITORING\" screen shows healthy green bars. Clinic staff use the app in the background.",
-   "Maya's balloon: \"WE'RE LIVE, AND STILL RESPONSIBLE FOR HOW IT WORKS.\"")])
+ # Panels come from the lesson's starred (⭐) headings: README workflow D, planned with tools/stars.py.
+ [pn("Sequence checkpoints","1. THREE SEQUENCE CHECKPOINTS TAKE A PROJECT FROM IDEA TO PRODUCTION.",
+   "A road winds up a hillside past the relief camp through three wooden gates, each with a sign: \"1. SOLUTION DEFINITION\" (blueprint icon), \"2. MVP DEPLOYMENT\" (laptop icon), \"3. ENTERPRISE DEPLOYMENT\" (server icon). Beside each gate is a small evidence card: \"ARCHITECTURE + SIGN-OFF\", \"PROTOTYPE + USER TESTING\", \"SECURITY + MONITORING\". Maya walks up to the first gate holding a folder of evidence (folder has no title).",
+   "Maya's balloon: \"EACH GATE NEEDS EVIDENCE BEFORE WE MOVE ON.\""),
+  pn("Working checkpoints","2. WORKING CHECKPOINTS SPLIT EACH STAGE INTO TIMED BLOCKS WITH FEEDBACK.",
+   "Lina holds up a large wall calendar titled \"FRAMING: 3 WEEKS\" with three columns: \"WEEK 1: MENTOR\", \"WEEK 2: PEER TEAM\", \"WEEK 3: COHORT\", each with a small icon (one person, a small group, a crowd). Ben points at week 1.",
+   "Ben's balloon: \"THREE WEEKS, THREE FEEDBACK POINTS.\""),
+  pn("Working cycle","3. EVERY WORKING CHECKPOINT FOLLOWS THE SAME CYCLE.",
+   "HERO panel, wide, in the relief camp. Five stations left to right joined by big blue arrows, each with a numbered sign: \"1. SUBMIT\" (Jay pushes the deliverables from his laptop to a team repository, shown as an upload arrow into a folder icon), \"2. REVIEW\" (a peer team of students in orange vests holds three cards \"STRENGTH\", \"QUESTION\", \"NEXT STEP\"; Ben coaches; a faculty member marks a rubric; the faculty member is a tall older man with a white beard, a navy cardigan, and a lanyard), \"3. RESPOND AND REVISE\" (Lina assigns task cards on a blank board while Maya edits the proposal), \"4. PITCH\" (Maya presents to the seated cohort; the screen shows only a simple clinic-and-supply-crate icon), \"5. SELECT\" (the same faculty member narrows a row of untitled proposal folders using a checklist card \"PUBLISHED CRITERIA\"; a ballot box with a red X sits aside).",
+   "Faculty member's balloon: \"WE CHOOSE ON CRITERIA AND EVIDENCE, NOT POPULARITY.\"")])

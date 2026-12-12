@@ -6,6 +6,7 @@ All page prompts, `STYLE.md`, `cast.prompt.md`, and the layout wireframes are ge
 python3 comic/tools/render.py comic              # rewrites comic/<slug>.prompt.md, cast.prompt.md, STYLE.md, index.html (viewer)
 python3 comic/tools/wire.py comic/layouts <slug> ... # rewrites those pages' wireframes (needs Pillow); none = all pages
 python3 comic/tools/save.py <download> <slug>     # save a generated image as comic/<slug>.jpg (or 'cast')
+python3 comic/tools/stars.py <topic>             # plan a page from the lesson's ⭐ headings (README workflow D)
 python3 comic/tools/check.py                     # missing pages, changed lessons, unrecorded images
 python3 comic/tools/check.py --record <slug> ... # after approving an image ("all" for every page)
 ```
@@ -18,4 +19,5 @@ python3 comic/tools/check.py --record <slug> ... # after approving an image ("al
 - `boxes.py`: exact panel boxes (pages without one, i.e. the cover, use the `layout="..."` text in their `page(...)` call). `home` keeps its own column layout here; rows from `rows.py` override the rest.
 - `render.py` / `wire.py`: write the prompts and the wireframe PNGs.
 - `save.py`: saves a downloaded image into `comic/` as JPEG (quality 90) under the page's file name.
+- `stars.py`: lists a lesson's starred (⭐) sections, scores how significant each is, and suggests a `rows.py` layout with the most significant one as the hero.
 - `check.py`: compares `course.json`, the lessons, the page entries, and the images against `comic/sources.json`.

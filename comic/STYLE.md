@@ -52,7 +52,7 @@ Ongoing story: the cohort's project is the "CLINIC SUPPLY NETWORK", an affordabl
 - **Home: A Journey of Engineering and Service**: Home: the cohort sets off from campus toward the camp; Rosa frames the need; at the end the app is deployed at Nurse Grace's clinic (a flash-forward).
 - **Solution Brainstorming**: Brainstorming: the team filters ideas through the four pillars and picks the Clinic Supply Network, splits it into modules, and aims for one-script setup.
 - **Refinement Process**: Refinement: small teams pitch, related ideas merge, the Clinic Supply Network is chosen and the cohort reorganizes into feature and structural teams.
-- **Checkpoints**: Checkpoints: the project's road from solution definition to MVP (walking skeleton, beta with Nurse Grace) to enterprise hardening and go-live.
+- **Checkpoints**: Checkpoints: the team sees the three sequence checkpoints ahead (solution definition, MVP deployment, enterprise deployment), plans a 3-week Framing block with mentor, peer and cohort feedback, and runs the working cycle: submit, review, respond and revise, pitch, select.
 - **SE Studio Repositories**: Repositories: the cohort repository tracks the work; the solution repository holds code and scripts so the app deploys the same everywhere.
 - **Introduction to Framing**: Framing: Maya stops the tech talk and frames the problem from Nurse Grace's view; Jay's "cool tech" hammer is put down.
 - **Problem Identification**: Problem identification: five whys at the clinic lead to the root cause (reporting ignores rural realities); Lina writes a problem statement.

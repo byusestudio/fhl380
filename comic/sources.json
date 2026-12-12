@@ -1,4 +1,28 @@
 {
+ "checkpoints": {
+  "source": "instruction/checkpoints/checkpoints.md",
+  "lesson_commit": "8bffe24",
+  "lesson": "adce261eeb5f0992",
+  "page": "32cee9be6e4ab568",
+  "image": "c9de76d45095c185",
+  "recorded": "2026-12-12"
+ },
+ "cohort-repository": {
+  "source": "instruction/cohort-repository/cohort-repository.md",
+  "lesson_commit": "3414920",
+  "lesson": "a15372b522da7bd0",
+  "page": "89fb0b3474abeab7",
+  "image": "9c7fbd209a26ec2c",
+  "recorded": "2026-12-07"
+ },
+ "constraint-identification": {
+  "source": "instruction/constraint-identification/constraint-identification.md",
+  "lesson_commit": "ad48743",
+  "lesson": "3cb174fb71f09ddd",
+  "page": "e9c28dab1b128f09",
+  "image": "08abba67e5047888",
+  "recorded": "2026-12-07"
+ },
  "cover": {
   "source": "README.md",
   "lesson_commit": "ff809ab",
@@ -7,12 +31,92 @@
   "image": "83cef527602bef7c",
   "recorded": "2026-12-07"
  },
+ "customer-identification": {
+  "source": "instruction/customer-identification/customer-identification.md",
+  "lesson_commit": "ca488d7",
+  "lesson": "fb93ee6b39d01bd3",
+  "page": "0ac89ad5d999f142",
+  "image": "1f4bf85e0dece54b",
+  "recorded": "2026-12-07"
+ },
+ "data-collection": {
+  "source": "instruction/data-collection/data-collection.md",
+  "lesson_commit": "7302ddf",
+  "lesson": "b77329dfdfe89f66",
+  "page": "365c82de57241bb4",
+  "image": "c86700ae3dd23fc8",
+  "recorded": "2026-12-07"
+ },
+ "domain-definition": {
+  "source": "instruction/domain-definition/domain-definition.md",
+  "lesson_commit": "d5f2f80",
+  "lesson": "8c141c2a0d3d3dd8",
+  "page": "a32855408055f4dc",
+  "image": "1ef204ea12d6d538",
+  "recorded": "2026-12-07"
+ },
+ "elevator-pitch": {
+  "source": "instruction/elevator-pitch/elevator-pitch.md",
+  "lesson_commit": "7a28022",
+  "lesson": "100102c270b7d70d",
+  "page": "6459885a3d5e3904",
+  "image": "bdef39f57657e8b0",
+  "recorded": "2026-12-07"
+ },
+ "evidence-gathering": {
+  "source": "instruction/evidence-gathering/evidence-gathering.md",
+  "lesson_commit": "ad48743",
+  "lesson": "77e5419808095a4c",
+  "page": "6d823cfefde8d7d5",
+  "image": "b6629041e45c4674",
+  "recorded": "2026-12-07"
+ },
  "home": {
   "source": "README.md",
   "lesson_commit": "ff809ab",
   "lesson": "616355275e4f7cf9",
   "page": "4d2248d6148e6ac6",
   "image": "06b2381864afe32d",
+  "recorded": "2026-12-07"
+ },
+ "introduction-to-framing": {
+  "source": "instruction/introduction-to-framing/introduction-to-framing.md",
+  "lesson_commit": "5cf00a3",
+  "lesson": "88038da40637aadb",
+  "page": "9421b619bf84a9e2",
+  "image": "68d71657875c0e07",
+  "recorded": "2026-12-07"
+ },
+ "introduction-to-research": {
+  "source": "instruction/introduction-to-research/introduction-to-research.md",
+  "lesson_commit": "eab5e25",
+  "lesson": "513e6d07b70f461b",
+  "page": "93688260dc7f8076",
+  "image": "57db7329b7b77a47",
+  "recorded": "2026-12-07"
+ },
+ "justification-defensibility": {
+  "source": "instruction/justification-defensibility/justification-defensibility.md",
+  "lesson_commit": "fcc2ed4",
+  "lesson": "c72895b2e30ef455",
+  "page": "4faad495a84f2288",
+  "image": "1b227a5dbb486fdd",
+  "recorded": "2026-12-07"
+ },
+ "previous-solutions": {
+  "source": "instruction/previous-solutions/previous-solutions.md",
+  "lesson_commit": "f5afc09",
+  "lesson": "a0076062d2379104",
+  "page": "fd07f676866c3587",
+  "image": "1b28704dadeee686",
+  "recorded": "2026-12-07"
+ },
+ "problem-identification": {
+  "source": "instruction/problem-identification/problem-identification.md",
+  "lesson_commit": "022519d",
+  "lesson": "69b80c12c4b135a1",
+  "page": "538066dad32fe48c",
+  "image": "036d8b944dfb47c1",
   "recorded": "2026-12-07"
  },
  "solution-brainstorming": {
@@ -29,110 +133,6 @@
   "lesson": "35690c75a88522bd",
   "page": "72e9a136c32baeff",
   "image": "e9b11584e7cb144b",
-  "recorded": "2026-12-07"
- },
- "checkpoints": {
-  "source": "instruction/checkpoints/checkpoints.md",
-  "lesson_commit": "d8abe45",
-  "lesson": "7e98a77227c6d114",
-  "page": "431aa5297fe9e5a4",
-  "image": "27514696f41687ba",
-  "recorded": "2026-12-07"
- },
- "cohort-repository": {
-  "source": "instruction/cohort-repository/cohort-repository.md",
-  "lesson_commit": "3414920",
-  "lesson": "a15372b522da7bd0",
-  "page": "89fb0b3474abeab7",
-  "image": "9c7fbd209a26ec2c",
-  "recorded": "2026-12-07"
- },
- "introduction-to-framing": {
-  "source": "instruction/introduction-to-framing/introduction-to-framing.md",
-  "lesson_commit": "5cf00a3",
-  "lesson": "88038da40637aadb",
-  "page": "9421b619bf84a9e2",
-  "image": "68d71657875c0e07",
-  "recorded": "2026-12-07"
- },
- "problem-identification": {
-  "source": "instruction/problem-identification/problem-identification.md",
-  "lesson_commit": "022519d",
-  "lesson": "69b80c12c4b135a1",
-  "page": "538066dad32fe48c",
-  "image": "036d8b944dfb47c1",
-  "recorded": "2026-12-07"
- },
- "justification-defensibility": {
-  "source": "instruction/justification-defensibility/justification-defensibility.md",
-  "lesson_commit": "fcc2ed4",
-  "lesson": "c72895b2e30ef455",
-  "page": "4faad495a84f2288",
-  "image": "1b227a5dbb486fdd",
-  "recorded": "2026-12-07"
- },
- "customer-identification": {
-  "source": "instruction/customer-identification/customer-identification.md",
-  "lesson_commit": "ca488d7",
-  "lesson": "fb93ee6b39d01bd3",
-  "page": "0ac89ad5d999f142",
-  "image": "1f4bf85e0dece54b",
-  "recorded": "2026-12-07"
- },
- "domain-definition": {
-  "source": "instruction/domain-definition/domain-definition.md",
-  "lesson_commit": "d5f2f80",
-  "lesson": "8c141c2a0d3d3dd8",
-  "page": "a32855408055f4dc",
-  "image": "1ef204ea12d6d538",
-  "recorded": "2026-12-07"
- },
- "evidence-gathering": {
-  "source": "instruction/evidence-gathering/evidence-gathering.md",
-  "lesson_commit": "ad48743",
-  "lesson": "77e5419808095a4c",
-  "page": "6d823cfefde8d7d5",
-  "image": "b6629041e45c4674",
-  "recorded": "2026-12-07"
- },
- "elevator-pitch": {
-  "source": "instruction/elevator-pitch/elevator-pitch.md",
-  "lesson_commit": "7a28022",
-  "lesson": "100102c270b7d70d",
-  "page": "6459885a3d5e3904",
-  "image": "bdef39f57657e8b0",
-  "recorded": "2026-12-07"
- },
- "introduction-to-research": {
-  "source": "instruction/introduction-to-research/introduction-to-research.md",
-  "lesson_commit": "eab5e25",
-  "lesson": "513e6d07b70f461b",
-  "page": "93688260dc7f8076",
-  "image": "57db7329b7b77a47",
-  "recorded": "2026-12-07"
- },
- "previous-solutions": {
-  "source": "instruction/previous-solutions/previous-solutions.md",
-  "lesson_commit": "f5afc09",
-  "lesson": "a0076062d2379104",
-  "page": "fd07f676866c3587",
-  "image": "1b28704dadeee686",
-  "recorded": "2026-12-07"
- },
- "constraint-identification": {
-  "source": "instruction/constraint-identification/constraint-identification.md",
-  "lesson_commit": "ad48743",
-  "lesson": "3cb174fb71f09ddd",
-  "page": "e9c28dab1b128f09",
-  "image": "08abba67e5047888",
-  "recorded": "2026-12-07"
- },
- "data-collection": {
-  "source": "instruction/data-collection/data-collection.md",
-  "lesson_commit": "7302ddf",
-  "lesson": "b77329dfdfe89f66",
-  "page": "365c82de57241bb4",
-  "image": "c86700ae3dd23fc8",
   "recorded": "2026-12-07"
  }
 }

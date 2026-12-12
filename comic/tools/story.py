@@ -18,7 +18,7 @@ BEATS = {
  "home": "Home: the cohort sets off from campus toward the camp; Rosa frames the need; at the end the app is deployed at Nurse Grace's clinic (a flash-forward).",
  "solution-brainstorming": "Brainstorming: the team filters ideas through the four pillars and picks the Clinic Supply Network, splits it into modules, and aims for one-script setup.",
  "solution-refinement": "Refinement: small teams pitch, related ideas merge, the Clinic Supply Network is chosen and the cohort reorganizes into feature and structural teams.",
- "checkpoints": "Checkpoints: the project's road from solution definition to MVP (walking skeleton, beta with Nurse Grace) to enterprise hardening and go-live.",
+ "checkpoints": "Checkpoints: the team sees the three sequence checkpoints ahead (solution definition, MVP deployment, enterprise deployment), plans a 3-week Framing block with mentor, peer and cohort feedback, and runs the working cycle: submit, review, respond and revise, pitch, select.",
  "cohort-repository": "Repositories: the cohort repository tracks the work; the solution repository holds code and scripts so the app deploys the same everywhere.",
  "introduction-to-framing": "Framing: Maya stops the tech talk and frames the problem from Nurse Grace's view; Jay's \"cool tech\" hammer is put down.",
  "problem-identification": "Problem identification: five whys at the clinic lead to the root cause (reporting ignores rural realities); Lina writes a problem statement.",

@@ -4,7 +4,10 @@ This folder holds a comic-book version of the SE Studio course (`fhtl380`, a Mas
 
 - **A.** add pages for new topics,
 - **B.** revise pages when a lesson changes, and
-- **C.** change something that affects every page (style, cast, world).
+- **C.** change something that affects every page (style, cast, world), and
+- **D.** create or update one topic's page from the lesson's starred (⭐) headings.
+
+**Quick command.** When I say "create the comic for topic X" or "update the comic for topic X", follow **D** from start to finish for that topic. X can be the topic's title (as in `course.json`) or its slug.
 
 The two goals that matter most are that **each page teaches what its lesson actually says**, and that **every page looks and reads like the same comic** (same cast, world, running story, and style).
 
@@ -112,6 +115,29 @@ Lessons are in `instruction/<topic>/<topic>.md`; Home is the repo's `README.md`.
 2. Existing images are **not** regenerated automatically. Tell me which pages now disagree with the new rule and ask before regenerating more than a few. Changes to the "Decisions already made" need my OK first.
 3. If a cast member's look changes, regenerate `cast.jpg` first (prompt: `cast.prompt.md`), get my approval, then regenerate the pages they appear in.
 
+## D. Create or update a topic's comic from its starred headings
+
+This is what "create (or update) the comic for topic X" means. The lesson author marks the headings that matter most with a star emoji (for example `## Working Checkpoints ⭐`), and those headings decide the page's panels. It works the same whether the topic has a page or not: a new topic gets a new page, and an existing page is replaced. This replaces A.3's "pick the 2–7 ideas" step. Every other rule in A (text, cast, canon, layout) still applies.
+
+1. **Find the topic and plan from the stars.** From the repo root, run `python3 comic/tools/stars.py "<X>"`. It finds the topic in `course.json` by title or slug, and prints:
+   - each starred section (the heading and everything under it, up to the next heading at the same or a higher level),
+   - a significance score for each section,
+   - a suggested `rows.py` entry,
+   - and, if the page exists, its current panel count and layout.
+
+   Also read `comic/STYLE.md` (**Canon** and **Story so far**).
+2. **One panel per starred heading, in the lesson's order.** Three stars make three panels. Each panel teaches only what its section says, in the section's own terms: its names, steps, numbers and examples. Content under headings without a star stays off the page. Stop and ask if the lesson has no stars, only one, or more than 7.
+3. **Size the panels by significance.** The score counts the section's words, weighted by heading level (`##` 1.0, `###` 0.75, deeper 0.5), plus 10 for each list item or table row. The highest score gets the hero panel in its own full-width row. Panels before and after it share rows above and below, with widths in proportion to their scores. Use the suggestion unless a section clearly matters more than its length shows (for example, it names the framework the rest of the lesson hangs on). In that case change the layout and say why in your report. The layout rules in A.6 still apply.
+4. **Write the prompt.** In `tools/pages_*.py`, replace the topic's `page(...)` entry, or add one (in `pages_c.py` or later for a new topic). Put the comment `# Panels come from the lesson's starred (⭐) headings: README workflow D.` above the panels. Write it the A.4 and A.5 way, telling each section through the cast and the Clinic Supply Network where it fits. Then:
+   - put the suggested (or adjusted) layout in `rows.py`,
+   - add or update the topic's beat in `story.py` (and `CANON` if the page sets something later pages must respect),
+   - render: `python3 comic/tools/render.py comic` and `python3 comic/tools/wire.py comic/layouts <slug>`. Fix any WARNING, and read `<slug>.prompt.md` once as a student would.
+5. **Generate the comic** with the generation loop below. Check it, retry if needed, save it with `save.py`, and log it in `PROGRESS.md`. For an update, say in the Notes that the page was rebuilt from the ⭐ headings and what it replaced.
+6. **Link it in the lesson.** The image line `![<Title> comic](../../comic/<slug>.jpg)` goes directly under the lesson's `# ` heading, with a blank line on each side (A.10). If it's already there, leave it.
+7. **Record it.** Run `python3 comic/tools/check.py --record <slug>`, then `python3 comic/tools/check.py`, and report as in "When you're done". Include each panel's heading, score and size, and anything in the lesson that looked wrong (a typo, steps numbered out of order).
+
+If the stars change later, run D again. `check.py` reports the lesson as changed in the usual way.
+
 ## Character references
 
 - `maya.jpg` is attached to every page. It is only 166×164 pixels; the cast sheet shows Maya in more detail.
@@ -153,6 +179,15 @@ Lessons are in `instruction/<topic>/<topic>.md`; Home is the repo's `README.md`.
    - If the problem is layout, follow "Layout problems" below.
 7. Add or replace the page's row in `PROGRESS.md`: page, attempts, pass/fail per check, notes.
 8. Run `python3 comic/tools/check.py --record <slug>`.
+
+### Doing it in Chrome (what worked)
+
+- Pillow is needed by `wire.py` and `save.py`. If `python3` can't import `PIL`, make a venv in the scratchpad, install `pillow` there, and run those two scripts with it.
+- On chatgpt.com, switch the top toggle to **Chat** (not Work) before starting.
+- Upload the references through the hidden "Attach files" file input. Don't click the upload button, because it opens a file picker you can't use.
+- Put the prompt in the composer with `document.execCommand('insertText', false, text)` after clearing it. A synthetic paste event doesn't work. Check the composer's text length before sending.
+- When the image is done (alt "Generated image 1"), download it by fetching its `blob:` URL in the page and clicking a temporary link with `download="<slug>-attempt<N>.png"`. It lands in `~/Downloads`. After `save.py`, delete it.
+- Inspect the image by cropping each panel, so small text can be read.
 
 ### Common failures seen so far
 
