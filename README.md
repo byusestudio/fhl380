@@ -2,11 +2,18 @@
 
 ![cover](comic/cover.jpg)
 
-SE Studio combines the software engineering disciplinary pattern of engagement with the [Aims of BYU](https://aims.byu.edu/) to create an experiential, multi-semester program where students design, build, deploy, and manage enterprise-quality software for a humanitarian purpose.
+> **VISION**: Becoming the engineers who build the software the world needs.
+
+
+SE Studio is an immersive, multi-semester journey that fuses the [Aims of BYU](https://aims.byu.edu/) with a rigorous software engineering disciplinary pattern. Here, you will move beyond theory and disjoint algorithmic analysis to design, build, and manage enterprise-quality software dedicated to a humanitarian purpose.
+
+
+This studio provides a high-impact environment for mastering large-scale systems through professional practice. You will take complete ownership of the vision and deployment of a world-class open-source solution, moving beyond isolated assignments to build a system with genuine real-world utility. 
+
+By collaborating within a professional team structure, you will navigate the complexities of enterprise-grade oversight—balancing feature development with rigorous standards for security, DevOps, and quality. Ultimately, SE Studio prepares you to be job-ready, transforming you from a student into a professional capable of making immediate, sophisticated contributions to any engineering organization.
+
 
 ![Home comic](comic/home.jpg)
-
-> **VISION**: Create solutions that make a positive difference.
 
 
 ## Disciplinary Pattern
@@ -16,6 +23,7 @@ The entire program follows the recurring disciplinary pattern used in software e
 ![disciplinaryPattern.png](disciplinaryPattern.png)
 
 These activities are more than just project phases; they are the program’s underlying way of thinking and working. Students should repeatedly practice the complete cycle at different scales: while selecting a project, designing a feature, implementing a component, preparing a release, and evaluating the social impact of the system.
+
 
 | Pattern | Program Meaning | Typical Evidence |
 | :--- | :--- | :--- |
@@ -28,7 +36,7 @@ These activities are more than just project phases; they are the program’s und
 
 ## The Aims of a BYU Education
 
-The program also treats the [Aims of a BYU Education](https://aims.byu.edu/aims-of-a-byu-education) as foundational educational outcomes. BYU describes these aims as an education that is **spiritually strengthening, intellectually enlarging, character building, and leading to lifelong learning and service**. The studio provides repeated, concrete opportunities to develop and demonstrate each aim through meaningful technical work and service-oriented project outcomes.
+SE Studio also treats the [Aims of a BYU Education](https://aims.byu.edu/aims-of-a-byu-education) as foundational educational outcomes. BYU describes these aims as an education that is **spiritually strengthening, intellectually enlarging, character building, and leading to lifelong learning and service**. The studio provides repeated, concrete opportunities to develop and demonstrate each aim through meaningful technical work and service-oriented project outcomes.
 
 | BYU Aim | How the Program Supports the Aim | Examples of Student Evidence |
 | :--- | :--- | :--- |
