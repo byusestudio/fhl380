@@ -1,5 +1,5 @@
 R = {
-"solution-brainstorming":[(60,[18,52,30]),(40,[40,35,25])],
+"solution-brainstorming":[(40,[30,70]),(60,[70,30])],
 "solution-refinement":[(30,[100]),(40,[60,40]),(30,[35,65])],
 "checkpoints":[(40,[60,40]),(60,[100])],
 "cohort-repository":[(62,[100]),(38,[35,65])],

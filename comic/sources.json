@@ -121,11 +121,11 @@
  },
  "solution-brainstorming": {
   "source": "instruction/solution-brainstorming/solution-brainstorming.md",
-  "lesson_commit": "532a09d",
-  "lesson": "028674de10360c40",
-  "page": "ee4adc1ac6991e7d",
-  "image": "0180bff22af70595",
-  "recorded": "2026-12-07"
+  "lesson_commit": "f7c14a1",
+  "lesson": "1bd2634a93cab5a8",
+  "page": "4de17a29d3fa7cd1",
+  "image": "17d531dd190ae71b",
+  "recorded": "2026-12-12"
  },
  "solution-refinement": {
   "source": "instruction/solution-refinement/solution-refinement.md",

@@ -15,23 +15,28 @@ from rows import R
 
 STAR = re.compile(r"[⭐🌟★]")
 HEADING = re.compile(r"^(#{1,6})\s+(.*)$")
-LEVEL_WEIGHT = {2: 1.0, 3: 0.75}   # deeper headings weigh 0.5
+LEVEL_WEIGHT = {1: 1.0, 2: 1.0, 3: 0.75}   # deeper headings weigh 0.5
 
 def find_topic(name):
+    """Exact title or slug first; otherwise a unique partial match ("brainstorming" finds "Solution Brainstorming")."""
     key = name.strip().lower()
-    for t in topics():
-        slug = os.path.basename(os.path.dirname(t["path"]))
+    ts = [(t, os.path.basename(os.path.dirname(t["path"]))) for t in topics()]
+    for t, slug in ts:
         if key in (t["title"].lower(), slug):
             return t, slug
+    hits = [(t, slug) for t, slug in ts if key in t["title"].lower() or key.replace(" ", "-") in slug]
+    if len(hits) == 1: return hits[0]
+    if hits: sys.exit(f"{name!r} matches several topics: " + ", ".join(t["title"] for t, _ in hits))
     sys.exit(f"No topic titled or slugged {name!r} in course.json")
 
 def sections(md):
-    """Yield (level, heading, body) for every starred heading. A section runs to the next heading of the same or higher level."""
+    """Yield (level, heading, body) for every starred heading. A section runs to the next heading of the same or
+    higher level, or to the next starred heading, so a starred title (# ... ⭐) covers only its intro."""
     lines = md.splitlines()
     heads = [(i, len(m[1]), m[2]) for i, l in enumerate(lines) if (m := HEADING.match(l))]
     for k, (i, lvl, text) in enumerate(heads):
         if not STAR.search(text): continue
-        end = next((j for j, l2, _ in heads[k + 1:] if l2 <= lvl), len(lines))
+        end = next((j for j, l2, t2 in heads[k + 1:] if l2 <= lvl or STAR.search(t2)), len(lines))
         yield lvl, STAR.sub("", text).strip(), "\n".join(lines[i + 1:end])
 
 def score(lvl, body):
@@ -53,17 +58,24 @@ def chunk(xs, n=3):
     return [xs[i:i + n] for i in range(0, len(xs), n)]
 
 def suggest(scores):
-    """Rows in lesson order: the hero gets a full-width row; panels before and after it share rows above and below."""
+    """Rows in lesson order. The hero gets the tallest row. Panels before and after it share rows above and below,
+    except that a single panel on one side (when the other side has panels too) joins the hero's row at 30%,
+    so no row is a thin full-width strip."""
     if len(scores) == 1: return [(100, [100])]
     h = scores.index(max(scores))
-    before, after = chunk(scores[:h]), chunk(scores[h + 1:])
+    pre, post = scores[:h], scores[h + 1:]
+    hero_row = [100]
+    if pre and len(post) == 1: hero_row, post = [70, 30], []
+    elif post and len(pre) == 1: hero_row, pre = [30, 70], []
+    before, after = chunk(pre), chunk(post)
     others = before + after
+    if not others: return [(100, hero_row)]
     hero_h = 60 if len(others) == 1 else 50
     rest = sum(sum(r) for r in others)
     hs = [max(20, round((100 - hero_h) * sum(r) / rest / 5) * 5) for r in others]
     hero_h = 100 - sum(hs)
     out = [(hs[i], widths(r)) for i, r in enumerate(before)]
-    out.append((hero_h, [100]))
+    out.append((hero_h, hero_row))
     out += [(hs[len(before) + i], widths(r)) for i, r in enumerate(after)]
     return out
 

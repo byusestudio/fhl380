@@ -3,8 +3,8 @@
 
 # Facts every page must agree with. Add to this list when a page establishes something new.
 CANON = [
- "The cohort's project is the CLINIC SUPPLY NETWORK (also drawn as the \"CLINIC SUPPLY APP\" on screens): an affordable, shared, offline-first inventory app for rural clinics near the relief camp. It was chosen on the Solution brainstorming page and is the only project the cast works on.",
- "Modules (Solution brainstorming): INVENTORY, DELIVERY SCHEDULING, REPORTING, ONBOARDING & DOCS. Feature teams (Refinement process): COMMUNICATION, DATA MANAGEMENT, SCHEDULING; structural teams handle shared guardrails.",
+ "The cohort's project is the CLINIC SUPPLY NETWORK (also drawn as the \"CLINIC SUPPLY APP\" on screens): an affordable, shared, offline-first inventory app for rural clinics near the relief camp. It was chosen on the Solution brainstorming page (circled on the comparison board) and is the only project the cast works on.",
+ "The app's modules: INVENTORY, DELIVERY SCHEDULING, REPORTING, ONBOARDING & DOCS. Feature teams (Refinement process): COMMUNICATION, DATA MANAGEMENT, SCHEDULING; structural teams handle shared guardrails.",
  "Maya is the student hero and narrator. Ben is the mentor/instructor and hands out tools and lessons. Jay is the teammate who over-reaches for cool tech and learns better (comic relief). Lina is the steady, organized teammate. Rosa is the community partner (NGO side). Nurse Grace runs the rural clinic and is the primary end user.",
  "The clinic's pains: supplies run out without warning, paper records get lost, weak or no cell signal, power outages, old low-end phones.",
  "Design choices already made in the story: offline-first, lightweight, sends when the signal returns, local language, anonymous IDs, minimal data, one-script setup, near-zero hosting cost.",
@@ -16,7 +16,7 @@ CANON = [
 BEATS = {
  "cover": "Cover: Maya looks up at the six-stage engineering cycle over campus with the whole cast around her.",
  "home": "Home: the cohort sets off from campus toward the camp; Rosa frames the need; at the end the app is deployed at Nurse Grace's clinic (a flash-forward).",
- "solution-brainstorming": "Brainstorming: the team filters ideas through the four pillars and picks the Clinic Supply Network, splits it into modules, and aims for one-script setup.",
+ "solution-brainstorming": "Brainstorming: the cohort (12–50 engineers, ~10 hours a week each) filters ideas through the four pillars, compares example projects by infrastructure, deployment and community fit, picks the Clinic Supply Network with Nurse Grace, and uses AI to look for rivals, draft modules and estimate cost.",
  "solution-refinement": "Refinement: small teams pitch, related ideas merge, the Clinic Supply Network is chosen and the cohort reorganizes into feature and structural teams.",
  "checkpoints": "Checkpoints: the team sees the three sequence checkpoints ahead (solution definition, MVP deployment, enterprise deployment), plans a 3-week Framing block with mentor, peer and cohort feedback, and runs the working cycle: submit, review, respond and revise, pitch, select.",
  "cohort-repository": "Repositories: the cohort repository tracks the work; the solution repository holds code and scripts so the app deploys the same everywhere.",

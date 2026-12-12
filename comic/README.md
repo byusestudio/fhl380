@@ -119,15 +119,15 @@ Lessons are in `instruction/<topic>/<topic>.md`; Home is the repo's `README.md`.
 
 This is what "create (or update) the comic for topic X" means. The lesson author marks the headings that matter most with a star emoji (for example `## Working Checkpoints ⭐`), and those headings decide the page's panels. It works the same whether the topic has a page or not: a new topic gets a new page, and an existing page is replaced. This replaces A.3's "pick the 2–7 ideas" step. Every other rule in A (text, cast, canon, layout) still applies.
 
-1. **Find the topic and plan from the stars.** From the repo root, run `python3 comic/tools/stars.py "<X>"`. It finds the topic in `course.json` by title or slug, and prints:
-   - each starred section (the heading and everything under it, up to the next heading at the same or a higher level),
+1. **Find the topic and plan from the stars.** From the repo root, run `python3 comic/tools/stars.py "<X>"`. It finds the topic in `course.json` by title or slug, or by part of a title when only one topic matches ("brainstorming" finds "Solution brainstorming"). It prints:
+   - each starred section: the heading and everything under it, up to the next heading at the same or a higher level, or the next starred heading. So a starred title (`# Title ⭐`) covers only the lesson's intro,
    - a significance score for each section,
    - a suggested `rows.py` entry,
    - and, if the page exists, its current panel count and layout.
 
    Also read `comic/STYLE.md` (**Canon** and **Story so far**).
 2. **One panel per starred heading, in the lesson's order.** Three stars make three panels. Each panel teaches only what its section says, in the section's own terms: its names, steps, numbers and examples. Content under headings without a star stays off the page. Stop and ask if the lesson has no stars, only one, or more than 7.
-3. **Size the panels by significance.** The score counts the section's words, weighted by heading level (`##` 1.0, `###` 0.75, deeper 0.5), plus 10 for each list item or table row. The highest score gets the hero panel in its own full-width row. Panels before and after it share rows above and below, with widths in proportion to their scores. Use the suggestion unless a section clearly matters more than its length shows (for example, it names the framework the rest of the lesson hangs on). In that case change the layout and say why in your report. The layout rules in A.6 still apply.
+3. **Size the panels by significance.** The score counts the section's words, weighted by heading level (`##` 1.0, `###` 0.75, deeper 0.5), plus 10 for each list item or table row. The highest score gets the hero panel in the tallest row. Panels before and after it share rows above and below, with widths in proportion to their scores. When the hero has panels on both sides and one side has only a single panel, that panel shares the hero's row (hero 70%, neighbor 30%), so no row is a thin full-width strip. Use the suggestion unless a section clearly matters more than its length shows (for example, it names the framework the rest of the lesson hangs on). In that case change the layout and say why in your report. The layout rules in A.6 still apply.
 4. **Write the prompt.** In `tools/pages_*.py`, replace the topic's `page(...)` entry, or add one (in `pages_c.py` or later for a new topic). Put the comment `# Panels come from the lesson's starred (⭐) headings: README workflow D.` above the panels. Write it the A.4 and A.5 way, telling each section through the cast and the Clinic Supply Network where it fits. Then:
    - put the suggested (or adjusted) layout in `rows.py`,
    - add or update the topic's beat in `story.py` (and `CANON` if the page sets something later pages must respect),

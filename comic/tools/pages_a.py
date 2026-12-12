@@ -34,22 +34,19 @@ page("home","Home: A Journey of Engineering and Service","README.md",["campus","
    "Bottom banner: \"BUILD WITH COMPETENCE. SERVE WITH COMPASSION.\"")])
 
 page("solution-brainstorming","Solution Brainstorming","instruction/solution-brainstorming/solution-brainstorming.md",["camp","clinic"],
- [pn("Ideas","1. WHICH HUMANITARIAN PROJECT IS WORTH BUILDING TOGETHER?",
-   "The team in front of a whiteboard titled \"PROJECT IDEAS\" with sticky notes: \"DISASTER ALERTS\", \"MOBILE CLINIC\", \"FOOD PANTRY NETWORK\", \"CLINIC SUPPLY NETWORK\", \"VOLUNTEER COORDINATION\". Maya thinks, chin on hand.",
-   "Maya's balloon: \"WHICH IDEA WILL LAST?\""),
+ # Panels come from the lesson's starred (⭐) headings: README workflow D.
+ [pn("Worth solving","1. FIND A PROBLEM WORTH SOLVING THAT A BIG, PART-TIME TEAM CAN BUILD.",
+   "The cohort at a wooden worktable in the relief camp. Jay holds up a flashy sketch of a game app with a red X over it. Two small cards on the table: \"12–50 ENGINEERS\" (group icon) and \"~10 HOURS/WEEK EACH\" (clock icon).",
+   "Maya's balloon: \"NOT JUST COOL. IT HAS TO SERVE.\""),
   pn("Four pillars","2. FILTER EVERY IDEA THROUGH FOUR PILLARS.",
-   "Four tall cards side by side: \"REAL SOCIAL NEED\" (target icon), \"A GAP IN EXISTING TOOLS\" (magnifying glass), \"COMMUNITY FIT, NOT PROFIT\" (people), \"RIGHT-SIZED: 12–50 PEOPLE, ~10 HRS/WEEK\" (team icon). Arrows lead down to a green banner \"IDEAS THAT FIT MOVE FORWARD\"."),
-  pn("Pick","3. THE CLINIC SUPPLY NETWORK PASSES.",
-   "Maya and Ben in front of the clinic. A small card with four green checks.",
-   "Maya's balloon: \"RURAL CLINICS NEED AN AFFORDABLE, SHARED INVENTORY TOOL.\""),
-  pn("Modules","4. SPLIT IT INTO MODULES SO MANY PEOPLE CAN BUILD IN PARALLEL.",
-   "Two linked columns. Left \"MODULES\": \"INVENTORY\", \"DELIVERY SCHEDULING\", \"REPORTING\", \"ONBOARDING & DOCS\". Right \"TEAMS\": \"TEAM A\", \"TEAM B\", \"TEAM C\", \"TEAM D\", with arrows between. A cost card breaks the border: \"HOSTING $0 • DATABASE $0 • DOMAIN ~$1–5 • TOTAL ~$0–5/MONTH\" with a crossed-out server farm."),
-  pn("AI helps","5. AI HELPS EXPLORE. PEOPLE VERIFY.",
-   "Maya at her laptop with a friendly robot icon on screen. Cards: \"COMPARE EXISTING TOOLS\", \"SKETCH THE ARCHITECTURE\", \"ESTIMATE COST\", then \"VERIFY SOURCES\" with a green check.",
-   "Jay's balloon: \"TRUST, BUT CHECK.\""),
-  pn("MVP","6. START SMALL AND MAKE SETUP ONE SCRIPT.",
-   "Nurse Grace at the clinic with a tablet; a big green button \"DEPLOY (ONE-SCRIPT SETUP)\" and a small arrow card \"RUN ONE SCRIPT → APP READY\".",
-   "Nurse Grace's balloon: \"EASY TO SET UP, AND IT TRACKS OUR SUPPLIES!\"")])
+   "Four stone pillars in a row, each with a plaque: \"SOCIETAL NEED\" (heart icon), \"A GAP IN EXISTING SOLUTIONS\" (magnifying glass), \"COMMUNITY FIT, NOT PROFIT\" (people icon), \"SCOPE FOR THE COHORT\" (puzzle-pieces icon). Idea cards float toward them: a blank card with a game-controller icon bounces off with a red X; a card with a clinic-and-supply-crate icon passes through with a green check. Ben stands beside the pillars.",
+   "Ben's balloon: \"MISS ONE PILLAR AND THE PROJECT STRUGGLES.\""),
+  pn("Examples","3. EACH EXAMPLE MEETS A REAL NEED AT LOW COST.",
+   "HERO panel, wide, outside the clinic. The cohort, Rosa, and Nurse Grace gather around a big comparison board with four column headings: \"IDEA\", \"INFRASTRUCTURE\", \"DEPLOYMENT\", \"COMMUNITY FIT\". Rows: \"LOCAL FOOD PANTRY NETWORK\" | \"FREE TIER + PWA\" | \"LOW\" (green) | \"HIGH\"; \"OFFLINE MEDICAL REFERENCE\" | \"LOCAL-FIRST + P2P\" | \"MEDIUM\" (yellow) | \"HIGH\"; \"NEIGHBORHOOD EMERGENCY MESH\" | \"P2P OVER BLUETOOTH\" | \"HIGH\" (red) | \"HIGH\"; and a highlighted last row \"CLINIC SUPPLY NETWORK\" | \"LOCAL-FIRST + FREE TIER\" | \"LOW\" (green) | \"HIGH\", which Maya circles with a marker. No board title and no other words.",
+   "Nurse Grace's balloon: \"OUR CLINIC NEEDS THAT ONE!\""),
+  pn("AI multiplier","4. USE AI TO FIND RIVALS, DRAFT MODULES, AND ESTIMATE COST.",
+   "Jay at his laptop; the screen shows a friendly robot icon. Three small cards beside it: \"EXISTING SOLUTIONS?\", \"MODULES FOR 40+ DEVELOPERS\", \"COST AT 1,000 USERS\".",
+   "Jay's balloon: \"NOW MAKE IT CHEAPER AND MORE DECENTRALIZED.\"")])
 
 page("solution-refinement","Refinement Process","instruction/solution-refinement/solution-refinement.md",["camp"],
  [pn("Working blocks","1. EACH TEAM FRAMES A PROBLEM, THEN REFINES IT THROUGH FIVE 2–3 WEEK WORKING BLOCKS.",
