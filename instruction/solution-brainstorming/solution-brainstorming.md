@@ -42,12 +42,6 @@ For a humanitarian tool to be useful, it must be deployable by people who are no
 
 If the setup requires manual configuration of complex VPCs, database migrations, or manual SSL certificate management, the barrier to entry is too high.
 
-## Project Selection Logic
-
-The following diagram illustrates the decision-making process for vetting a project idea within the SE Studio framework.
-![projectIdeationFlow.jpg](projectIdeationFlow.jpg)
-
-
 ## Comparative Examples of Potential Projects
 
 To help you understand the types of projects that thrive in this environment, consider the following examples. Each targets a different humanitarian need while adhering to our constraints of low cost and high scalability.
