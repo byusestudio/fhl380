@@ -2,26 +2,28 @@
 
 ![Checkpoints comic](../../comic/checkpoints.jpg)
 
-The SE Studio Sequence is organized into three distinct milestones designed to guide a project from conceptualization to full-scale production. These checkpoints ensure that technical and business requirements are validated at each stage, providing a structured framework for managing risk and ensuring high-quality delivery throughout the development lifecycle.
+## Sequence Checkpoints
 
-| Major Checkpoint | Description | Evidence |
+The SE Studio Sequence is organized into three distinct sequence checkpoints designed to guide a project from conceptualization to full-scale production. These checkpoints ensure that technical and business requirements are validated at each stage, providing a structured framework for managing risk and ensuring high-quality delivery throughout the development lifecycle.
+
+| Sequence Checkpoint | Description | Evidence |
 | :--- | :--- | :--- |
 | **1. Solution Definition** | Establishes the project’s technical architecture, scope, and strategic goals to ensure alignment before development begins. | Architectural diagrams, requirement specifications, and stakeholder sign-off. |
 | **2. MVP Deployment** | Focuses on the launch of a Minimum Viable Product (MVP) to validate core functionality and gather user feedback in a staging environment. | Deployment logs, User Acceptance Testing (UAT) results, and functional prototype. |
 | **3. Enterprise Deployment** | Scales the solution for full production use, prioritizing security, high availability, and operational monitoring. | Production environment metrics, security audit reports, and performance monitoring dashboards. |
 
-By breaking down large-scale milestones into these smaller, manageable cycles, the SE Studio Sequence facilitates proactive risk mitigation and ensures that all stakeholders remain synchronized as the project advances toward enterprise-grade deployment.
+## Working Checkpoints
 
-### Minor Checkpoints
+Each of the sequence checkpoints are further subdivided into working checkpoints to ensure continuous momentum, proactive risk mitigation, and ensures that all stakeholders remain synchronized as the project advances toward enterprise-grade deployment.
 
-Each of the sequence checkpoints are further subdivided into periodic checkpoints to ensure continuous momentum and establish a rigorous feedback loop throughout the development cycle. These recurring sessions provide a structured opportunity for teams to align on evolving requirements, critique technical implementations for quality assurance, and celebrate incremental progress.
+Working checkpoints can be distinct or cyclical. Working checkpoints are defined by a specific time period and usually include multiple feedback points. For example, when working on the Framing working checkpoint, a period of 3 weeks is defined. After the first week a mentor reviews the deliverable artifact. After the second week a peer team reviews the deliverable artifact. At the conclusion of the third week the team presents the artifact to the entire cohort. 
 
-## 1. Solution Definition Checkpoints
+## 1. Solution Definition Working Checkpoints
 
-During the development of the solution definition the 5 working blocks serve as the primary checkpoints.
+For the solution definition sequence checkpoint, there the 5 working blocks that mirror the disciplinary pattern of engagement phases related to definition and validation.
 
 
-| Phase | Description |
+| Working checkpoints | Description |
 | :--- | :--- |
 | **Frame** | Defining the user's problem, objectives, success metrics, and identifying key stakeholders. |
 | **Research** | Gathering user insights, market data, and technical requirements to inform the solution. |
@@ -29,7 +31,7 @@ During the development of the solution definition the 5 working blocks serve as 
 | **Validation** | Testing the design against user needs and technical constraints to ensure it works as intended. |
 | **Finalization** | Polishing the assets, completing documentation, and handoff for production developlment. |
 
-During each block individual teams validate and enhance their proposals through the following process:
+During each working checkpoint, individual teams validate and enhance their proposals through the following process:
 
 1.  **Submit:** Each team pushes its deliverables to its assigned GitHub team repository.
 2.  **Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences. Faculty review the artifacts against the rubric to provide formal written guidance.
@@ -54,7 +56,7 @@ In the context of project checkpoints, what is the primary purpose of conducting
   You've got it! The core goal of these reviews is to step outside of your "bubble." By presenting to peers and the public, you receive feedback that helps you see the project through different eyes, allowing you to strengthen your arguments and fix issues before the final delivery.
 ```
 
-## 2. MVP Deployment Checkpoints
+## 2. MVP Deployment Working Checkpoints
 
 The transition from a theoretical Solution Definition to a functional Minimum Viable Product (MVP) is a critical checkpoint in the product development lifecycle. This phase is characterized by the transformation of concepts into a living system. Instead of focusing solely on high-level features, this stage prioritizes the establishment of "plumbing" — the infrastructure, automation, and operational processes that allow a team to build, deploy, and monitor software reliably.
 
@@ -128,7 +130,7 @@ What is the primary goal of the Skeleton deployment checkpoint after the Solutio
   While documentation is important, you are jumping ahead. This checkpoint focuses on the technical "plumbing," such as GitHub repos, cloud allocation, and the deployment of the skeleton application, rather than marketing.
 ```
 
-## 3. Enterprise Deployment Checkpoints
+## 3. Enterprise Deployment Working Checkpoints
 
 The transition from a public beta to full-scale enterprise deployment marks the shift from a "feature-complete" product to a "mission-critical" solution. While the beta phase is primarily concerned with gathering user sentiment and identifying edge-case bugs, the enterprise deployment phase focuses on stability, scale, and risk mitigation. This phase ensures that the software can survive the rigors of global environments, where downtime or security breaches can have significant privacy, financial and legal consequences.
 
