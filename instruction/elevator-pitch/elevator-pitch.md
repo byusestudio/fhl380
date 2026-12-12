@@ -2,19 +2,20 @@
 
 ![Elevator Pitch comic](../../comic/elevator-pitch.jpg)
 
-![pitchToJobs.png](pitchToJobs.png)
-
 In the high-stakes environment of software engineering and social entrepreneurship, the ability to communicate a complex idea succinctly is often more important than the technical implementation itself. The elevator pitch is a concise, persuasive summary of a solution designed to spark interest and gain stakeholder buy-in. Within the SE Studio framework, the elevator pitch serves as the bridge between identifying a problem and justifying your technical approach. It is the moment where you translate **n** hours of research and development into a narrative that a non-technical stakeholder can immediately grasp and support.
 
 ## The Origin of the Term
 
 The term "elevator pitch" originates from a hypothetical scenario common in the mid-20th-century business world: if you found yourself in an elevator with a high-level executive or a key decision-maker, could you sell your idea before the elevator reached their floor? 
 
-While the exact historical inventor of the term is debated—some attribute it to Philip Crosby, others to early Hollywood screenwriters—the core principle remains unchanged. You have between **30** and **60** seconds to make an impression. In the context of SE Studio, your "elevator" might be a chance meeting with a humanitarian NGO director or a formal presentation to your project sponsors. The goal is not to explain every line of code or every database schema; the goal is to secure a follow-up meeting where you can provide those details.
 
-## The Structure of a Persuasive Pitch
+![pitchToJobs.png](pitchToJobs.png)
 
-A successful elevator pitch is not a monologue; it is an invitation to a conversation. To be effective, it must follow a logical flow that respects the listener's time while addressing their core concerns.
+While the exact historical inventor of the term is debated—some attribute it to Philip Crosby, others to early Hollywood screenwriters—the core principle remains unchanged. Your "elevator" might be a chance meeting with a humanitarian NGO director or a formal presentation to your project sponsors. The goal is not to explain every line of code or every database schema; the goal is to secure a follow-up meeting where you can provide those details.
+
+## The Structure of a Persuasive Pitch ⭐
+
+A successful elevator pitch is not a monologue; it is an invitation to a conversation.  You have between **30** and **60** seconds to make an impression. To be effective, it must follow a logical flow that respects the listener's time while addressing their core concerns.
 
 To build a pitch that resonates, you must break the content down into four essential components. Each component should be refined until every word serves a specific purpose.
 
@@ -29,7 +30,7 @@ Explain what you are building. This should be a high-level description of your s
 ### The Value Proposition (The Differentiation)
 Why is your solution the right one? This ties back to the **Justification & Defensibility** aspect of the Frame module. You must explain why your approach is better than the status quo or existing alternatives. This is where you mention the "humanitarian purpose" of your SE Studio project.
 
-### The Call to Action (The Ask)
+### The Call to Action (The Ask) ⭐
 Never end a pitch without a next step. Do you want a meeting? Do you need access to a specific dataset? Do you want them to join your pilot program? Be clear about what you want the stakeholder to do next.
 
 ## Key Principles for Success
@@ -59,7 +60,7 @@ Context: *A project building a tracking system for medical supplies in rural are
 For rural health clinics in sub-Saharan Africa that struggle with life-threatening medication stockouts, 'VitalTrack' is a low-bandwidth inventory management system that predicts supply needs before they run out. Unlike manual paper-based tracking which has a **40%** error rate, our system uses simple SMS gateways to ensure that the right medicine reaches the right patient every time. I’d love to show you a demo of our offline-sync capability next Tuesday. Do you have fifteen minutes?
 ```
 
-## Common Challenges and Solutions
+## Common Challenges and Solutions ⭐
 
 Building an elevator pitch is an iterative process. You will likely encounter these common pitfalls:
 
