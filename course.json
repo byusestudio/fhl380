@@ -208,6 +208,13 @@
       "title": "Design",
       "topics": [
         {
+          "title": "Introduction to design",
+          "type": "instruction",
+          "path": "instruction/introduction-to-design/introduction-to-design.md",
+          "id": "9c9f2243-c93f-42a6-b234-7f5575740ccb",
+          "description": "With framing and research completed it is time to create our solution design. The design is meant to provide enough detail that teams can work independently in an incremental fashion. It is not meant to provide exhaustive detail that will likely change as the creation of the MVP progresses."
+        },
+        {
           "title": "Architecture definition",
           "type": "instruction",
           "path": "instruction/architecture-definition/architecture-definition.md",
@@ -248,13 +255,6 @@
           "path": "instruction/cost-estimation/cost-estimation.md",
           "id": "95352a09-752a-4b88-ace9-d5071ccd4fef",
           "description": "Predict operational expenses, hosting costs, and resource estimations"
-        },
-        {
-          "title": "Introduction to design",
-          "type": "instruction",
-          "path": "instruction/introduction-to-design/introduction-to-design.md",
-          "id": "9c9f2243-c93f-42a6-b234-7f5575740ccb",
-          "description": "With framing and research completed it is time to create our solution design. The design is meant to provide enough detail that teams can work independently in an incremental fashion. It is not meant to provide exhaustive detail that will likely change as the creation of the MVP progresses."
         }
       ]
     },
