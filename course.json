@@ -213,6 +213,13 @@
           "path": "instruction/architecture-definition/architecture-definition.md",
           "id": "e1336842-4fc9-4041-9177-2279e2bb91b1",
           "description": "Map out the structural design of the software system, including components and interactions.\n\nWe start out with the domain definition that we created previously and turn it into a full architectural definition.  This gives the design a foundation that is centered on the reality of the actors, objects, and interactions in the actual world the solution is targeting.\n\nWe then move to a 10,000 foot diagram that identifies the top level components. \n\nWe then decompose those components looking for shared functionality, and identifying the single responsibility of each. \n\nPrimary software engineering principles are described: abstraction, encapsulation, polymorphism, inheritence, aggregation, cohesion, coupling, immutability, single responsibility, interface segregation, dependency inversion, open closed principle, and liskov substitution are covered at a high level.\n\nExamples should be given from an example se studio solution that demonstrates the application of each principle.\n\nDocuments and diagrams for expressing the architecture are discussed. This includes class diagrams, sequence diagrams, and er diagrams.\n\nclear boundaries between client (presentation), server (business), and database (persistence) are presented with examples. \n\nCommon network protocols and caching layers are discussed.\n\nTradeoffs and comparisons between SPA and SSR are provided"
+        },
+        {
+          "title": "Security requirements",
+          "type": "instruction",
+          "path": "instruction/security-requirements/security-requirements.md",
+          "id": "374c0798-8134-4efe-8530-549254c519e1",
+          "description": "Define protocols for data protection, privacy, and access control"
         }
       ]
     },
