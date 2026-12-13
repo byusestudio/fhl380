@@ -144,6 +144,10 @@
           "type": "instruction",
           "path": "instruction/frame-mentor-review/frame-mentor-review.md",
           "id": "accee55b-86f7-44ce-a8b3-25d6b510bb29",
+          "interactions": [
+            "654a240e-27d6-4bfa-82ab-eb6f26c044e8",
+            "a5589477-3347-4e12-b1f5-65431ad47803"
+          ],
           "description": ""
         },
         {
