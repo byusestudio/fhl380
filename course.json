@@ -220,6 +220,13 @@
           "path": "instruction/security-requirements/security-requirements.md",
           "id": "374c0798-8134-4efe-8530-549254c519e1",
           "description": "Define protocols for data protection, privacy, and access control"
+        },
+        {
+          "title": "Sevice level objectives",
+          "type": "instruction",
+          "path": "instruction/sevice-level-objectives/sevice-level-objectives.md",
+          "id": "102093f3-64ee-4a7d-83ab-17d1fdef0eca",
+          "description": "Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time)"
         }
       ]
     },
