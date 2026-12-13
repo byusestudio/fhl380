@@ -138,6 +138,13 @@
             "8529b18e-58c8-4752-908d-b28e9844ee04"
           ],
           "description": "Evidence gathering serves as the foundational process for moving software projects from subjective hunches to a justified frame within the humanitarian software engineering context. It requires balancing qualitative insights—derived from semi-structured stakeholder interviews and direct observation—with quantitative metrics gathered through surveys and Likert scales. Key techniques include artifact analysis of existing tools and secondary research into macro-level reports, such as those from the FAO. Students learn to organize raw data by coding and tagging qualitative transcripts and applying triangulation to correlate findings across multiple sources, exemplified by a scenario where literacy tracking software for refugee camps is validated by linking anecdotal stories of lost files to a 72% measured failure rate in data continuity. The curriculum addresses practical challenges like confirmation bias, which is mitigated by seeking disconfirming evidence, and navigating limited end-user access. This topic assumes students have identified a general humanitarian goal and establishes the rigorous data foundation necessary for the subsequent justification and design phases of the Frame module. Upon completion, university students will be able to rigorously validate assumptions about customers and problem viability, ensuring every design decision is defensible, traceable, and ethically impactful."
+        },
+        {
+          "title": "Frame - Mentor review",
+          "type": "instruction",
+          "path": "instruction/frame-mentor-review/frame-mentor-review.md",
+          "id": "accee55b-86f7-44ce-a8b3-25d6b510bb29",
+          "description": ""
         }
       ]
     },
@@ -212,6 +219,7 @@
           "type": "instruction",
           "path": "instruction/introduction-to-design/introduction-to-design.md",
           "id": "9c9f2243-c93f-42a6-b234-7f5575740ccb",
+          "state": "published",
           "description": "With framing and research completed it is time to create our solution design. The design is meant to provide enough detail that teams can work independently in an incremental fashion. It is not meant to provide exhaustive detail that will likely change as the creation of the MVP progresses."
         },
         {
@@ -219,6 +227,7 @@
           "type": "instruction",
           "path": "instruction/architecture-definition/architecture-definition.md",
           "id": "e1336842-4fc9-4041-9177-2279e2bb91b1",
+          "state": "published",
           "description": "Map out the structural design of the software system, including components and interactions.\n\nWe start out with the domain definition that we created previously and turn it into a full architectural definition.  This gives the design a foundation that is centered on the reality of the actors, objects, and interactions in the actual world the solution is targeting.\n\nWe then move to a 10,000 foot diagram that identifies the top level components. \n\nWe then decompose those components looking for shared functionality, and identifying the single responsibility of each. \n\nPrimary software engineering principles are described: abstraction, encapsulation, polymorphism, inheritence, aggregation, cohesion, coupling, immutability, single responsibility, interface segregation, dependency inversion, open closed principle, and liskov substitution are covered at a high level.\n\nExamples should be given from an example se studio solution that demonstrates the application of each principle.\n\nDocuments and diagrams for expressing the architecture are discussed. This includes class diagrams, sequence diagrams, and er diagrams.\n\nclear boundaries between client (presentation), server (business), and database (persistence) are presented with examples. \n\nCommon network protocols and caching layers are discussed.\n\nTradeoffs and comparisons between SPA and SSR are provided"
         },
         {
@@ -226,6 +235,7 @@
           "type": "instruction",
           "path": "instruction/designing-for-ai/designing-for-ai.md",
           "id": "a6552716-b8d1-4df6-b2ce-3cc8fcbd0bf6",
+          "state": "published",
           "description": "At this point you need to decide how much you will rely on AI for the implementation of your solution. Different levels include: helping fill in syntax and basic code generation, partnering to create a feature, or completely turning the development over to AI.\n\nEach of those levels require a different type of design specification and verification methodology. Provide tables for each types that detail what is necessary for success. Provide example prompts for each level that is likely to result in success.\n\nProvide a section of suggestions for successful implementations. \n\nDiscuss different AI providers, integrations, and their strengths and weaknesses."
         },
         {
@@ -233,6 +243,7 @@
           "type": "instruction",
           "path": "instruction/security-requirements/security-requirements.md",
           "id": "374c0798-8134-4efe-8530-549254c519e1",
+          "state": "published",
           "description": "Define protocols for data protection, privacy, and access control"
         },
         {
@@ -240,6 +251,7 @@
           "type": "instruction",
           "path": "instruction/sevice-level-objectives/sevice-level-objectives.md",
           "id": "102093f3-64ee-4a7d-83ab-17d1fdef0eca",
+          "state": "published",
           "description": "Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time)"
         },
         {
@@ -247,6 +259,7 @@
           "type": "instruction",
           "path": "instruction/ux-mockups/ux-mockups.md",
           "id": "f03178bd-2568-43df-abc2-527b36ac0004",
+          "state": "published",
           "description": "Create visual representations and wireframes of the user interface and experience"
         },
         {
@@ -254,6 +267,7 @@
           "type": "instruction",
           "path": "instruction/tech-stack-selection/tech-stack-selection.md",
           "id": "dd8d278c-2922-4b7a-a0e9-5ea8f73baf1c",
+          "state": "published",
           "description": "Finalize the specific languages, frameworks, and databases to be used for development"
         },
         {
@@ -261,6 +275,7 @@
           "type": "instruction",
           "path": "instruction/cost-estimation/cost-estimation.md",
           "id": "95352a09-752a-4b88-ace9-d5071ccd4fef",
+          "state": "published",
           "description": "Predict operational expenses, hosting costs, and resource estimations"
         }
       ]
