@@ -3,6 +3,7 @@
 | Week | Date | Module | Due | Topics Covered | Slides |
 | :--: | ---- | ------ | --- | -------------- | ------ |
 | 1 | Mon Jan 11, 2027 | `Introduction` |  | [Home](../README.md)</br>[Solution brainstorming](../instruction/solution-brainstorming/solution-brainstorming.md)</br>[Refinement process](../instruction/solution-refinement/solution-refinement.md)</br>[Checkpoints](../instruction/checkpoints/checkpoints.md)</br>[SE Studio repositories](../instruction/cohort-repository/cohort-repository.md) |  |
+|  | Thu Jan 14, 2027 |  | Team assignments and orientation |  |  |
 | 2 | Mon Jan 18, 2027 | `Block 1 - Frame` |  | [Introduction to framing](../instruction/introduction-to-framing/introduction-to-framing.md)</br>[Problem identification](../instruction/problem-identification/problem-identification.md)</br>[Justification & defensibility](../instruction/justification-defensibility/justification-defensibility.md)</br>[Elevator pitch](../instruction/elevator-pitch/elevator-pitch.md) |  |
 |  | Thu Jan 21, 2027 |  | Mentor review | [Customer identification](../instruction/customer-identification/customer-identification.md)</br>[Domain definition](../instruction/domain-definition/domain-definition.md)</br>[Evidence Gathering](../instruction/evidence-gathering/evidence-gathering.md) |  |
 | 3 | Mon Jan 25, 2027 |  | Peer review |  |  |
@@ -12,6 +13,15 @@
 | 5 | Mon Feb 8, 2027 |  | Peer review |  |  |
 |  | Thu Feb 11, 2027 |  | Pitch day |  |  |
 | 6 | Mon Feb 15, 2027 | `Block 3 - Design` |  | [Introduction to design](../instruction/introduction-to-design/introduction-to-design.md)</br>[Architecture definition](../instruction/architecture-definition/architecture-definition.md)</br>[Designing for AI](../instruction/designing-for-ai/designing-for-ai.md)</br>[Security requirements](../instruction/security-requirements/security-requirements.md) |  |
-|  | Thu Feb 18, 2027 |  | Mentor review | [Sevice level objectives](../instruction/sevice-level-objectives/sevice-level-objectives.md)</br>[UX mockups](../instruction/ux-mockups/ux-mockups.md)</br>[Tech stack selection](../instruction/tech-stack-selection/tech-stack-selection.md)</br>[Cost estimation](../instruction/cost-estimation/cost-estimation.md) |  |
+|  | Mon Jan 18, 2027 |  | Mentor review | [Sevice level objectives](../instruction/sevice-level-objectives/sevice-level-objectives.md)</br>[UX mockups](../instruction/ux-mockups/ux-mockups.md)</br>[Tech stack selection](../instruction/tech-stack-selection/tech-stack-selection.md)</br>[Cost estimation](../instruction/cost-estimation/cost-estimation.md) |  |
 | 7 | Mon Feb 22, 2027 |  | Peer review |  |  |
 |  | Thu Feb 25, 2027 |  | Pitch day |  |  |
+| 8 | Mon Mar 1, 2027 | `Block 4 - Validation` |  |  |  |
+|  | Thu Mar 4, 2027 |  | Mentor review |  |  |
+| 9 | Mon Mar 8, 2027 |  | Peer review |  |  |
+|  | Thu Mar 11, 2027 |  | Pitch day |  |  |
+| 10 | Mon Mar 15, 2027 | `Block 5 - Finalization` |  | Architecture solidification |  |
+|  |  |  |  | Team organization |  |
+| 11 | Mon Mar 22, 2027 |  |  | Infrastructure Setup |  |
+|  | Thu Mar 25, 2027 |  |  | Customer recruitment |  |
+| 12 | Thu Apr 1, 2027 |  |  | Celebration |  |
