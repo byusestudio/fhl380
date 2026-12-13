@@ -227,6 +227,13 @@
           "path": "instruction/sevice-level-objectives/sevice-level-objectives.md",
           "id": "102093f3-64ee-4a7d-83ab-17d1fdef0eca",
           "description": "Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time)"
+        },
+        {
+          "title": "UX mockups",
+          "type": "instruction",
+          "path": "instruction/ux-mockups/ux-mockups.md",
+          "id": "f03178bd-2568-43df-abc2-527b36ac0004",
+          "description": "Create visual representations and wireframes of the user interface and experience"
         }
       ]
     },
