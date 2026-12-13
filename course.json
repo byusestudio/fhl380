@@ -151,6 +151,9 @@
           "type": "instruction",
           "path": "instruction/frame-peer-review/frame-peer-review.md",
           "id": "495e6816-3faf-40f8-939a-c8a0d937b7f1",
+          "interactions": [
+            "775f8d24-ee02-49c2-951f-33b28ed316e4"
+          ],
           "description": ""
         },
         {
