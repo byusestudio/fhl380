@@ -1,6 +1,8 @@
+[Academic calendar](https://academiccalendar.byu.edu/)
+
 | Week | Date | Module | Due | Topics Covered | Slides |
 | :--: | ---- | ------ | --- | -------------- | ------ |
-| 1 | Mon Jan 11, 2027 | `Introduction` |  | [Home](../README.md)</br>[Checkpoints](../instruction/checkpoints/checkpoints.md)</br>[Solution brainstorming](../instruction/solution-brainstorming/solution-brainstorming.md)</br>[Refinement process](../instruction/solution-refinement/solution-refinement.md)</br>[SE Studio repositories](../instruction/cohort-repository/cohort-repository.md) |  |
+| 1 | Mon Jan 11, 2027 | `Introduction` |  | [Home](../README.md)</br>[Solution brainstorming](../instruction/solution-brainstorming/solution-brainstorming.md)</br>[Refinement process](../instruction/solution-refinement/solution-refinement.md)</br>[Checkpoints](../instruction/checkpoints/checkpoints.md)</br>[SE Studio repositories](../instruction/cohort-repository/cohort-repository.md) |  |
 | 2 | Mon Jan 18, 2027 | `Block 1 - Frame` |  | [Introduction to framing](../instruction/introduction-to-framing/introduction-to-framing.md)</br>[Problem identification](../instruction/problem-identification/problem-identification.md)</br>[Justification & defensibility](../instruction/justification-defensibility/justification-defensibility.md)</br>[Elevator pitch](../instruction/elevator-pitch/elevator-pitch.md) |  |
 |  | Thu Jan 21, 2027 |  | Mentor review | [Customer identification](../instruction/customer-identification/customer-identification.md)</br>[Domain definition](../instruction/domain-definition/domain-definition.md)</br>[Evidence Gathering](../instruction/evidence-gathering/evidence-gathering.md) |  |
 | 3 | Mon Jan 25, 2027 |  | Peer review |  |  |
