@@ -11,7 +11,7 @@
 |  | Thu Feb 4, 2027 |  | Mentor review | [Data collection](../instruction/data-collection/data-collection.md)</br>[Technology probing](../instruction/technology-probing/technology-probing.md)</br>[Prototyping](../instruction/prototyping/prototyping.md) |  |
 | 5 | Mon Feb 8, 2027 |  | Peer review |  |  |
 |  | Thu Feb 11, 2027 |  | Pitch day |  |  |
-| 6 | Mon Feb 15, 2027 | `Block 3 - Design` |  |  |  |
-|  | Thu Feb 18, 2027 |  | Mentor review |  |  |
+| 6 | Mon Feb 15, 2027 | `Block 3 - Design` |  | [Introduction to design](../instruction/introduction-to-design/introduction-to-design.md)</br>[Architecture definition](../instruction/architecture-definition/architecture-definition.md)</br>[Designing for AI](../instruction/designing-for-ai/designing-for-ai.md)</br>[Security requirements](../instruction/security-requirements/security-requirements.md) |  |
+|  | Thu Feb 18, 2027 |  | Mentor review | [Sevice level objectives](../instruction/sevice-level-objectives/sevice-level-objectives.md)</br>[UX mockups](../instruction/ux-mockups/ux-mockups.md)</br>[Tech stack selection](../instruction/tech-stack-selection/tech-stack-selection.md)</br>[Cost estimation](../instruction/cost-estimation/cost-estimation.md) |  |
 | 7 | Mon Feb 22, 2027 |  | Peer review |  |  |
 |  | Thu Feb 25, 2027 |  | Pitch day |  |  |
