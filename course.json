@@ -241,6 +241,13 @@
           "path": "instruction/tech-stack-selection/tech-stack-selection.md",
           "id": "dd8d278c-2922-4b7a-a0e9-5ea8f73baf1c",
           "description": "Finalize the specific languages, frameworks, and databases to be used for development"
+        },
+        {
+          "title": "Cost estimation",
+          "type": "instruction",
+          "path": "instruction/cost-estimation/cost-estimation.md",
+          "id": "95352a09-752a-4b88-ace9-d5071ccd4fef",
+          "description": "Predict operational expenses, hosting costs, and resource estimations"
         }
       ]
     },
