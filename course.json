@@ -222,6 +222,13 @@
           "description": "Map out the structural design of the software system, including components and interactions.\n\nWe start out with the domain definition that we created previously and turn it into a full architectural definition.  This gives the design a foundation that is centered on the reality of the actors, objects, and interactions in the actual world the solution is targeting.\n\nWe then move to a 10,000 foot diagram that identifies the top level components. \n\nWe then decompose those components looking for shared functionality, and identifying the single responsibility of each. \n\nPrimary software engineering principles are described: abstraction, encapsulation, polymorphism, inheritence, aggregation, cohesion, coupling, immutability, single responsibility, interface segregation, dependency inversion, open closed principle, and liskov substitution are covered at a high level.\n\nExamples should be given from an example se studio solution that demonstrates the application of each principle.\n\nDocuments and diagrams for expressing the architecture are discussed. This includes class diagrams, sequence diagrams, and er diagrams.\n\nclear boundaries between client (presentation), server (business), and database (persistence) are presented with examples. \n\nCommon network protocols and caching layers are discussed.\n\nTradeoffs and comparisons between SPA and SSR are provided"
         },
         {
+          "title": "Designing for AI",
+          "type": "instruction",
+          "path": "instruction/designing-for-ai/designing-for-ai.md",
+          "id": "a6552716-b8d1-4df6-b2ce-3cc8fcbd0bf6",
+          "description": "At this point you need to decide how much you will rely on AI for the implementation of your solution. Different levels include: helping fill in syntax and basic code generation, partnering to create a feature, or completely turning the development over to AI.\n\nEach of those levels require a different type of design specification and verification methodology. Provide tables for each types that detail what is necessary for success. Provide example prompts for each level that is likely to result in success.\n\nProvide a section of suggestions for successful implementations. \n\nDiscuss different AI providers, integrations, and their strengths and weaknesses."
+        },
+        {
           "title": "Security requirements",
           "type": "instruction",
           "path": "instruction/security-requirements/security-requirements.md",
@@ -255,13 +262,6 @@
           "path": "instruction/cost-estimation/cost-estimation.md",
           "id": "95352a09-752a-4b88-ace9-d5071ccd4fef",
           "description": "Predict operational expenses, hosting costs, and resource estimations"
-        },
-        {
-          "title": "Designing for AI",
-          "type": "instruction",
-          "path": "instruction/designing-for-ai/designing-for-ai.md",
-          "id": "a6552716-b8d1-4df6-b2ce-3cc8fcbd0bf6",
-          "description": "At this point you need to decide how much you will rely on AI for the implementation of your solution. Different levels include: helping fill in syntax and basic code generation, partnering to create a feature, or completely turning the development over to AI.\n\nEach of those levels require a different type of design specification and verification methodology. Provide tables for each types that detail what is necessary for success. Provide example prompts for each level that is likely to result in success.\n\nProvide a section of suggestions for successful implementations. \n\nDiscuss different AI providers, integrations, and their strengths and weaknesses."
         }
       ]
     },
