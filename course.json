@@ -152,7 +152,8 @@
           "path": "instruction/frame-peer-review/frame-peer-review.md",
           "id": "495e6816-3faf-40f8-939a-c8a0d937b7f1",
           "interactions": [
-            "775f8d24-ee02-49c2-951f-33b28ed316e4"
+            "85c3626f-de90-4e60-bb8f-6a7195d50ade",
+            "1c474221-542d-40f0-8bb1-ff746e998e82"
           ],
           "description": ""
         },
