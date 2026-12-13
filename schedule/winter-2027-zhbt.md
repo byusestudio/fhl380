@@ -23,5 +23,5 @@
 | 10 | Mon Mar 15, 2027 | `Block 5 - Finalization` |  | Architecture solidification</br>High-level documentation |  |
 |  |  |  |  | Team organization</br>Infrastructure setup |  |
 | 11 | Mon Mar 22, 2027 |  |  | Infrastructure Setup</br>Communication protocols |  |
-|  | Thu Mar 25, 2027 |  |  | Customer recruitment |  |
-| 12 | Thu Apr 1, 2027 |  |  | Celebration |  |
+|  | Thu Mar 25, 2027 |  |  | Customer recruitment</br>Next steps |  |
+| 12 | Thu Apr 1, 2027 | `Celebration` |  | Celebration |  |
