@@ -234,6 +234,13 @@
           "path": "instruction/ux-mockups/ux-mockups.md",
           "id": "f03178bd-2568-43df-abc2-527b36ac0004",
           "description": "Create visual representations and wireframes of the user interface and experience"
+        },
+        {
+          "title": "Tech stack selection",
+          "type": "instruction",
+          "path": "instruction/tech-stack-selection/tech-stack-selection.md",
+          "id": "dd8d278c-2922-4b7a-a0e9-5ea8f73baf1c",
+          "description": "Finalize the specific languages, frameworks, and databases to be used for development"
         }
       ]
     },
