@@ -158,6 +158,9 @@
           "type": "instruction",
           "path": "instruction/frame-pitch-day/frame-pitch-day.md",
           "id": "a37fb630-88a9-455c-b660-f6ee8a7097e1",
+          "interactions": [
+            "d8f97214-fca6-4622-9a13-78cf436f9407"
+          ],
           "description": ""
         }
       ]
