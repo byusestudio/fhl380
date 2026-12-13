@@ -69,6 +69,7 @@ In the Design phase, the abstract solution begins to take concrete form. This in
 | Activity | Description |
 | :--- | :--- |
 | **Architecture Definition** | Map out the structural design of the software system, including components and interactions. |
+| **Designing for AI** | Using AI in the definition process, constructing the requirements into valid context documents, and defining the process for validation.
 | **Security Requirements** | Define protocols for data protection, privacy, and access control. |
 | **Service Level Objectives** | Establish reliability metrics, including SLO (Objectives), RPO (Recovery Point), and RTO (Recovery Time). |
 | **UX Mockups** | Create visual representations and wireframes of the user interface and experience. |
