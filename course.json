@@ -145,6 +145,13 @@
           "path": "instruction/frame-mentor-review/frame-mentor-review.md",
           "id": "accee55b-86f7-44ce-a8b3-25d6b510bb29",
           "description": ""
+        },
+        {
+          "title": "Frame - Peer review",
+          "type": "instruction",
+          "path": "instruction/frame-peer-review/frame-peer-review.md",
+          "id": "495e6816-3faf-40f8-939a-c8a0d937b7f1",
+          "description": ""
         }
       ]
     },
