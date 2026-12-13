@@ -255,6 +255,13 @@
           "path": "instruction/cost-estimation/cost-estimation.md",
           "id": "95352a09-752a-4b88-ace9-d5071ccd4fef",
           "description": "Predict operational expenses, hosting costs, and resource estimations"
+        },
+        {
+          "title": "Designing for AI",
+          "type": "instruction",
+          "path": "instruction/designing-for-ai/designing-for-ai.md",
+          "id": "a6552716-b8d1-4df6-b2ce-3cc8fcbd0bf6",
+          "description": "At this point you need to decide how much you will rely on AI for the implementation of your solution. Different levels include: helping fill in syntax and basic code generation, partnering to create a feature, or completely turning the development over to AI.\n\nEach of those levels require a different type of design specification and verification methodology. Provide tables for each types that detail what is necessary for success. Provide example prompts for each level that is likely to result in success.\n\nProvide a section of suggestions for successful implementations. \n\nDiscuss different AI providers, integrations, and their strengths and weaknesses."
         }
       ]
     },
