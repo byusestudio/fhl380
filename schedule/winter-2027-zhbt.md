@@ -16,12 +16,12 @@
 |  | Mon Jan 18, 2027 |  | Mentor review | [Sevice level objectives](../instruction/sevice-level-objectives/sevice-level-objectives.md)</br>[UX mockups](../instruction/ux-mockups/ux-mockups.md)</br>[Tech stack selection](../instruction/tech-stack-selection/tech-stack-selection.md)</br>[Cost estimation](../instruction/cost-estimation/cost-estimation.md) |  |
 | 7 | Mon Feb 22, 2027 |  | Peer review |  |  |
 |  | Thu Feb 25, 2027 |  | Pitch day |  |  |
-| 8 | Mon Mar 1, 2027 | `Block 4 - Validation` |  |  |  |
-|  | Thu Mar 4, 2027 |  | Mentor review |  |  |
+| 8 | Mon Mar 1, 2027 | `Block 4 - Validation` |  | Introduction to validation</br>User feedback sessions</br>Risky assumption testing |  |
+|  | Thu Mar 4, 2027 |  | Mentor review | Ethical review</br>Compliance review</br>Stakeholder consensus |  |
 | 9 | Mon Mar 8, 2027 |  | Peer review |  |  |
 |  | Thu Mar 11, 2027 |  | Pitch day |  |  |
-| 10 | Mon Mar 15, 2027 | `Block 5 - Finalization` |  | Architecture solidification |  |
-|  |  |  |  | Team organization |  |
-| 11 | Mon Mar 22, 2027 |  |  | Infrastructure Setup |  |
+| 10 | Mon Mar 15, 2027 | `Block 5 - Finalization` |  | Architecture solidification</br>High-level documentation |  |
+|  |  |  |  | Team organization</br>Infrastructure setup |  |
+| 11 | Mon Mar 22, 2027 |  |  | Infrastructure Setup</br>Communication protocols |  |
 |  | Thu Mar 25, 2027 |  |  | Customer recruitment |  |
 | 12 | Thu Apr 1, 2027 |  |  | Celebration |  |
