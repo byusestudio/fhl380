@@ -69,17 +69,11 @@ Instead of a "literacy app" for kids (a solution-first approach), your problem i
 
 ## Common Challenges and Solutions
 
-**Challenge: The "Kitchen Sink" Problem**
-Sometimes, you identify so many problems that the scope becomes unmanageable. This is often called scope creep at the identification stage.
->   **Solution:** Prioritize the "Critical Path." Ask, "Which problem, if solved, makes the other problems easier or irrelevant?"
-
-**Challenge: Confirmation Bias**
-You might go into an interview looking for a reason to use a specific technology (e.g., "I really want to use blockchain").
->   **Solution:** Practice active listening. Record interviews and have a peer review them to see if you led the witness toward your preferred solution.
-
-**Challenge: Access to End Users**
-In humanitarian software, your users might be on the other side of the world.
->   **Solution:** Utilize proxies. Talk to field workers, NGO directors, or subject matter experts who have "boots on the ground" experience. Use existing research papers and case studies from organizations like `USAID` or `UNICEF`.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **The "Kitchen Sink" Problem** | Sometimes, you identify so many problems that the scope becomes unmanageable. This is often called scope creep at the identification stage. | Prioritize the "Critical Path." Ask, "Which problem, if solved, makes the other problems easier or irrelevant?" |
+| **Confirmation Bias** | You might go into an interview looking for a reason to use a specific technology (e.g., "I really want to use blockchain"). | Practice active listening. Record interviews and have a peer review them to see if you led the witness toward your preferred solution. |
+| **Access to End Users** | In humanitarian software, your users might be on the other side of the world. | Utilize proxies. Talk to field workers, NGO directors, or subject matter experts who have "boots on the ground" experience. Use existing research papers and case studies from organizations like `USAID` or `UNICEF`. |
 
 ## Summary
 
