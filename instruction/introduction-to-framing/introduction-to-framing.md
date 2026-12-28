@@ -66,14 +66,11 @@ If we frame our problem as "digitizing records," we might fail. If we frame it a
 
 Framing is deceptively difficult. It requires a level of empathy and patience that many engineers find frustrating.
 
-**Challenge: The Technical Bias:** Engineers often feel that they aren't "working" unless they are coding. This leads to rushing the framing process.
-> **Solution:** Treat framing as a formal engineering requirement, much like a schema design or a security audit.
-
-**Challenge: Vague Scoping:** Frames that are too generic (e.g., "Helping people in poverty") are useless. 
-> **Solution:** Use specific customer identification and domain definition to narrow the scope until the problem is actionable.
-
-**Challenge: Confusing Symptoms with Problems:** A user saying "the website is slow" is a symptom. The problem might be that "the slow load times prevent farmers from checking crop prices before the market closes." 
-> **Solution:** Use the "Five Whys" technique to dig beneath the surface of technical complaints.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **The Technical Bias** | Engineers often feel that they aren't "working" unless they are coding. This leads to rushing the framing process. | Treat framing as a formal engineering requirement, much like a schema design or a security audit. |
+| **Vague Scoping** | Frames that are too generic (e.g., "Helping people in poverty") are useless. | Use specific customer identification and domain definition to narrow the scope until the problem is actionable. |
+| **Confusing Symptoms with Problems** | A user saying "the website is slow" is a symptom. The problem might be that "the slow load times prevent farmers from checking crop prices before the market closes." | Use the "Five Whys" technique to dig beneath the surface of technical complaints. |
 
 ## Summary
 
