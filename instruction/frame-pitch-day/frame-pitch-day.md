@@ -1,5 +1,5 @@
 
-# Frame - Pitch day
+# Frame - Pitch party
 
 
 ```masteryls
