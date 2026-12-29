@@ -35,12 +35,13 @@ For the solution definition sequence checkpoint, there the 5 working blocks that
 
 During each working block checkpoint, individual teams validate and enhance their proposals through the following process:
 
-![reviewCycle.png](reviewCycle.png)
+<img alt="reviewCycle.png" src="reviewCycle.png" width="400" />
 
 1.  **Submit:** Each team pushes its deliverables to its assigned GitHub team repository.
-1.  **Mentor Review:** Assigned mentor teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences.
-1.  **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up if needed.
-1.  **Peer Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Faculty reviews the peer review artifacts against the rubric to provide formal written guidance.
+1.  **Mentor Review:** Assigned mentor teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences. The review uses a rubric with at least one concrete strength and one actionable next step.
+1.  **Refine:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Students may request a private follow-up if needed.
+1.  **Peer Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Faculty reviews the peer review artifacts against the rubric to provide formal written guidance. The review uses a rubric with at least one concrete strength and one actionable next step.
+1.  **Refine:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Students may request a private follow-up if needed.
 1.  **Pitch party:** Each team pitches their solution to the cohort for feedback and peer review.
 1.  **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While cohort feedback informs the decision, the final selection is not determined by a popularity vote.
 
