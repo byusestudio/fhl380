@@ -144,6 +144,7 @@
           "type": "instruction",
           "path": "instruction/frame-mentor-review/frame-mentor-review.md",
           "id": "accee55b-86f7-44ce-a8b3-25d6b510bb29",
+          "state": "published",
           "interactions": [
             "654a240e-27d6-4bfa-82ab-eb6f26c044e8",
             "a5589477-3347-4e12-b1f5-65431ad47803"
@@ -155,6 +156,7 @@
           "type": "instruction",
           "path": "instruction/frame-peer-review/frame-peer-review.md",
           "id": "495e6816-3faf-40f8-939a-c8a0d937b7f1",
+          "state": "published",
           "interactions": [
             "85c3626f-de90-4e60-bb8f-6a7195d50ade",
             "1c474221-542d-40f0-8bb1-ff746e998e82"
@@ -162,10 +164,11 @@
           "description": ""
         },
         {
-          "title": "Frame - Pitch day",
+          "title": "Frame - Pitch party",
           "type": "instruction",
           "path": "instruction/frame-pitch-day/frame-pitch-day.md",
           "id": "a37fb630-88a9-455c-b660-f6ee8a7097e1",
+          "state": "published",
           "interactions": [
             "d8f97214-fca6-4622-9a13-78cf436f9407"
           ],
