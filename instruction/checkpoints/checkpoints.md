@@ -49,8 +49,8 @@ During each working block checkpoint, individual teams validate and enhance thei
 
 
 ```masteryls
-{"id":"8b7eef9c-a213-41b9-ae5b-f152485b1108","title":"The Purpose of Pitch Reviews","type":"multiple-choice"}
-In the context of project checkpoints, what is the primary purpose of conducting peer and public pitch reviews?
+{"id":"8b7eef9c-a213-41b9-ae5b-f152485b1108","title":"The Pitch Party","type":"multiple-choice"}
+In the context of project checkpoints, what is the primary purpose of conducting peer and public pitch party?
 
 - [ ] To replace the need for technical testing and prototyping by relying entirely on audience opinion to determine if a solution works.
   Great attempt at thinking about the value of the audience! However, while pitch reviews provide excellent feedback on your *concept*, they cannot replace the technical validation found in prototyping and testing. The correct purpose is to gather diverse perspectives and external validation to refine your project's value proposition and identify blind spots you might have missed.
