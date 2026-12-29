@@ -12,18 +12,18 @@ The SE Studio Sequence is organized into three distinct sequence checkpoints des
 | **2. MVP Deployment** | Focuses on the launch of a Minimum Viable Product (MVP) to validate core functionality and gather user feedback in a staging environment. | Deployment logs, User Acceptance Testing (UAT) results, and functional prototype. |
 | **3. Enterprise Deployment** | Scales the solution for full production use, prioritizing security, high availability, and operational monitoring. | Production environment metrics, security audit reports, and performance monitoring dashboards. |
 
-## Working Checkpoints ⭐
+## Working Block Checkpoints ⭐
 
-Each of the sequence checkpoints are further subdivided into working checkpoints to ensure continuous momentum, proactive risk mitigation, and ensures that all stakeholders remain synchronized as the project advances toward enterprise-grade deployment.
+Each of the sequence checkpoints are further subdivided into working block checkpoints to ensure continuous momentum, proactive risk mitigation, and ensures that all stakeholders remain synchronized as the project advances toward enterprise-grade deployment.
 
-Working checkpoints can be distinct or cyclical. Working checkpoints are defined by a specific time period and usually include multiple feedback points. For example, when working on the Framing working checkpoint, a period of 3 weeks is defined. After the first week a mentor reviews the deliverable artifact. After the second week a peer team reviews the deliverable artifact. At the conclusion of the third week the team presents the artifact to the entire cohort. 
+Working block checkpoints can be distinct or cyclical. They are defined by a specific time period and usually include multiple feedback points. For example, when working on the Framing working checkpoint, a period of 3 weeks is defined. After the first week a mentor reviews the deliverable artifact. After the second week a peer team reviews the deliverable artifact. At the conclusion of the third week the team presents the artifact to the entire cohort. 
 
-## 1. Solution Definition Working Checkpoints
+## 1. Solution Definition Working Block Checkpoints
 
 For the solution definition sequence checkpoint, there the 5 working blocks that mirror the disciplinary pattern of engagement phases related to definition and validation.
 
 
-| Working checkpoints | Description |
+| Working block checkpoints | Description |
 | :--- | :--- |
 | **Frame** | Defining the user's problem, objectives, success metrics, and identifying key stakeholders. |
 | **Research** | Gathering user insights, market data, and technical requirements to inform the solution. |
@@ -33,13 +33,16 @@ For the solution definition sequence checkpoint, there the 5 working blocks that
 
 ### Working cycle ⭐
 
-During each working checkpoint, individual teams validate and enhance their proposals through the following process:
+During each working block checkpoint, individual teams validate and enhance their proposals through the following process:
+
+![reviewCycle.png](reviewCycle.png)
 
 1.  **Submit:** Each team pushes its deliverables to its assigned GitHub team repository.
-2.  **Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences. Faculty review the artifacts against the rubric to provide formal written guidance.
-4.  **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up if needed.
-3.  **Pitch:** Each team pitches their solution to the cohort for feedback and peer review.
-5.  **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While cohort feedback informs the decision, the final selection is not determined by a popularity vote.
+1.  **Mentor Review:** Assigned mentor teams provide feedback using the **Strength / Question / Next Step** format. Mentors provide coaching comments on the pull request or during small-group conferences.
+1.  **Respond and Revise:** Teams discuss the feedback, assign tasks in GitHub, and revise their artifacts during the checkpoint revision window. Faculty return a rubric with at least one concrete strength and one actionable next step; the final rubric score is based on the revised submission. Students may request a private follow-up if needed.
+1.  **Peer Review:** Assigned peer teams provide feedback using the **Strength / Question / Next Step** format. Faculty reviews the peer review artifacts against the rubric to provide formal written guidance.
+1.  **Pitch party:** Each team pitches their solution to the cohort for feedback and peer review.
+1.  **Select:** Faculty facilitate the decision to narrow down the proposals using published criteria and submitted evidence. While cohort feedback informs the decision, the final selection is not determined by a popularity vote.
 
 ![progressPresentation.png](progressPresentation.png)
 
