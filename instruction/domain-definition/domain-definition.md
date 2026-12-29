@@ -57,17 +57,11 @@ A common mistake in domain definition is "over-modeling"—trying to account for
 
 ## Common Challenges and Solutions
 
-**Challenge: The "Kitchen Sink" Problem**
-Teams often try to model the entire organization instead of the specific problem domain. This leads to overwhelming complexity.
->   **Solution:** Use "Bounded Contexts." Explicitly define the boundaries of your system. If your software handles inventory, don't try to build a full human resources module unless it is strictly necessary for the core humanitarian mission.
-
-**Challenge: Conflicting Terminology**
-Different stakeholders might use the same word for different things. To one person, a `Case` might be a person; to another, it's a folder of documents.
->   **Solution:** Create a Project Glossary. Standardize the terms used in your diagrams and code to match the most common usage among the primary users.
-
-**Challenge: Modeling the "As-Is" instead of the "To-Be"**
-Students often model a broken manual process instead of the improved digital one.
->   **Solution:** Map the current workflow to understand the pain points, then create a second "To-Be" domain map that reflects how the software will streamline those interactions.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **The "Kitchen Sink" Problem** | Teams often try to model the entire organization instead of the specific problem domain. This leads to overwhelming complexity. | Use "Bounded Contexts." Explicitly define the boundaries of your system. If your software handles inventory, don't try to build a full human resources module unless it is strictly necessary for the core humanitarian mission. |
+| **Conflicting Terminology** | Different stakeholders might use the same word for different things. To one person, a `Case` might be a person; to another, it's a folder of documents. | Create a Project Glossary. Standardize the terms used in your diagrams and code to match the most common usage among the primary users. |
+| **Modeling the "As-Is" instead of the "To-Be"** | Students often model a broken manual process instead of the improved digital one. | Map the current workflow to understand the pain points, then create a second "To-Be" domain map that reflects how the software will streamline those interactions. |
 
 ## Summary
 

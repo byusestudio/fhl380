@@ -78,17 +78,11 @@ Imagine you are building a tool to help humanitarian workers track literacy prog
 
 ## Common Challenges and Solutions
 
-**Challenge: Confirmation Bias.**
-It is tempting to look for evidence that supports your favorite solution rather than evidence that truly defines the problem.
->   **Solution:** Actively seek "disconfirming evidence." Ask stakeholders, "What is a reason why this software might fail?" or "What parts of the current process actually work well and shouldn't be changed?"
-
-**Challenge: Access to End-Users.**
-In humanitarian projects, end-users may be in different time zones or have limited internet access.
->   **Solution:** Rely on "proxies" (people who work closely with the end-users) if necessary, but prioritize at least one or two direct interactions to ensure your data isn't filtered through too many layers.
-
-**Challenge: Small Sample Sizes.**
-In niche humanitarian fields, you might only have `n < 10` potential users to talk to.
->   **Solution:** Focus heavily on deep qualitative insights. While the data might not be statistically significant in a global sense, it is highly significant for the specific "customer" you are serving.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Confirmation Bias** | It is tempting to look for evidence that supports your favorite solution rather than evidence that truly defines the problem. | Actively seek "disconfirming evidence." Ask stakeholders, "What is a reason why this software might fail?" or "What parts of the current process actually work well and shouldn't be changed?" |
+| **Access to End-Users** | In humanitarian projects, end-users may be in different time zones or have limited internet access. | Rely on "proxies" (people who work closely with the end-users) if necessary, but prioritize at least one or two direct interactions to ensure your data isn't filtered through too many layers. |
+| **Small Sample Sizes** | In niche humanitarian fields, you might only have `n < 10` potential users to talk to. | Focus heavily on deep qualitative insights. While the data might not be statistically significant in a global sense, it is highly significant for the specific "customer" you are serving. |
 
 ## Summary
 

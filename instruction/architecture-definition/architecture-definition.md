@@ -97,9 +97,11 @@ In the context of SE Studio, if you are building a data-entry tool for field wor
 
 ## Common Challenges and Solutions
 
-*   **The "Everything" Class**: A common trap where a single class (like `SystemManager`) handles everything. **Solution**: Use the Single Responsibility Principle to decompose it into smaller, focused services.
-*   **Database Bottlenecks**: As your humanitarian project grows, the database becomes a single point of failure. **Solution**: Implement read-replicas, use caching layers, and ensure your ER diagram is optimized for the most common query patterns.
-*   **Leaky Abstractions**: When implementation details of the database "leak" into the UI. **Solution**: Use Data Transfer Objects (DTOs) to map internal database models to clean, UI-friendly structures.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **The "Everything" Class** | A common trap where a single class (like `SystemManager`) handles everything. | Use the Single Responsibility Principle to decompose it into smaller, focused services. |
+| **Database Bottlenecks** | As your humanitarian project grows, the database becomes a single point of failure. | Implement read-replicas, use caching layers, and ensure your ER diagram is optimized for the most common query patterns. |
+| **Leaky Abstractions** | Implementation details of the database "leak" into the UI. | Use Data Transfer Objects (DTOs) to map internal database models to clean, UI-friendly structures. |
 
 ## Summary
 

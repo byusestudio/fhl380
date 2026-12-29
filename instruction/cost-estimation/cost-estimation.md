@@ -67,17 +67,11 @@ During the design phase, you should evaluate your "Tech Stack Selection" against
 
 ## Common Challenges and Solutions
 
-### Over-provisioning
-A common mistake is selecting a large server "just in case." 
-*   **Solution:** Utilize Auto-scaling. Design your system to start with minimum resources and only add capacity when CPU or Memory usage crosses a certain threshold (e.g., `70%`).
-
-### Hidden Egress Fees
-Transferring data between different cloud "Zones" or "Regions" can result in unexpected costs.
-*   **Solution:** Keep your database and your application server in the same Availability Zone where possible, and use Content Delivery Networks (CDNs) like CloudFront to cache data closer to the user, often reducing egress costs.
-
-### Database Growth
-Over time, logs and user data grow. What costs `$5/month` in January might cost `$50/month` by December.
-*   **Solution:** Implement data retention policies. Decide early on how long you need to keep logs (e.g., `30 days`) and automate the deletion of old data.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Over-provisioning** | A common mistake is selecting a large server "just in case." | Utilize Auto-scaling. Design your system to start with minimum resources and only add capacity when CPU or Memory usage crosses a certain threshold (e.g., `70%`). |
+| **Hidden Egress Fees** | Transferring data between different cloud "Zones" or "Regions" can result in unexpected costs. | Keep your database and your application server in the same Availability Zone where possible, and use Content Delivery Networks (CDNs) like CloudFront to cache data closer to the user, often reducing egress costs. |
+| **Database Growth** | Over time, logs and user data grow. What costs `$5/month` in January might cost `$50/month` by December. | Implement data retention policies. Decide early on how long you need to keep logs (e.g., `30 days`) and automate the deletion of old data. |
 
 ## FinOps: Engineering with a Budget
 

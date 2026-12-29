@@ -66,12 +66,11 @@ In a research context, a prototype that only lives on your "local machine" is a 
 
 ### Common Challenges and Solutions
 
-*   **Challenge: Scope Creep.** You start testing a data flow and end up trying to make the login page look perfect.
-    *   **Solution:** Set a time-box (e.g., "We will only spend 6 hours on this prototype"). Focus strictly on the "Research Question" identified at the start.
-*   **Challenge: The "Oracle Fallacy" with AI.** Relying on AI-generated code to prove a technology works without verifying if that code is actually performant or secure.
-    *   **Solution:** Use AI for the *structure* of the prototype, but manually review the *logic* that relates to your core research question.
-*   **Challenge: Confusion from Stakeholders.** Non-technical partners see a working prototype and assume the project is 90% finished.
-    *   **Solution:** Use the "ugly styling" technique mentioned earlier. Always preface demonstrations with a clear statement: "This is a disposable experiment to test X; it will be destroyed after this meeting."
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Scope Creep** | You start testing a data flow and end up trying to make the login page look perfect. | Set a time-box (e.g., "We will only spend 6 hours on this prototype"). Focus strictly on the "Research Question" identified at the start. |
+| **The "Oracle Fallacy" with AI** | Relying on AI-generated code to prove a technology works without verifying if that code is actually performant or secure. | Use AI for the *structure* of the prototype, but manually review the *logic* that relates to your core research question. |
+| **Confusion from Stakeholders** | Non-technical partners see a working prototype and assume the project is 90% finished. | Use the "ugly styling" technique mentioned earlier. Always preface demonstrations with a clear statement: "This is a disposable experiment to test X; it will be destroyed after this meeting." |
 
 ### Summary
 

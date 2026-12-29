@@ -81,17 +81,11 @@ Because the client-side code (the presentation layer) runs on the user's hardwar
 
 Designing for security often introduces friction. Here are common challenges faced during the design phase:
 
-**Challenge: Balancing Security and Usability**
-Strong security measures, like frequent timeouts or aggressive MFA, can hinder a volunteer's ability to help in a high-pressure environment.
-*   *Solution*: Implement "Risk-Based Authentication." Only require MFA when a login attempt looks suspicious or when accessing highly sensitive administrative functions.
-
-**Challenge: Key Management**
-Encryption is only as good as the protection of the encryption keys. Hardcoding keys in source code is a common mistake.
-*   *Solution*: Require the use of a secure "Secret Store" or "Key Management Service" (KMS) that is decoupled from the application code and deployment scripts.
-
-**Challenge: Third-Party Dependencies**
-Modern software relies on hundreds of libraries. A vulnerability in a small utility library can compromise your entire architecture.
-*   *Solution*: Define a requirement for "Software Composition Analysis" (SCA). This involves automated tools that scan your dependencies for known vulnerabilities (CVEs) during the build process.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Balancing Security and Usability** | Strong security measures, like frequent timeouts or aggressive MFA, can hinder a volunteer's ability to help in a high-pressure environment. | Implement "Risk-Based Authentication." Only require MFA when a login attempt looks suspicious or when accessing highly sensitive administrative functions. |
+| **Key Management** | Encryption is only as good as the protection of the encryption keys. Hardcoding keys in source code is a common mistake. | Require the use of a secure "Secret Store" or "Key Management Service" (KMS) that is decoupled from the application code and deployment scripts. |
+| **Third-Party Dependencies** | Modern software relies on hundreds of libraries. A vulnerability in a small utility library can compromise your entire architecture. | Define a requirement for "Software Composition Analysis" (SCA). This involves automated tools that scan your dependencies for known vulnerabilities (CVEs) during the build process. |
 
 ## Summary
 

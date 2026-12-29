@@ -77,14 +77,11 @@ By identifying Samuel specifically, the engineering team realizes they cannot bu
 
 ## Challenges and Solutions
 
-**Challenge: The Assumption Gap:** Developers often project their own technological comfort onto the customer. 
->  **Solution:** Conduct "Proxy Interviews" if you cannot reach the end-user directly. Talk to NGO workers who have spent years in the field with those users.
-
-**Challenge: Focusing on the Wrong Stakeholder:** Teams often build what the "Director" asks for (high-level dashboards) while ignoring what the "Field Worker" needs (easy data entry).
->   **Solution:** Apply the 80/20 rule. Ensure that 80% of your development effort eases the burden of the person entering the data. If the data entry is hard, your dashboards will be empty and useless.
-
-**Challenge: Scope Creep from Tangential Users:** Trying to satisfy the needs of secondary stakeholders too early.
->   **Solution:** Define a "Primary Persona." If a proposed feature doesn't directly help the Primary Persona solve the core problem, move it to the "Post-V1" backlog.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **The Assumption Gap** | Developers often project their own technological comfort onto the customer. | Conduct "Proxy Interviews" if you cannot reach the end-user directly. Talk to NGO workers who have spent years in the field with those users. |
+| **Focusing on the Wrong Stakeholder** | Teams often build what the "Director" asks for (high-level dashboards) while ignoring what the "Field Worker" needs (easy data entry). | Apply the 80/20 rule. Ensure that 80% of your development effort eases the burden of the person entering the data. If the data entry is hard, your dashboards will be empty and useless. |
+| **Scope Creep from Tangential Users** | Trying to satisfy the needs of secondary stakeholders too early. | Define a "Primary Persona." If a proposed feature doesn't directly help the Primary Persona solve the core problem, move it to the "Post-V1" backlog. |
 
 ## Summary
 

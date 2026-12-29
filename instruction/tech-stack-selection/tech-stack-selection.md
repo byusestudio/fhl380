@@ -95,12 +95,11 @@ For a humanitarian dashboard used by internal staff, an **SPA** is often superio
 
 ## Common Challenges and Solutions
 
-*   **Resume-Driven Development:** Choosing a technology because it's new or looks good on a resume, rather than because it's the right tool for the job. 
-    *   *Solution:* Always map your choice back to a specific architectural requirement or constraint.
-*   **Over-Engineering:** Choosing a complex microservices architecture when a simple monolith would suffice.
-    *   *Solution:* Start as simply as possible. It is easier to break a monolith into services later than it is to manage a distributed system from day one.
-*   **The "Lock-in" Trap:** Becoming too dependent on a specific vendor's proprietary features.
-    *   *Solution:* Use the Dependency Inversion Principle. Create abstractions around third-party services so you can swap them if pricing or availability changes.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Resume-Driven Development** | Choosing a technology because it's new or looks good on a resume, rather than because it's the right tool for the job. | Always map your choice back to a specific architectural requirement or constraint. |
+| **Over-Engineering** | Choosing a complex microservices architecture when a simple monolith would suffice. | Start as simply as possible. It is easier to break a monolith into services later than it is to manage a distributed system from day one. |
+| **The "Lock-in" Trap** | Becoming too dependent on a specific vendor's proprietary features. | Use the Dependency Inversion Principle. Create abstractions around third-party services so you can swap them if pricing or availability changes. |
 
 ## Summary
 

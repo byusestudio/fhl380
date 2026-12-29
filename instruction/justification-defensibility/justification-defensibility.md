@@ -80,17 +80,11 @@ In this example, the team has moved from a "Good" idea to a "Best" justification
 
 ## Common Challenges and Solutions
 
-**Challenge: The "Not Invented Here" Syndrome**
-Teams often want to build everything from scratch to prove their engineering prowess. This makes a project hard to justify when a library or a low-code tool could solve 90% of the problem.
->   *Solution:* Always start the justification process by evaluating "Buy vs. Build." If you choose to build, your defensibility must center on why "Buy" is impossible or insufficient.
-
-**Challenge: Overestimating User Adoption**
-A solution is only viable if people use it. Engineers often justify a project based on technical elegance while ignoring the human element.
->   *Solution:* Include a "Social Viability" section in your justification. Provide evidence that the end-users have the technical literacy and the desire to transition to your proposed tool.
-
-**Challenge: Sunk Cost Fallacy**
-After spending weeks on a project, it is hard to admit the justification has shifted (e.g., the partner found another tool).
->   *Solution:* Perform "Justification Checkpoints" every sprint. Ask, "If we were starting today with what we know now, would we still choose this problem?"
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **The "Not Invented Here" Syndrome** | Teams often want to build everything from scratch to prove their engineering prowess. This makes a project hard to justify when a library or a low-code tool could solve 90% of the problem. | Always start the justification process by evaluating "Buy vs. Build." If you choose to build, your defensibility must center on why "Buy" is impossible or insufficient. |
+| **Overestimating User Adoption** | A solution is only viable if people use it. Engineers often justify a project based on technical elegance while ignoring the human element. | Include a "Social Viability" section in your justification. Provide evidence that the end-users have the technical literacy and the desire to transition to your proposed tool. |
+| **Sunk Cost Fallacy** | After spending weeks on a project, it is hard to admit the justification has shifted (e.g., the partner found another tool). | Perform "Justification Checkpoints" every sprint. Ask, "If we were starting today with what we know now, would we still choose this problem?" |
 
 ## Summary
 

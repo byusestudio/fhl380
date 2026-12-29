@@ -72,17 +72,11 @@ A mockup is a promise made by the designer to the user, but it is also a request
 
 ## Common Challenges and Solutions
 
-**The "Pretty but Impossible" Trap**
-Sometimes a mockup looks beautiful but requires a backend query that would violate our SLOs for latency.
-*Solution:* Conduct a "Technical Feasibility Review" early. If a dashboard requires a real-time aggregate of a billion rows, the UI should reflect a cached or "as of" timestamp rather than promising live updates.
-
-**Scope Creep through UI**
-It is easy to add a "small" button in a mockup that actually requires an entire new microservice to support.
-*Solution:* Map every UI element back to the Architecture Definition. If the element doesn't have a corresponding domain object or service, either update the architecture or remove the element.
-
-**Ignoring the "Edge" Cases**
-Designing for the "happy path" where every user has a short name and a profile picture.
-*Solution:* Use "stress-test" data in your mockups. What happens if a user's name is 50 characters long? What if the data hasn't been synced yet?
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **The "Pretty but Impossible" Trap** | Sometimes a mockup looks beautiful but requires a backend query that would violate our SLOs for latency. | Conduct a "Technical Feasibility Review" early. If a dashboard requires a real-time aggregate of a billion rows, the UI should reflect a cached or "as of" timestamp rather than promising live updates. |
+| **Scope Creep through UI** | It is easy to add a "small" button in a mockup that actually requires an entire new microservice to support. | Map every UI element back to the Architecture Definition. If the element doesn't have a corresponding domain object or service, either update the architecture or remove the element. |
+| **Ignoring the "Edge" Cases** | Designing for the "happy path" where every user has a short name and a profile picture. | Use "stress-test" data in your mockups. What happens if a user's name is 50 characters long? What if the data hasn't been synced yet? |
 
 ## Summary
 

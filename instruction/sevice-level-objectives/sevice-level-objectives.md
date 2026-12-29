@@ -85,9 +85,11 @@ When designing your SE Studio solution, you should apply these principles to you
 
 ### Common Challenges and Solutions
 
-*   **Measuring the Wrong Thing:** Teams often monitor "CPU Usage" as an SLI. However, users don't care about your CPU; they care if the page loads. **Solution:** Focus on user-facing metrics like latency and successful completion of business logic.
-*   **Unrealistic Expectations:** Stakeholders often ask for "100% uptime." **Solution:** Explain the exponential cost of increasing nines. Moving from `99.9%` to `99.99%` usually requires doubling the infrastructure and complexity.
-*   **Silent Failures:** If your monitoring system is down, your SLIs will look perfect even if the system is broken. **Solution:** Implement "dead man's switches" or external health checks that ping your system from outside your network.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Measuring the Wrong Thing** | Teams often monitor "CPU Usage" as an SLI. However, users don't care about your CPU; they care if the page loads. | Focus on user-facing metrics like latency and successful completion of business logic. |
+| **Unrealistic Expectations** | Stakeholders often ask for "100% uptime." | Explain the exponential cost of increasing nines. Moving from `99.9%` to `99.99%` usually requires doubling the infrastructure and complexity. |
+| **Silent Failures** | If your monitoring system is down, your SLIs will look perfect even if the system is broken. | Implement "dead man's switches" or external health checks that ping your system from outside your network. |
 
 ## Summary
 

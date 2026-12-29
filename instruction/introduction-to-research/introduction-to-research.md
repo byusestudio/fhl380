@@ -103,17 +103,11 @@ In humanitarian software, non-technical issues might include:
 
 ## Common Challenges and Solutions
 
-**Challenge: Information Overload**
-Research can feel like a rabbit hole. You may find hundreds of conflicting papers or tools.
-> **Solution:** Set "Time Boxes" for research. Give yourself two days to find the best three alternatives, then move to the testing phase.
-
-**Challenge: Confirmation Bias**
-It is natural to look only for data that supports your favorite solution.
-> **Solution:** Assign a "Devil’s Advocate" in your team whose job is to find reasons why the proposed solution will fail.
-
-**Challenge: The "Not Invented Here" Syndrome**
-Teams often ignore existing solutions because they want to build something "better" from scratch.
-> **Solution:** Evaluate the "Buy vs. Build" cost. Researching existing open-source projects can save months of work, even if the existing tool is only an `80%` match for your needs.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Information Overload** | Research can feel like a rabbit hole. You may find hundreds of conflicting papers or tools. | Set "Time Boxes" for research. Give yourself two days to find the best three alternatives, then move to the testing phase. |
+| **Confirmation Bias** | It is natural to look only for data that supports your favorite solution. | Assign a "Devil’s Advocate" in your team whose job is to find reasons why the proposed solution will fail. |
+| **The "Not Invented Here" Syndrome** | Teams often ignore existing solutions because they want to build something "better" from scratch. | Evaluate the "Buy vs. Build" cost. Researching existing open-source projects can save months of work, even if the existing tool is only an `80%` match for your needs. |
 
 ## Summary
 

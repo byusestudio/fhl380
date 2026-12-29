@@ -110,13 +110,10 @@ sequenceDiagram
 
 ### Common Challenges and Solutions
 
-**Challenge: Technical Debt**
-AI can generate code so quickly that you may find yourself with thousands of lines of code you don't fully understand. This makes debugging nearly impossible later.
-*   **Solution:** Strict adherence to code reviews. If a student on your team didn't write the code, and the AI did, that student is still responsible for explaining every line during a peer review.
-
-**Challenge: Security Vulnerabilities**
-AI may suggest insecure patterns, such as hard-coded API keys or SQL injection vulnerabilities, because it saw those patterns in older training data.
-*   **Solution:** Use automated security tools (like Snyk or GitHub Advanced Security) and never allow AI to write security-critical logic (like encryption algorithms) without expert human oversight.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Technical Debt** | AI can generate code so quickly that you may find yourself with thousands of lines of code you don't fully understand. This makes debugging nearly impossible later. | Strict adherence to code reviews. If a student on your team didn't write the code, and the AI did, that student is still responsible for explaining every line during a peer review. |
+| **Security Vulnerabilities** | AI may suggest insecure patterns, such as hard-coded API keys or SQL injection vulnerabilities, because it saw those patterns in older training data. | Use automated security tools (like Snyk or GitHub Advanced Security) and never allow AI to write security-critical logic (like encryption algorithms) without expert human oversight. |
 
 ### Summary
 

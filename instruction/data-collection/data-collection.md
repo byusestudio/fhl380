@@ -78,17 +78,11 @@ The gap between these two systems is where the "logic" of your application lives
 
 Data collection is rarely a linear process. You will likely encounter several hurdles that require engineering intuition:
 
-**Challenge: Missing Data (The `null` problem)**
-In humanitarian contexts, data collection is often interrupted by infrastructure failures or human error.
->   **Solution**: Decide on a strategy for missing values, will you use default values, perform interpolation, or simply flag the record as "incomplete"?
-
-**Challenge: Schema Drift**
-The format of the data you are collecting might change over time without notice from the source provider.
->   **Solution**: Implement a validation layer or a "schema registry" that checks incoming data against an expected contract before it hits your primary storage.
-
-**Challenge: PII and Security**
-Humanitarian data often contains Personally Identifiable Information (PII) that could put vulnerable populations at risk if leaked.
->   **Solution**: Apply anonymization or pseudonymization techniques during the collection phase. Ensure that `user_id` values are hashed and that sensitive strings are scrubbed before reaching development environments.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Missing Data (The `null` problem)** | In humanitarian contexts, data collection is often interrupted by infrastructure failures or human error. | Decide on a strategy for missing values, will you use default values, perform interpolation, or simply flag the record as "incomplete"? |
+| **Schema Drift** | The format of the data you are collecting might change over time without notice from the source provider. | Implement a validation layer or a "schema registry" that checks incoming data against an expected contract before it hits your primary storage. |
+| **PII and Security** | Humanitarian data often contains Personally Identifiable Information (PII) that could put vulnerable populations at risk if leaked. | Apply anonymization or pseudonymization techniques during the collection phase. Ensure that `user_id` values are hashed and that sensitive strings are scrubbed before reaching development environments. |
 
 ## Practical Example: Tracking Relief Supplies
 

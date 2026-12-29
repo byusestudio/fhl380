@@ -110,17 +110,11 @@ What is the primary justification for using Generative AI during a technology pr
 
 ## Common Challenges and Solutions
 
-**Challenge: Scope Creep in Spikes.**
-Students often start a probe and end up trying to build the entire feature. This wastes time and blurs the line between research and development.
-*   *Solution:* Set a strict time-limit (e.g., "I will spend exactly four hours seeing if I can get this API to return a single valid JSON response"). If you can't get it working in that time, that is a finding in itself.
-
-**Challenge: The "Happy Path" Fallacy.**
-It is easy to make a technology work under perfect conditions. However, humanitarian software often operates under stress (low bandwidth, older hardware).
-*   *Solution:* Purposefully break the environment during your probe. Use a network throttler to simulate poor connectivity or feed the probe malformed data from your collection to see how the framework handles errors.
-
-**Challenge: Neglecting Documentation.**
-Because spike code is often "throwaway," teams sometimes forget to record what they learned, leading to the same questions being asked three weeks later.
-*   *Solution:* Every probe must result in a "So What" summary in the research log. Even if the probe failed, documenting *why* it failed is "negative knowledge" that is just as valuable as a success.
+| Challenge | Description | Solution |
+| :--- | :--- | :--- |
+| **Scope Creep in Spikes** | Students often start a probe and end up trying to build the entire feature. This wastes time and blurs the line between research and development. | Set a strict time-limit (e.g., "I will spend exactly four hours seeing if I can get this API to return a single valid JSON response"). If you can't get it working in that time, that is a finding in itself. |
+| **The "Happy Path" Fallacy** | It is easy to make a technology work under perfect conditions. However, humanitarian software often operates under stress (low bandwidth, older hardware). | Purposefully break the environment during your probe. Use a network throttler to simulate poor connectivity or feed the probe malformed data from your collection to see how the framework handles errors. |
+| **Neglecting Documentation** | Because spike code is often "throwaway," teams sometimes forget to record what they learned, leading to the same questions being asked three weeks later. | Every probe must result in a "So What" summary in the research log. Even if the probe failed, documenting *why* it failed is "negative knowledge" that is just as valuable as a success. |
 
 ## Summary
 
